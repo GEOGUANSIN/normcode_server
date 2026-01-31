@@ -1,0 +1,826 @@
+2025-11-23 16:40:28,217 - INFO - Logging to file: c:\Users\ProgU\PycharmProjects\normCode\infra\examples\or_imperative_python\logs\orchestrator_log_20251123_164028.txt
+2025-11-23 16:40:28,217 - INFO - === Starting Imperative Python Execution Orchestrator Demo (Vertical) ===
+2025-11-23 16:40:28,217 - INFO - Assigning initial references to ground concepts.
+2025-11-23 16:40:28,217 - INFO - Added reference to concept 'script_location'.
+2025-11-23 16:40:28,217 - INFO - Added reference to concept 'input_1'.
+2025-11-23 16:40:28,217 - INFO - Added reference to concept 'input_2'.
+2025-11-23 16:40:28,217 - INFO - Added reference to concept 'py_exec_function'.
+2025-11-23 16:40:28,217 - INFO - Initializing Inference instance with sequence: imperative_in_composition
+2025-11-23 16:40:28,217 - DEBUG - Concept to infer: <infra._core._concept.Concept object at 0x0000029072574D90>
+2025-11-23 16:40:28,217 - DEBUG - Value concepts: [<infra._core._concept.Concept object at 0x00000290761D7210>, <infra._core._concept.Concept object at 0x00000290761D7290>, <infra._core._concept.Concept object at 0x00000290761D4510>]
+2025-11-23 16:40:28,217 - DEBUG - Function concept: <infra._core._concept.Concept object at 0x0000029072574C90>
+2025-11-23 16:40:28,217 - DEBUG - Initializing 0 steps
+2025-11-23 16:40:28,217 - INFO - Inference instance initialized successfully
+2025-11-23 16:40:28,490 - INFO - Waitlist items sorted by flow_index: ['1']
+2025-11-23 16:40:28,490 - INFO - Created waitlist dc09fdaa-ab4b-487c-b287-dcdbd5bd0a34 with 1 items.
+2025-11-23 16:40:28,491 - INFO -   -> Blackboard: Recorded completion of 'script_location'.
+2025-11-23 16:40:28,491 - INFO - Blackboard: Initial ground concept 'script_location' set to 'complete'.
+2025-11-23 16:40:28,491 - INFO -   -> Blackboard: Recorded completion of 'input_1'.
+2025-11-23 16:40:28,491 - INFO - Blackboard: Initial ground concept 'input_1' set to 'complete'.
+2025-11-23 16:40:28,492 - INFO -   -> Blackboard: Recorded completion of 'input_2'.
+2025-11-23 16:40:28,492 - INFO - Blackboard: Initial ground concept 'input_2' set to 'complete'.
+2025-11-23 16:40:28,492 - INFO -   -> Blackboard: Recorded completion of 'py_exec_function'.
+2025-11-23 16:40:28,492 - INFO - Blackboard: Initial ground concept 'py_exec_function' set to 'complete'.
+2025-11-23 16:40:28,492 - INFO - Blackboard states initialized.
+2025-11-23 16:40:28,493 - INFO - --- Starting Orchestration for Waitlist dc09fdaa-ab4b-487c-b287-dcdbd5bd0a34 ---
+2025-11-23 16:40:28,493 - INFO - --- Cycle 1 ---
+2025-11-23 16:40:28,493 - DEBUG - --- Checking readiness for item 1 (Cycle: 1, Execution Count: 0) ---
+2025-11-23 16:40:28,493 - DEBUG -   - RESULT: IS READY. All checks passed.
+2025-11-23 16:40:28,493 - INFO - Item 1 is ready. Executing.
+2025-11-23 16:40:28,493 - INFO - Initializing AgentFrame with model: demo
+2025-11-23 16:40:28,493 - DEBUG - Setting up sequences for NormCode inference
+2025-11-23 16:40:28,493 - INFO - Setting up demo sequences: simple, imperative, grouping, quantifying, assigning, timing
+2025-11-23 16:40:28,494 - DEBUG - Setting up simple demo sequence
+2025-11-23 16:40:28,494 - DEBUG - Registering inference sequence: simple
+2025-11-23 16:40:28,495 - DEBUG - Successfully registered sequence method: simple
+2025-11-23 16:40:28,495 - DEBUG - Setting up imperative demo sequence
+2025-11-23 16:40:28,495 - DEBUG - Registering inference sequence: imperative
+2025-11-23 16:40:28,495 - DEBUG - Successfully registered sequence method: imperative
+2025-11-23 16:40:28,495 - DEBUG - Setting up grouping demo sequence
+2025-11-23 16:40:28,495 - DEBUG - Registering inference sequence: grouping
+2025-11-23 16:40:28,495 - DEBUG - Successfully registered sequence method: grouping
+2025-11-23 16:40:28,495 - DEBUG - Setting up quantifying demo sequence
+2025-11-23 16:40:28,495 - DEBUG - Registering inference sequence: quantifying
+2025-11-23 16:40:28,495 - DEBUG - Successfully registered sequence method: quantifying
+2025-11-23 16:40:28,496 - DEBUG - Setting up assigning demo sequence
+2025-11-23 16:40:28,496 - DEBUG - Registering inference sequence: assigning
+2025-11-23 16:40:28,496 - DEBUG - Successfully registered sequence method: assigning
+2025-11-23 16:40:28,497 - DEBUG - Setting up timing demo sequence
+2025-11-23 16:40:28,497 - DEBUG - Registering inference sequence: timing
+2025-11-23 16:40:28,497 - DEBUG - Successfully registered sequence method: timing
+2025-11-23 16:40:28,497 - DEBUG - Setting up judgement demo sequence
+2025-11-23 16:40:28,497 - DEBUG - Registering inference sequence: judgement
+2025-11-23 16:40:28,497 - DEBUG - Successfully registered sequence method: judgement
+2025-11-23 16:40:28,497 - DEBUG - Setting up imperative_direct demo sequence
+2025-11-23 16:40:28,497 - DEBUG - Registering inference sequence: imperative_direct
+2025-11-23 16:40:28,497 - DEBUG - Successfully registered sequence method: imperative_direct
+2025-11-23 16:40:28,497 - DEBUG - Setting up imperative_input demo sequence
+2025-11-23 16:40:28,497 - DEBUG - Registering inference sequence: imperative_input
+2025-11-23 16:40:28,497 - DEBUG - Successfully registered sequence method: imperative_input
+2025-11-23 16:40:28,497 - DEBUG - Setting up judgement_direct demo sequence
+2025-11-23 16:40:28,497 - DEBUG - Registering inference sequence: judgement_direct
+2025-11-23 16:40:28,499 - DEBUG - Successfully registered sequence method: judgement_direct
+2025-11-23 16:40:28,499 - DEBUG - Setting up imperative_python demo sequence
+2025-11-23 16:40:28,499 - DEBUG - Registering inference sequence: imperative_python
+2025-11-23 16:40:28,499 - DEBUG - Successfully registered sequence method: imperative_python
+2025-11-23 16:40:28,499 - DEBUG - Setting up judgement_python demo sequence
+2025-11-23 16:40:28,499 - DEBUG - Registering inference sequence: judgement_python
+2025-11-23 16:40:28,499 - DEBUG - Successfully registered sequence method: judgement_python
+2025-11-23 16:40:28,499 - DEBUG - Setting up imperative_python_indirect demo sequence
+2025-11-23 16:40:28,499 - DEBUG - Registering inference sequence: imperative_python_indirect
+2025-11-23 16:40:28,499 - DEBUG - Successfully registered sequence method: imperative_python_indirect
+2025-11-23 16:40:28,499 - DEBUG - Setting up judgement_python_indirect demo sequence
+2025-11-23 16:40:28,500 - DEBUG - Registering inference sequence: judgement_python_indirect
+2025-11-23 16:40:28,500 - DEBUG - Successfully registered sequence method: judgement_python_indirect
+2025-11-23 16:40:28,500 - DEBUG - Setting up imperative_in_composition demo sequence
+2025-11-23 16:40:28,500 - DEBUG - Registering inference sequence: imperative_in_composition
+2025-11-23 16:40:28,500 - DEBUG - Successfully registered sequence method: imperative_in_composition
+2025-11-23 16:40:28,500 - INFO - AgentFrame initialized successfully
+2025-11-23 16:40:28,500 - INFO - Configuring inference instance with sequence: imperative_in_composition
+2025-11-23 16:40:28,500 - INFO - Configuring imperative_in_composition demo sequence
+2025-11-23 16:40:28,500 - DEBUG - Configuring imperative_in_composition demo steps
+2025-11-23 16:40:28,500 - DEBUG - Registering step: IWI with metadata: {}
+2025-11-23 16:40:28,500 - DEBUG - Successfully registered step: IWI
+2025-11-23 16:40:28,500 - DEBUG - Registering step: IR with metadata: {}
+2025-11-23 16:40:28,500 - DEBUG - Successfully registered step: IR
+2025-11-23 16:40:28,501 - DEBUG - Registering step: MFP with metadata: {}
+2025-11-23 16:40:28,501 - DEBUG - Successfully registered step: MFP
+2025-11-23 16:40:28,501 - DEBUG - Registering step: MVP with metadata: {}
+2025-11-23 16:40:28,501 - DEBUG - Successfully registered step: MVP
+2025-11-23 16:40:28,501 - DEBUG - Registering step: TVA with metadata: {}
+2025-11-23 16:40:28,501 - DEBUG - Successfully registered step: TVA
+2025-11-23 16:40:28,501 - DEBUG - Registering step: OR with metadata: {}
+2025-11-23 16:40:28,501 - DEBUG - Successfully registered step: OR
+2025-11-23 16:40:28,501 - DEBUG - Registering step: OWI with metadata: {}
+2025-11-23 16:40:28,502 - DEBUG - Successfully registered step: OWI
+2025-11-23 16:40:28,502 - INFO - Executing sequence method: imperative_in_composition
+2025-11-23 16:40:28,502 - DEBUG - Input data: {}
+2025-11-23 16:40:28,502 - DEBUG - Discovered sequences: ['imperative_in_composition']
+2025-11-23 16:40:28,502 - INFO - =====EXECUTING IMPERATIVE IN COMPOSITION SEQUENCE=====
+2025-11-23 16:40:28,502 - INFO - ---Step 1: Input Working Interpretation (IWI)---
+2025-11-23 16:40:28,502 - DEBUG - Retrieved step function: IWI
+2025-11-23 16:40:28,502 - DEBUG - Running IWI for imperative_direct: Building specs for generic function.
+2025-11-23 16:40:28,503 - INFO - Loaded composition paradigm: 'v_PromptTemplate-h_ScriptLocation-c_Retrieve_or_GenerateThinkJson_ExtractPy_Execute-o_Normal'
+2025-11-23 16:40:28,503 - INFO - Built and stored specs for creating a generic direct instruction function.
+2025-11-23 16:40:28,503 - INFO - 
+--- States after IWI (Filtered by: IWI) ---
+2025-11-23 16:40:28,503 - INFO - Current Step: IWI
+2025-11-23 16:40:28,503 - INFO - Function:
+2025-11-23 16:40:28,503 - INFO -   (Empty or no matching records for filter)
+2025-11-23 16:40:28,503 - INFO - Values:
+2025-11-23 16:40:28,503 - INFO -   (Empty or no matching records for filter)
+2025-11-23 16:40:28,503 - INFO - Context:
+2025-11-23 16:40:28,503 - INFO -   (Empty or no matching records for filter)
+2025-11-23 16:40:28,503 - INFO - Inference:
+2025-11-23 16:40:28,503 - INFO -   (Empty or no matching records for filter)
+2025-11-23 16:40:28,504 - INFO - -----------------------------------
+2025-11-23 16:40:28,504 - INFO - ---Step 2: Input References (IR)---
+2025-11-23 16:40:28,504 - DEBUG - Retrieved step function: IR
+2025-11-23 16:40:28,504 - DEBUG - IR completed. Function state: [ReferenceRecordLite(step_name='IR', concept=ConceptInfoLite(id='dd56bfd8-71ea-44bd-aade-206fdc1d2cbf', name='py_exec_function', type='::({})', context='', axis_name='py_exec_function', natural_name='py_exec_function'), reference=<infra._core._reference.Reference object at 0x00000290762C9A90>, model=None), ReferenceRecordLite(step_name='MFP', concept=None, reference=None, model=None)]
+2025-11-23 16:40:28,504 - DEBUG - IR completed. Values state: [ReferenceRecordLite(step_name='MVP', concept=None, reference=None, model=None), ReferenceRecordLite(step_name='IR', concept=ConceptInfoLite(id='8cef9efa-0126-4a50-9c5d-d53af1349fb4', name='script_location', type='{}', context='', axis_name='script_location', natural_name='script_location'), reference=<infra._core._reference.Reference object at 0x00000290762C9910>, model=None), ReferenceRecordLite(step_name='IR', concept=ConceptInfoLite(id='0a556c96-ba42-47e1-b218-05d491d850fa', name='input_1', type='{}', context='', axis_name='input_1', natural_name='input_1'), reference=<infra._core._reference.Reference object at 0x00000290762C9410>, model=None), ReferenceRecordLite(step_name='IR', concept=ConceptInfoLite(id='c5f2c728-48d7-40b1-bb01-4dd8db5e27ba', name='input_2', type='{}', context='', axis_name='input_2', natural_name='input_2'), reference=<infra._core._reference.Reference object at 0x00000290762C9550>, model=None)]
+2025-11-23 16:40:28,504 - INFO - 
+--- States after IR (Filtered by: IR) ---
+2025-11-23 16:40:28,504 - INFO - Current Step: IR
+2025-11-23 16:40:28,504 - INFO - Function:
+2025-11-23 16:40:28,505 - INFO -   Step Name: IR
+2025-11-23 16:40:28,505 - INFO -     Concept ID: dd56bfd8-71ea-44bd-aade-206fdc1d2cbf, Name: py_exec_function, Type: ::({}), Context: , Axis: py_exec_function
+2025-11-23 16:40:28,505 - INFO -     Reference Axes: ['axis_0']
+2025-11-23 16:40:28,505 - INFO -     Reference Shape: (1,)
+2025-11-23 16:40:28,505 - INFO -     Reference Tensor: ["You are a helpful assistant that writes simple Python code.\\nWrite a Python script that defines a single function named 'main'.\\nThe function should take two arguments, 'input_1' and 'input_2'. It should convert these inputs to integers and return their sum.\\nDo not include any example usage or calls to the function in the script. Only provide the function definition inside a JSON object with the keys 'thinking' and 'answer'."]
+2025-11-23 16:40:28,505 - INFO - Values:
+2025-11-23 16:40:28,505 - INFO -   Step Name: IR
+2025-11-23 16:40:28,505 - INFO -     Concept ID: 8cef9efa-0126-4a50-9c5d-d53af1349fb4, Name: script_location, Type: {}, Context: , Axis: script_location
+2025-11-23 16:40:28,505 - INFO -     Reference Axes: ['axis_0']
+2025-11-23 16:40:28,505 - INFO -     Reference Shape: (1,)
+2025-11-23 16:40:28,505 - INFO -     Reference Tensor: ['%{script_location}id(generated_files\\generated_script_prod_vertical.py)']
+2025-11-23 16:40:28,505 - INFO -   Step Name: IR
+2025-11-23 16:40:28,506 - INFO -     Concept ID: 0a556c96-ba42-47e1-b218-05d491d850fa, Name: input_1, Type: {}, Context: , Axis: input_1
+2025-11-23 16:40:28,506 - INFO -     Reference Axes: ['axis_0']
+2025-11-23 16:40:28,506 - INFO -     Reference Shape: (1,)
+2025-11-23 16:40:28,506 - INFO -     Reference Tensor: ['%381(10)']
+2025-11-23 16:40:28,506 - INFO -   Step Name: IR
+2025-11-23 16:40:28,506 - INFO -     Concept ID: c5f2c728-48d7-40b1-bb01-4dd8db5e27ba, Name: input_2, Type: {}, Context: , Axis: input_2
+2025-11-23 16:40:28,506 - INFO -     Reference Axes: ['axis_0']
+2025-11-23 16:40:28,506 - INFO -     Reference Shape: (1,)
+2025-11-23 16:40:28,506 - INFO -     Reference Tensor: ['%a98(12)']
+2025-11-23 16:40:28,506 - INFO - Context:
+2025-11-23 16:40:28,506 - INFO -   (Empty or no matching records for filter)
+2025-11-23 16:40:28,506 - INFO - Inference:
+2025-11-23 16:40:28,507 - INFO -   (Empty or no matching records for filter)
+2025-11-23 16:40:28,507 - INFO - -----------------------------------
+2025-11-23 16:40:28,507 - INFO - ---Step 3: Model Function Perception (MFP)---
+2025-11-23 16:40:28,507 - DEBUG - Retrieved step function: MFP
+2025-11-23 16:40:28,507 - DEBUG - MFP: Generating function for instruction: 'You are a helpful assistant that writes simple Python code.\nWrite a Python script that defines a single function named 'main'.\nThe function should take two arguments, 'input_1' and 'input_2'. It should convert these inputs to integers and return their sum.\nDo not include any example usage or calls to the function in the script. Only provide the function definition inside a JSON object with the keys 'thinking' and 'answer'.'
+2025-11-23 16:40:28,507 - DEBUG - Initializing ModelSequenceRunner with 13 steps
+2025-11-23 16:40:28,507 - DEBUG - Initializing ModelEnv with spec: ModelEnvSpecLite
+2025-11-23 16:40:28,507 - DEBUG - Building affordance registry
+2025-11-23 16:40:28,507 - DEBUG - Adding tool spec: llm
+2025-11-23 16:40:28,507 - DEBUG - Adding tool spec: composition_tool
+2025-11-23 16:40:28,507 - DEBUG - Adding tool spec: formatter_tool
+2025-11-23 16:40:28,508 - DEBUG - Adding tool spec: file_system
+2025-11-23 16:40:28,508 - DEBUG - Adding tool spec: python_interpreter
+2025-11-23 16:40:28,508 - DEBUG - Processing tool: llm
+2025-11-23 16:40:28,508 - DEBUG - Registered affordance: llm.generate -> llm.generate
+2025-11-23 16:40:28,508 - DEBUG - Processing tool: composition_tool
+2025-11-23 16:40:28,508 - DEBUG - Registered affordance: composition_tool.compose -> composition_tool.compose
+2025-11-23 16:40:28,508 - DEBUG - Processing tool: formatter_tool
+2025-11-23 16:40:28,508 - DEBUG - Registered affordance: formatter_tool.create_template_function -> formatter_tool.create_template_function
+2025-11-23 16:40:28,508 - DEBUG - Registered affordance: formatter_tool.clean_code -> formatter_tool.clean_code
+2025-11-23 16:40:28,508 - DEBUG - Registered affordance: formatter_tool.get -> formatter_tool.get
+2025-11-23 16:40:28,508 - DEBUG - Registered affordance: formatter_tool.identity -> formatter_tool.identity
+2025-11-23 16:40:28,509 - DEBUG - Registered affordance: formatter_tool.collect_script_inputs -> formatter_tool.collect_script_inputs
+2025-11-23 16:40:28,509 - DEBUG - Registered affordance: formatter_tool.wrap -> formatter_tool.wrap
+2025-11-23 16:40:28,509 - DEBUG - Registered affordance: formatter_tool.parse_json -> formatter_tool.parse_json
+2025-11-23 16:40:28,509 - DEBUG - Processing tool: file_system
+2025-11-23 16:40:28,509 - DEBUG - Registered affordance: file_system.save -> file_system.save
+2025-11-23 16:40:28,509 - DEBUG - Registered affordance: file_system.read -> file_system.read
+2025-11-23 16:40:28,509 - DEBUG - Registered affordance: file_system.exists -> file_system.exists
+2025-11-23 16:40:28,509 - DEBUG - Processing tool: python_interpreter
+2025-11-23 16:40:28,509 - DEBUG - Registered affordance: python_interpreter.function_execute -> python_interpreter.function_execute
+2025-11-23 16:40:28,509 - DEBUG - ModelEnv initialized with 13 affordances registered
+2025-11-23 16:40:28,509 - DEBUG - ModelSequenceRunner initialized
+2025-11-23 16:40:28,510 - DEBUG - Starting sequence execution with 13 steps
+2025-11-23 16:40:28,510 - DEBUG - Executing step 1: formatter_tool.create_template_function
+2025-11-23 16:40:28,510 - DEBUG - Resolving params: {'template': MetaValue(key='states.function.concept.name')}
+2025-11-23 16:40:28,510 - DEBUG - Resolving value: dict = {'template': MetaValue(key='states.function.concept.name')}
+2025-11-23 16:40:28,510 - DEBUG - Resolving dict with 1 items
+2025-11-23 16:40:28,510 - DEBUG - Resolving value: MetaValue = MetaValue(key='states.function.concept.name')
+2025-11-23 16:40:28,511 - DEBUG - Resolving MetaValue with key: states.function.concept.name
+2025-11-23 16:40:28,511 - DEBUG - Resolved MetaValue from states path: states.function.concept.name -> str
+2025-11-23 16:40:28,511 - DEBUG - Resolved params: {'template': "You are a helpful assistant that writes simple Python code.\\nWrite a Python script that defines a single function named 'main'.\\nThe function should take two arguments, 'input_1' and 'input_2'. It should convert these inputs to integers and return their sum.\\nDo not include any example usage or calls to the function in the script. Only provide the function definition inside a JSON object with the keys 'thinking' and 'answer'."}
+2025-11-23 16:40:28,511 - DEBUG - Step 1 resolved params: {'template': "You are a helpful assistant that writes simple Python code.\\nWrite a Python script that defines a single function named 'main'.\\nThe function should take two arguments, 'input_1' and 'input_2'. It should convert these inputs to integers and return their sum.\\nDo not include any example usage or calls to the function in the script. Only provide the function definition inside a JSON object with the keys 'thinking' and 'answer'."}
+2025-11-23 16:40:28,511 - DEBUG - Executing affordance: formatter_tool.create_template_function with params: {'template': "You are a helpful assistant that writes simple Python code.\\nWrite a Python script that defines a single function named 'main'.\\nThe function should take two arguments, 'input_1' and 'input_2'. It should convert these inputs to integers and return their sum.\\nDo not include any example usage or calls to the function in the script. Only provide the function definition inside a JSON object with the keys 'thinking' and 'answer'."}
+2025-11-23 16:40:28,511 - DEBUG - Getting affordance: formatter_tool.create_template_function
+2025-11-23 16:40:28,511 - DEBUG - Resolving affordance: formatter_tool.create_template_function
+2025-11-23 16:40:28,511 - DEBUG - Resolved affordance formatter_tool.create_template_function -> tool: formatter_tool, output_var: result
+2025-11-23 16:40:28,511 - DEBUG - Running affordance formatter_tool.create_template_function with runtime_params: {'template': "You are a helpful assistant that writes simple Python code.\\nWrite a Python script that defines a single function named 'main'.\\nThe function should take two arguments, 'input_1' and 'input_2'. It should convert these inputs to integers and return their sum.\\nDo not include any example usage or calls to the function in the script. Only provide the function definition inside a JSON object with the keys 'thinking' and 'answer'."}
+2025-11-23 16:40:28,511 - DEBUG - Merged params for formatter_tool.create_template_function: {'template': "You are a helpful assistant that writes simple Python code.\\nWrite a Python script that defines a single function named 'main'.\\nThe function should take two arguments, 'input_1' and 'input_2'. It should convert these inputs to integers and return their sum.\\nDo not include any example usage or calls to the function in the script. Only provide the function definition inside a JSON object with the keys 'thinking' and 'answer'."}
+2025-11-23 16:40:28,512 - DEBUG - Getting tool provider for: formatter_tool
+2025-11-23 16:40:28,512 - DEBUG - Found tool provider at states.body.formatter_tool
+2025-11-23 16:40:28,512 - DEBUG - Executing call_code for formatter_tool.create_template_function: result = tool.create_template_function(template=params['template'])...
+2025-11-23 16:40:28,512 - DEBUG - Affordance formatter_tool.create_template_function completed, result: function
+2025-11-23 16:40:28,512 - DEBUG - Affordance formatter_tool.create_template_function executed, result type: function
+2025-11-23 16:40:28,512 - DEBUG - Step 1 result type: function
+2025-11-23 16:40:28,512 - DEBUG - Storing step 1 result in meta with key: template_fn
+2025-11-23 16:40:28,512 - DEBUG - Executing step 2: llm.generate
+2025-11-23 16:40:28,512 - DEBUG - Resolving params: {}
+2025-11-23 16:40:28,512 - DEBUG - Resolving value: dict = {}
+2025-11-23 16:40:28,513 - DEBUG - Resolving dict with 0 items
+2025-11-23 16:40:28,513 - DEBUG - Resolved params: {}
+2025-11-23 16:40:28,513 - DEBUG - Step 2 resolved params: {}
+2025-11-23 16:40:28,513 - DEBUG - Executing affordance: llm.generate with params: {}
+2025-11-23 16:40:28,513 - DEBUG - Getting affordance: llm.generate
+2025-11-23 16:40:28,513 - DEBUG - Resolving affordance: llm.generate
+2025-11-23 16:40:28,513 - DEBUG - Resolved affordance llm.generate -> tool: llm, output_var: result
+2025-11-23 16:40:28,513 - DEBUG - Running affordance llm.generate with runtime_params: {}
+2025-11-23 16:40:28,513 - DEBUG - Merged params for llm.generate: {}
+2025-11-23 16:40:28,513 - DEBUG - Getting tool provider for: llm
+2025-11-23 16:40:28,513 - DEBUG - Found tool provider at states.body.llm
+2025-11-23 16:40:28,514 - DEBUG - Executing call_code for llm.generate: result = tool.generate...
+2025-11-23 16:40:28,514 - DEBUG - Affordance llm.generate completed, result: method
+2025-11-23 16:40:28,514 - DEBUG - Affordance llm.generate executed, result type: method
+2025-11-23 16:40:28,514 - DEBUG - Step 2 result type: method
+2025-11-23 16:40:28,514 - DEBUG - Storing step 2 result in meta with key: generate_fn
+2025-11-23 16:40:28,514 - DEBUG - Executing step 3: formatter_tool.clean_code
+2025-11-23 16:40:28,514 - DEBUG - Resolving params: {}
+2025-11-23 16:40:28,515 - DEBUG - Resolving value: dict = {}
+2025-11-23 16:40:28,515 - DEBUG - Resolving dict with 0 items
+2025-11-23 16:40:28,515 - DEBUG - Resolved params: {}
+2025-11-23 16:40:28,515 - DEBUG - Step 3 resolved params: {}
+2025-11-23 16:40:28,515 - DEBUG - Executing affordance: formatter_tool.clean_code with params: {}
+2025-11-23 16:40:28,516 - DEBUG - Getting affordance: formatter_tool.clean_code
+2025-11-23 16:40:28,516 - DEBUG - Resolving affordance: formatter_tool.clean_code
+2025-11-23 16:40:28,516 - DEBUG - Resolved affordance formatter_tool.clean_code -> tool: formatter_tool, output_var: result
+2025-11-23 16:40:28,516 - DEBUG - Running affordance formatter_tool.clean_code with runtime_params: {}
+2025-11-23 16:40:28,516 - DEBUG - Merged params for formatter_tool.clean_code: {}
+2025-11-23 16:40:28,516 - DEBUG - Getting tool provider for: formatter_tool
+2025-11-23 16:40:28,516 - DEBUG - Found tool provider at states.body.formatter_tool
+2025-11-23 16:40:28,516 - DEBUG - Executing call_code for formatter_tool.clean_code: result = tool.clean_code...
+2025-11-23 16:40:28,516 - DEBUG - Affordance formatter_tool.clean_code completed, result: method
+2025-11-23 16:40:28,516 - DEBUG - Affordance formatter_tool.clean_code executed, result type: method
+2025-11-23 16:40:28,516 - DEBUG - Step 3 result type: method
+2025-11-23 16:40:28,516 - DEBUG - Storing step 3 result in meta with key: clean_code_fn
+2025-11-23 16:40:28,516 - DEBUG - Executing step 4: file_system.save
+2025-11-23 16:40:28,516 - DEBUG - Resolving params: {}
+2025-11-23 16:40:28,516 - DEBUG - Resolving value: dict = {}
+2025-11-23 16:40:28,516 - DEBUG - Resolving dict with 0 items
+2025-11-23 16:40:28,516 - DEBUG - Resolved params: {}
+2025-11-23 16:40:28,516 - DEBUG - Step 4 resolved params: {}
+2025-11-23 16:40:28,516 - DEBUG - Executing affordance: file_system.save with params: {}
+2025-11-23 16:40:28,516 - DEBUG - Getting affordance: file_system.save
+2025-11-23 16:40:28,516 - DEBUG - Resolving affordance: file_system.save
+2025-11-23 16:40:28,516 - DEBUG - Resolved affordance file_system.save -> tool: file_system, output_var: result
+2025-11-23 16:40:28,516 - DEBUG - Running affordance file_system.save with runtime_params: {}
+2025-11-23 16:40:28,516 - DEBUG - Merged params for file_system.save: {}
+2025-11-23 16:40:28,516 - DEBUG - Getting tool provider for: file_system
+2025-11-23 16:40:28,516 - DEBUG - Found tool provider at states.body.file_system
+2025-11-23 16:40:28,516 - DEBUG - Executing call_code for file_system.save: result = tool.save...
+2025-11-23 16:40:28,516 - DEBUG - Affordance file_system.save completed, result: method
+2025-11-23 16:40:28,516 - DEBUG - Affordance file_system.save executed, result type: method
+2025-11-23 16:40:28,516 - DEBUG - Step 4 result type: method
+2025-11-23 16:40:28,516 - DEBUG - Storing step 4 result in meta with key: save_fn
+2025-11-23 16:40:28,516 - DEBUG - Executing step 5: python_interpreter.function_execute
+2025-11-23 16:40:28,516 - DEBUG - Resolving params: {}
+2025-11-23 16:40:28,516 - DEBUG - Resolving value: dict = {}
+2025-11-23 16:40:28,516 - DEBUG - Resolving dict with 0 items
+2025-11-23 16:40:28,516 - DEBUG - Resolved params: {}
+2025-11-23 16:40:28,516 - DEBUG - Step 5 resolved params: {}
+2025-11-23 16:40:28,516 - DEBUG - Executing affordance: python_interpreter.function_execute with params: {}
+2025-11-23 16:40:28,516 - DEBUG - Getting affordance: python_interpreter.function_execute
+2025-11-23 16:40:28,516 - DEBUG - Resolving affordance: python_interpreter.function_execute
+2025-11-23 16:40:28,516 - DEBUG - Resolved affordance python_interpreter.function_execute -> tool: python_interpreter, output_var: result
+2025-11-23 16:40:28,516 - DEBUG - Running affordance python_interpreter.function_execute with runtime_params: {}
+2025-11-23 16:40:28,516 - DEBUG - Merged params for python_interpreter.function_execute: {}
+2025-11-23 16:40:28,516 - DEBUG - Getting tool provider for: python_interpreter
+2025-11-23 16:40:28,516 - DEBUG - Found tool provider at states.body.python_interpreter
+2025-11-23 16:40:28,521 - DEBUG - Executing call_code for python_interpreter.function_execute: result = tool.function_execute...
+2025-11-23 16:40:28,521 - DEBUG - Affordance python_interpreter.function_execute completed, result: method
+2025-11-23 16:40:28,521 - DEBUG - Affordance python_interpreter.function_execute executed, result type: method
+2025-11-23 16:40:28,521 - DEBUG - Step 5 result type: method
+2025-11-23 16:40:28,521 - DEBUG - Storing step 5 result in meta with key: function_execute_fn
+2025-11-23 16:40:28,521 - DEBUG - Executing step 6: formatter_tool.get
+2025-11-23 16:40:28,522 - DEBUG - Resolving params: {}
+2025-11-23 16:40:28,522 - DEBUG - Resolving value: dict = {}
+2025-11-23 16:40:28,522 - DEBUG - Resolving dict with 0 items
+2025-11-23 16:40:28,522 - DEBUG - Resolved params: {}
+2025-11-23 16:40:28,522 - DEBUG - Step 6 resolved params: {}
+2025-11-23 16:40:28,522 - DEBUG - Executing affordance: formatter_tool.get with params: {}
+2025-11-23 16:40:28,522 - DEBUG - Getting affordance: formatter_tool.get
+2025-11-23 16:40:28,522 - DEBUG - Resolving affordance: formatter_tool.get
+2025-11-23 16:40:28,522 - DEBUG - Resolved affordance formatter_tool.get -> tool: formatter_tool, output_var: result
+2025-11-23 16:40:28,522 - DEBUG - Running affordance formatter_tool.get with runtime_params: {}
+2025-11-23 16:40:28,522 - DEBUG - Merged params for formatter_tool.get: {}
+2025-11-23 16:40:28,522 - DEBUG - Getting tool provider for: formatter_tool
+2025-11-23 16:40:28,522 - DEBUG - Found tool provider at states.body.formatter_tool
+2025-11-23 16:40:28,523 - DEBUG - Executing call_code for formatter_tool.get: result = tool.get...
+2025-11-23 16:40:28,523 - DEBUG - Affordance formatter_tool.get completed, result: method
+2025-11-23 16:40:28,523 - DEBUG - Affordance formatter_tool.get executed, result type: method
+2025-11-23 16:40:28,523 - DEBUG - Step 6 result type: method
+2025-11-23 16:40:28,523 - DEBUG - Storing step 6 result in meta with key: dict_get_fn
+2025-11-23 16:40:28,523 - DEBUG - Executing step 7: file_system.read
+2025-11-23 16:40:28,523 - DEBUG - Resolving params: {}
+2025-11-23 16:40:28,523 - DEBUG - Resolving value: dict = {}
+2025-11-23 16:40:28,523 - DEBUG - Resolving dict with 0 items
+2025-11-23 16:40:28,523 - DEBUG - Resolved params: {}
+2025-11-23 16:40:28,523 - DEBUG - Step 7 resolved params: {}
+2025-11-23 16:40:28,523 - DEBUG - Executing affordance: file_system.read with params: {}
+2025-11-23 16:40:28,524 - DEBUG - Getting affordance: file_system.read
+2025-11-23 16:40:28,524 - DEBUG - Resolving affordance: file_system.read
+2025-11-23 16:40:28,524 - DEBUG - Resolved affordance file_system.read -> tool: file_system, output_var: result
+2025-11-23 16:40:28,524 - DEBUG - Running affordance file_system.read with runtime_params: {}
+2025-11-23 16:40:28,524 - DEBUG - Merged params for file_system.read: {}
+2025-11-23 16:40:28,524 - DEBUG - Getting tool provider for: file_system
+2025-11-23 16:40:28,524 - DEBUG - Found tool provider at states.body.file_system
+2025-11-23 16:40:28,524 - DEBUG - Executing call_code for file_system.read: result = tool.read...
+2025-11-23 16:40:28,524 - DEBUG - Affordance file_system.read completed, result: method
+2025-11-23 16:40:28,524 - DEBUG - Affordance file_system.read executed, result type: method
+2025-11-23 16:40:28,524 - DEBUG - Step 7 result type: method
+2025-11-23 16:40:28,524 - DEBUG - Storing step 7 result in meta with key: read_fn
+2025-11-23 16:40:28,524 - DEBUG - Executing step 8: file_system.exists
+2025-11-23 16:40:28,524 - DEBUG - Resolving params: {}
+2025-11-23 16:40:28,524 - DEBUG - Resolving value: dict = {}
+2025-11-23 16:40:28,524 - DEBUG - Resolving dict with 0 items
+2025-11-23 16:40:28,524 - DEBUG - Resolved params: {}
+2025-11-23 16:40:28,524 - DEBUG - Step 8 resolved params: {}
+2025-11-23 16:40:28,524 - DEBUG - Executing affordance: file_system.exists with params: {}
+2025-11-23 16:40:28,524 - DEBUG - Getting affordance: file_system.exists
+2025-11-23 16:40:28,524 - DEBUG - Resolving affordance: file_system.exists
+2025-11-23 16:40:28,524 - DEBUG - Resolved affordance file_system.exists -> tool: file_system, output_var: result
+2025-11-23 16:40:28,524 - DEBUG - Running affordance file_system.exists with runtime_params: {}
+2025-11-23 16:40:28,524 - DEBUG - Merged params for file_system.exists: {}
+2025-11-23 16:40:28,524 - DEBUG - Getting tool provider for: file_system
+2025-11-23 16:40:28,524 - DEBUG - Found tool provider at states.body.file_system
+2025-11-23 16:40:28,524 - DEBUG - Executing call_code for file_system.exists: result = tool.exists...
+2025-11-23 16:40:28,524 - DEBUG - Affordance file_system.exists completed, result: method
+2025-11-23 16:40:28,527 - DEBUG - Affordance file_system.exists executed, result type: method
+2025-11-23 16:40:28,527 - DEBUG - Step 8 result type: method
+2025-11-23 16:40:28,528 - DEBUG - Storing step 8 result in meta with key: exists_fn
+2025-11-23 16:40:28,528 - DEBUG - Executing step 9: formatter_tool.identity
+2025-11-23 16:40:28,528 - DEBUG - Resolving params: {}
+2025-11-23 16:40:28,528 - DEBUG - Resolving value: dict = {}
+2025-11-23 16:40:28,528 - DEBUG - Resolving dict with 0 items
+2025-11-23 16:40:28,528 - DEBUG - Resolved params: {}
+2025-11-23 16:40:28,528 - DEBUG - Step 9 resolved params: {}
+2025-11-23 16:40:28,528 - DEBUG - Executing affordance: formatter_tool.identity with params: {}
+2025-11-23 16:40:28,528 - DEBUG - Getting affordance: formatter_tool.identity
+2025-11-23 16:40:28,528 - DEBUG - Resolving affordance: formatter_tool.identity
+2025-11-23 16:40:28,528 - DEBUG - Resolved affordance formatter_tool.identity -> tool: formatter_tool, output_var: result
+2025-11-23 16:40:28,529 - DEBUG - Running affordance formatter_tool.identity with runtime_params: {}
+2025-11-23 16:40:28,529 - DEBUG - Merged params for formatter_tool.identity: {}
+2025-11-23 16:40:28,529 - DEBUG - Getting tool provider for: formatter_tool
+2025-11-23 16:40:28,529 - DEBUG - Found tool provider at states.body.formatter_tool
+2025-11-23 16:40:28,529 - DEBUG - Executing call_code for formatter_tool.identity: result = lambda x: x...
+2025-11-23 16:40:28,529 - DEBUG - Affordance formatter_tool.identity completed, result: function
+2025-11-23 16:40:28,529 - DEBUG - Affordance formatter_tool.identity executed, result type: function
+2025-11-23 16:40:28,529 - DEBUG - Step 9 result type: function
+2025-11-23 16:40:28,529 - DEBUG - Storing step 9 result in meta with key: identity_fn
+2025-11-23 16:40:28,529 - DEBUG - Executing step 10: formatter_tool.collect_script_inputs
+2025-11-23 16:40:28,529 - DEBUG - Resolving params: {}
+2025-11-23 16:40:28,529 - DEBUG - Resolving value: dict = {}
+2025-11-23 16:40:28,530 - DEBUG - Resolving dict with 0 items
+2025-11-23 16:40:28,530 - DEBUG - Resolved params: {}
+2025-11-23 16:40:28,530 - DEBUG - Step 10 resolved params: {}
+2025-11-23 16:40:28,530 - DEBUG - Executing affordance: formatter_tool.collect_script_inputs with params: {}
+2025-11-23 16:40:28,530 - DEBUG - Getting affordance: formatter_tool.collect_script_inputs
+2025-11-23 16:40:28,530 - DEBUG - Resolving affordance: formatter_tool.collect_script_inputs
+2025-11-23 16:40:28,530 - DEBUG - Resolved affordance formatter_tool.collect_script_inputs -> tool: formatter_tool, output_var: result
+2025-11-23 16:40:28,530 - DEBUG - Running affordance formatter_tool.collect_script_inputs with runtime_params: {}
+2025-11-23 16:40:28,530 - DEBUG - Merged params for formatter_tool.collect_script_inputs: {}
+2025-11-23 16:40:28,531 - DEBUG - Getting tool provider for: formatter_tool
+2025-11-23 16:40:28,531 - DEBUG - Found tool provider at states.body.formatter_tool
+2025-11-23 16:40:28,531 - DEBUG - Executing call_code for formatter_tool.collect_script_inputs: result = tool.collect_script_inputs...
+2025-11-23 16:40:28,531 - DEBUG - Affordance formatter_tool.collect_script_inputs completed, result: method
+2025-11-23 16:40:28,531 - DEBUG - Affordance formatter_tool.collect_script_inputs executed, result type: method
+2025-11-23 16:40:28,531 - DEBUG - Step 10 result type: method
+2025-11-23 16:40:28,531 - DEBUG - Storing step 10 result in meta with key: collect_inputs_fn
+2025-11-23 16:40:28,531 - DEBUG - Executing step 11: formatter_tool.wrap
+2025-11-23 16:40:28,531 - DEBUG - Resolving params: {}
+2025-11-23 16:40:28,531 - DEBUG - Resolving value: dict = {}
+2025-11-23 16:40:28,531 - DEBUG - Resolving dict with 0 items
+2025-11-23 16:40:28,531 - DEBUG - Resolved params: {}
+2025-11-23 16:40:28,532 - DEBUG - Step 11 resolved params: {}
+2025-11-23 16:40:28,532 - DEBUG - Executing affordance: formatter_tool.wrap with params: {}
+2025-11-23 16:40:28,532 - DEBUG - Getting affordance: formatter_tool.wrap
+2025-11-23 16:40:28,532 - DEBUG - Resolving affordance: formatter_tool.wrap
+2025-11-23 16:40:28,532 - DEBUG - Resolved affordance formatter_tool.wrap -> tool: formatter_tool, output_var: result
+2025-11-23 16:40:28,532 - DEBUG - Running affordance formatter_tool.wrap with runtime_params: {}
+2025-11-23 16:40:28,532 - DEBUG - Merged params for formatter_tool.wrap: {}
+2025-11-23 16:40:28,532 - DEBUG - Getting tool provider for: formatter_tool
+2025-11-23 16:40:28,532 - DEBUG - Found tool provider at states.body.formatter_tool
+2025-11-23 16:40:28,532 - DEBUG - Executing call_code for formatter_tool.wrap: result = tool.wrap...
+2025-11-23 16:40:28,533 - DEBUG - Affordance formatter_tool.wrap completed, result: method
+2025-11-23 16:40:28,533 - DEBUG - Affordance formatter_tool.wrap executed, result type: method
+2025-11-23 16:40:28,533 - DEBUG - Step 11 result type: method
+2025-11-23 16:40:28,533 - DEBUG - Storing step 11 result in meta with key: wrap_fn
+2025-11-23 16:40:28,533 - DEBUG - Executing step 12: formatter_tool.parse_json
+2025-11-23 16:40:28,533 - DEBUG - Resolving params: {}
+2025-11-23 16:40:28,533 - DEBUG - Resolving value: dict = {}
+2025-11-23 16:40:28,533 - DEBUG - Resolving dict with 0 items
+2025-11-23 16:40:28,533 - DEBUG - Resolved params: {}
+2025-11-23 16:40:28,533 - DEBUG - Step 12 resolved params: {}
+2025-11-23 16:40:28,533 - DEBUG - Executing affordance: formatter_tool.parse_json with params: {}
+2025-11-23 16:40:28,533 - DEBUG - Getting affordance: formatter_tool.parse_json
+2025-11-23 16:40:28,533 - DEBUG - Resolving affordance: formatter_tool.parse_json
+2025-11-23 16:40:28,533 - DEBUG - Resolved affordance formatter_tool.parse_json -> tool: formatter_tool, output_var: result
+2025-11-23 16:40:28,533 - DEBUG - Running affordance formatter_tool.parse_json with runtime_params: {}
+2025-11-23 16:40:28,533 - DEBUG - Merged params for formatter_tool.parse_json: {}
+2025-11-23 16:40:28,533 - DEBUG - Getting tool provider for: formatter_tool
+2025-11-23 16:40:28,533 - DEBUG - Found tool provider at states.body.formatter_tool
+2025-11-23 16:40:28,533 - DEBUG - Executing call_code for formatter_tool.parse_json: import json
+result = json.loads...
+2025-11-23 16:40:28,533 - DEBUG - Affordance formatter_tool.parse_json completed, result: function
+2025-11-23 16:40:28,533 - DEBUG - Affordance formatter_tool.parse_json executed, result type: function
+2025-11-23 16:40:28,533 - DEBUG - Step 12 result type: function
+2025-11-23 16:40:28,533 - DEBUG - Storing step 12 result in meta with key: parse_json_fn
+2025-11-23 16:40:28,533 - DEBUG - Executing step 13: composition_tool.compose
+2025-11-23 16:40:28,533 - DEBUG - Resolving params: {'plan': [{'output_key': 'script_location', 'function': MetaValue(key='dict_get_fn'), 'params': {'dictionary': '__initial_input__'}, 'literal_params': {'key': 'script_location'}}, {'output_key': 'script_inputs', 'function': MetaValue(key='collect_inputs_fn'), 'params': {'all_inputs': '__initial_input__'}}, {'output_key': 'script_exists', 'function': MetaValue(key='exists_fn'), 'params': {'__positional__': 'script_location'}}, {'condition': {'key': 'script_exists', 'operator': 'is_true'}, 'output_key': 'read_result', 'function': MetaValue(key='read_fn'), 'params': {'__positional__': 'script_location'}}, {'condition': {'key': 'script_exists', 'operator': 'is_true'}, 'output_key': 'code_to_run', 'function': MetaValue(key='dict_get_fn'), 'params': {'dictionary': 'read_result'}, 'literal_params': {'key': 'content'}}, {'output_key': 'prompt_string', 'condition': {'key': 'script_exists', 'operator': 'is_false'}, 'function': MetaValue(key='template_fn'), 'params': {'__positional__': 'script_inputs'}}, {'output_key': 'raw_llm_response', 'condition': {'key': 'script_exists', 'operator': 'is_false'}, 'function': MetaValue(key='generate_fn'), 'params': {'__positional__': 'prompt_string'}}, {'output_key': 'clean_code', 'condition': {'key': 'script_exists', 'operator': 'is_false'}, 'function': MetaValue(key='clean_code_fn'), 'params': {'__positional__': 'raw_llm_response'}}, {'output_key': 'parsed_llm_json', 'condition': {'key': 'script_exists', 'operator': 'is_false'}, 'function': MetaValue(key='parse_json_fn'), 'params': {'__positional__': 'clean_code'}}, {'output_key': 'code_to_run', 'condition': {'key': 'script_exists', 'operator': 'is_false'}, 'function': MetaValue(key='dict_get_fn'), 'params': {'dictionary': 'parsed_llm_json'}, 'literal_params': {'key': 'answer'}}, {'output_key': 'save_confirmation', 'condition': {'key': 'script_exists', 'operator': 'is_false'}, 'function': MetaValue(key='save_fn'), 'params': {'content': 'code_to_run', 'location': 'script_location'}}, {'output_key': 'execution_result', 'function': MetaValue(key='function_execute_fn'), 'params': {'script_code': 'code_to_run', 'function_params': 'script_inputs'}, 'literal_params': {'function_name': 'main'}}, {'output_key': 'final_wrapped_result', 'function': MetaValue(key='wrap_fn'), 'params': {'__positional__': 'execution_result'}}], 'return_key': 'final_wrapped_result'}
+2025-11-23 16:40:28,533 - DEBUG - Resolving value: dict = {'plan': [{'output_key': 'script_location', 'function': MetaValue(key='dict_get_fn'), 'params': {'dictionary': '__initial_input__'}, 'literal_params': {'key': 'script_location'}}, {'output_key': 'script_inputs', 'function': MetaValue(key='collect_inputs_fn'), 'params': {'all_inputs': '__initial_input__'}}, {'output_key': 'script_exists', 'function': MetaValue(key='exists_fn'), 'params': {'__positional__': 'script_location'}}, {'condition': {'key': 'script_exists', 'operator': 'is_true'}, 'output_key': 'read_result', 'function': MetaValue(key='read_fn'), 'params': {'__positional__': 'script_location'}}, {'condition': {'key': 'script_exists', 'operator': 'is_true'}, 'output_key': 'code_to_run', 'function': MetaValue(key='dict_get_fn'), 'params': {'dictionary': 'read_result'}, 'literal_params': {'key': 'content'}}, {'output_key': 'prompt_string', 'condition': {'key': 'script_exists', 'operator': 'is_false'}, 'function': MetaValue(key='template_fn'), 'params': {'__positional__': 'script_inputs'}}, {'output_key': 'raw_llm_response', 'condition': {'key': 'script_exists', 'operator': 'is_false'}, 'function': MetaValue(key='generate_fn'), 'params': {'__positional__': 'prompt_string'}}, {'output_key': 'clean_code', 'condition': {'key': 'script_exists', 'operator': 'is_false'}, 'function': MetaValue(key='clean_code_fn'), 'params': {'__positional__': 'raw_llm_response'}}, {'output_key': 'parsed_llm_json', 'condition': {'key': 'script_exists', 'operator': 'is_false'}, 'function': MetaValue(key='parse_json_fn'), 'params': {'__positional__': 'clean_code'}}, {'output_key': 'code_to_run', 'condition': {'key': 'script_exists', 'operator': 'is_false'}, 'function': MetaValue(key='dict_get_fn'), 'params': {'dictionary': 'parsed_llm_json'}, 'literal_params': {'key': 'answer'}}, {'output_key': 'save_confirmation', 'condition': {'key': 'script_exists', 'operator': 'is_false'}, 'function': MetaValue(key='save_fn'), 'params': {'content': 'code_to_run', 'location': 'script_location'}}, {'output_key': 'execution_result', 'function': MetaValue(key='function_execute_fn'), 'params': {'script_code': 'code_to_run', 'function_params': 'script_inputs'}, 'literal_params': {'function_name': 'main'}}, {'output_key': 'final_wrapped_result', 'function': MetaValue(key='wrap_fn'), 'params': {'__positional__': 'execution_result'}}], 'return_key': 'final_wrapped_result'}
+2025-11-23 16:40:28,533 - DEBUG - Resolving dict with 2 items
+2025-11-23 16:40:28,533 - DEBUG - Resolving value: list = [{'output_key': 'script_location', 'function': MetaValue(key='dict_get_fn'), 'params': {'dictionary': '__initial_input__'}, 'literal_params': {'key': 'script_location'}}, {'output_key': 'script_inputs', 'function': MetaValue(key='collect_inputs_fn'), 'params': {'all_inputs': '__initial_input__'}}, {'output_key': 'script_exists', 'function': MetaValue(key='exists_fn'), 'params': {'__positional__': 'script_location'}}, {'condition': {'key': 'script_exists', 'operator': 'is_true'}, 'output_key': 'read_result', 'function': MetaValue(key='read_fn'), 'params': {'__positional__': 'script_location'}}, {'condition': {'key': 'script_exists', 'operator': 'is_true'}, 'output_key': 'code_to_run', 'function': MetaValue(key='dict_get_fn'), 'params': {'dictionary': 'read_result'}, 'literal_params': {'key': 'content'}}, {'output_key': 'prompt_string', 'condition': {'key': 'script_exists', 'operator': 'is_false'}, 'function': MetaValue(key='template_fn'), 'params': {'__positional__': 'script_inputs'}}, {'output_key': 'raw_llm_response', 'condition': {'key': 'script_exists', 'operator': 'is_false'}, 'function': MetaValue(key='generate_fn'), 'params': {'__positional__': 'prompt_string'}}, {'output_key': 'clean_code', 'condition': {'key': 'script_exists', 'operator': 'is_false'}, 'function': MetaValue(key='clean_code_fn'), 'params': {'__positional__': 'raw_llm_response'}}, {'output_key': 'parsed_llm_json', 'condition': {'key': 'script_exists', 'operator': 'is_false'}, 'function': MetaValue(key='parse_json_fn'), 'params': {'__positional__': 'clean_code'}}, {'output_key': 'code_to_run', 'condition': {'key': 'script_exists', 'operator': 'is_false'}, 'function': MetaValue(key='dict_get_fn'), 'params': {'dictionary': 'parsed_llm_json'}, 'literal_params': {'key': 'answer'}}, {'output_key': 'save_confirmation', 'condition': {'key': 'script_exists', 'operator': 'is_false'}, 'function': MetaValue(key='save_fn'), 'params': {'content': 'code_to_run', 'location': 'script_location'}}, {'output_key': 'execution_result', 'function': MetaValue(key='function_execute_fn'), 'params': {'script_code': 'code_to_run', 'function_params': 'script_inputs'}, 'literal_params': {'function_name': 'main'}}, {'output_key': 'final_wrapped_result', 'function': MetaValue(key='wrap_fn'), 'params': {'__positional__': 'execution_result'}}]
+2025-11-23 16:40:28,533 - DEBUG - Resolving list with 13 items
+2025-11-23 16:40:28,533 - DEBUG - Resolving value: dict = {'output_key': 'script_location', 'function': MetaValue(key='dict_get_fn'), 'params': {'dictionary': '__initial_input__'}, 'literal_params': {'key': 'script_location'}}
+2025-11-23 16:40:28,533 - DEBUG - Resolving dict with 4 items
+2025-11-23 16:40:28,533 - DEBUG - Resolving value: str = script_location
+2025-11-23 16:40:28,533 - DEBUG - Value is primitive type: str
+2025-11-23 16:40:28,533 - DEBUG - Resolving value: MetaValue = MetaValue(key='dict_get_fn')
+2025-11-23 16:40:28,533 - DEBUG - Resolving MetaValue with key: dict_get_fn
+2025-11-23 16:40:28,533 - DEBUG - Resolved MetaValue from meta: dict_get_fn -> method
+2025-11-23 16:40:28,533 - DEBUG - Resolving value: dict = {'dictionary': '__initial_input__'}
+2025-11-23 16:40:28,533 - DEBUG - Resolving dict with 1 items
+2025-11-23 16:40:28,533 - DEBUG - Resolving value: str = __initial_input__
+2025-11-23 16:40:28,533 - DEBUG - Value is primitive type: str
+2025-11-23 16:40:28,533 - DEBUG - Resolving value: dict = {'key': 'script_location'}
+2025-11-23 16:40:28,533 - DEBUG - Resolving dict with 1 items
+2025-11-23 16:40:28,533 - DEBUG - Resolving value: str = script_location
+2025-11-23 16:40:28,533 - DEBUG - Value is primitive type: str
+2025-11-23 16:40:28,533 - DEBUG - Resolving value: dict = {'output_key': 'script_inputs', 'function': MetaValue(key='collect_inputs_fn'), 'params': {'all_inputs': '__initial_input__'}}
+2025-11-23 16:40:28,533 - DEBUG - Resolving dict with 3 items
+2025-11-23 16:40:28,533 - DEBUG - Resolving value: str = script_inputs
+2025-11-23 16:40:28,533 - DEBUG - Value is primitive type: str
+2025-11-23 16:40:28,533 - DEBUG - Resolving value: MetaValue = MetaValue(key='collect_inputs_fn')
+2025-11-23 16:40:28,533 - DEBUG - Resolving MetaValue with key: collect_inputs_fn
+2025-11-23 16:40:28,533 - DEBUG - Resolved MetaValue from meta: collect_inputs_fn -> method
+2025-11-23 16:40:28,533 - DEBUG - Resolving value: dict = {'all_inputs': '__initial_input__'}
+2025-11-23 16:40:28,533 - DEBUG - Resolving dict with 1 items
+2025-11-23 16:40:28,533 - DEBUG - Resolving value: str = __initial_input__
+2025-11-23 16:40:28,533 - DEBUG - Value is primitive type: str
+2025-11-23 16:40:28,533 - DEBUG - Resolving value: dict = {'output_key': 'script_exists', 'function': MetaValue(key='exists_fn'), 'params': {'__positional__': 'script_location'}}
+2025-11-23 16:40:28,533 - DEBUG - Resolving dict with 3 items
+2025-11-23 16:40:28,533 - DEBUG - Resolving value: str = script_exists
+2025-11-23 16:40:28,533 - DEBUG - Value is primitive type: str
+2025-11-23 16:40:28,533 - DEBUG - Resolving value: MetaValue = MetaValue(key='exists_fn')
+2025-11-23 16:40:28,533 - DEBUG - Resolving MetaValue with key: exists_fn
+2025-11-23 16:40:28,533 - DEBUG - Resolved MetaValue from meta: exists_fn -> method
+2025-11-23 16:40:28,533 - DEBUG - Resolving value: dict = {'__positional__': 'script_location'}
+2025-11-23 16:40:28,533 - DEBUG - Resolving dict with 1 items
+2025-11-23 16:40:28,533 - DEBUG - Resolving value: str = script_location
+2025-11-23 16:40:28,533 - DEBUG - Value is primitive type: str
+2025-11-23 16:40:28,533 - DEBUG - Resolving value: dict = {'condition': {'key': 'script_exists', 'operator': 'is_true'}, 'output_key': 'read_result', 'function': MetaValue(key='read_fn'), 'params': {'__positional__': 'script_location'}}
+2025-11-23 16:40:28,533 - DEBUG - Resolving dict with 4 items
+2025-11-23 16:40:28,533 - DEBUG - Resolving value: dict = {'key': 'script_exists', 'operator': 'is_true'}
+2025-11-23 16:40:28,533 - DEBUG - Resolving dict with 2 items
+2025-11-23 16:40:28,533 - DEBUG - Resolving value: str = script_exists
+2025-11-23 16:40:28,533 - DEBUG - Value is primitive type: str
+2025-11-23 16:40:28,533 - DEBUG - Resolving value: str = is_true
+2025-11-23 16:40:28,533 - DEBUG - Value is primitive type: str
+2025-11-23 16:40:28,533 - DEBUG - Resolving value: str = read_result
+2025-11-23 16:40:28,533 - DEBUG - Value is primitive type: str
+2025-11-23 16:40:28,533 - DEBUG - Resolving value: MetaValue = MetaValue(key='read_fn')
+2025-11-23 16:40:28,533 - DEBUG - Resolving MetaValue with key: read_fn
+2025-11-23 16:40:28,533 - DEBUG - Resolved MetaValue from meta: read_fn -> method
+2025-11-23 16:40:28,533 - DEBUG - Resolving value: dict = {'__positional__': 'script_location'}
+2025-11-23 16:40:28,533 - DEBUG - Resolving dict with 1 items
+2025-11-23 16:40:28,533 - DEBUG - Resolving value: str = script_location
+2025-11-23 16:40:28,533 - DEBUG - Value is primitive type: str
+2025-11-23 16:40:28,533 - DEBUG - Resolving value: dict = {'condition': {'key': 'script_exists', 'operator': 'is_true'}, 'output_key': 'code_to_run', 'function': MetaValue(key='dict_get_fn'), 'params': {'dictionary': 'read_result'}, 'literal_params': {'key': 'content'}}
+2025-11-23 16:40:28,533 - DEBUG - Resolving dict with 5 items
+2025-11-23 16:40:28,533 - DEBUG - Resolving value: dict = {'key': 'script_exists', 'operator': 'is_true'}
+2025-11-23 16:40:28,533 - DEBUG - Resolving dict with 2 items
+2025-11-23 16:40:28,533 - DEBUG - Resolving value: str = script_exists
+2025-11-23 16:40:28,533 - DEBUG - Value is primitive type: str
+2025-11-23 16:40:28,533 - DEBUG - Resolving value: str = is_true
+2025-11-23 16:40:28,533 - DEBUG - Value is primitive type: str
+2025-11-23 16:40:28,533 - DEBUG - Resolving value: str = code_to_run
+2025-11-23 16:40:28,533 - DEBUG - Value is primitive type: str
+2025-11-23 16:40:28,533 - DEBUG - Resolving value: MetaValue = MetaValue(key='dict_get_fn')
+2025-11-23 16:40:28,533 - DEBUG - Resolving MetaValue with key: dict_get_fn
+2025-11-23 16:40:28,533 - DEBUG - Resolved MetaValue from meta: dict_get_fn -> method
+2025-11-23 16:40:28,533 - DEBUG - Resolving value: dict = {'dictionary': 'read_result'}
+2025-11-23 16:40:28,533 - DEBUG - Resolving dict with 1 items
+2025-11-23 16:40:28,533 - DEBUG - Resolving value: str = read_result
+2025-11-23 16:40:28,533 - DEBUG - Value is primitive type: str
+2025-11-23 16:40:28,533 - DEBUG - Resolving value: dict = {'key': 'content'}
+2025-11-23 16:40:28,533 - DEBUG - Resolving dict with 1 items
+2025-11-23 16:40:28,533 - DEBUG - Resolving value: str = content
+2025-11-23 16:40:28,533 - DEBUG - Value is primitive type: str
+2025-11-23 16:40:28,533 - DEBUG - Resolving value: dict = {'output_key': 'prompt_string', 'condition': {'key': 'script_exists', 'operator': 'is_false'}, 'function': MetaValue(key='template_fn'), 'params': {'__positional__': 'script_inputs'}}
+2025-11-23 16:40:28,533 - DEBUG - Resolving dict with 4 items
+2025-11-23 16:40:28,533 - DEBUG - Resolving value: str = prompt_string
+2025-11-23 16:40:28,533 - DEBUG - Value is primitive type: str
+2025-11-23 16:40:28,533 - DEBUG - Resolving value: dict = {'key': 'script_exists', 'operator': 'is_false'}
+2025-11-23 16:40:28,533 - DEBUG - Resolving dict with 2 items
+2025-11-23 16:40:28,533 - DEBUG - Resolving value: str = script_exists
+2025-11-23 16:40:28,533 - DEBUG - Value is primitive type: str
+2025-11-23 16:40:28,533 - DEBUG - Resolving value: str = is_false
+2025-11-23 16:40:28,533 - DEBUG - Value is primitive type: str
+2025-11-23 16:40:28,533 - DEBUG - Resolving value: MetaValue = MetaValue(key='template_fn')
+2025-11-23 16:40:28,533 - DEBUG - Resolving MetaValue with key: template_fn
+2025-11-23 16:40:28,533 - DEBUG - Resolved MetaValue from meta: template_fn -> function
+2025-11-23 16:40:28,533 - DEBUG - Resolving value: dict = {'__positional__': 'script_inputs'}
+2025-11-23 16:40:28,533 - DEBUG - Resolving dict with 1 items
+2025-11-23 16:40:28,533 - DEBUG - Resolving value: str = script_inputs
+2025-11-23 16:40:28,533 - DEBUG - Value is primitive type: str
+2025-11-23 16:40:28,533 - DEBUG - Resolving value: dict = {'output_key': 'raw_llm_response', 'condition': {'key': 'script_exists', 'operator': 'is_false'}, 'function': MetaValue(key='generate_fn'), 'params': {'__positional__': 'prompt_string'}}
+2025-11-23 16:40:28,533 - DEBUG - Resolving dict with 4 items
+2025-11-23 16:40:28,533 - DEBUG - Resolving value: str = raw_llm_response
+2025-11-23 16:40:28,533 - DEBUG - Value is primitive type: str
+2025-11-23 16:40:28,533 - DEBUG - Resolving value: dict = {'key': 'script_exists', 'operator': 'is_false'}
+2025-11-23 16:40:28,533 - DEBUG - Resolving dict with 2 items
+2025-11-23 16:40:28,533 - DEBUG - Resolving value: str = script_exists
+2025-11-23 16:40:28,533 - DEBUG - Value is primitive type: str
+2025-11-23 16:40:28,533 - DEBUG - Resolving value: str = is_false
+2025-11-23 16:40:28,533 - DEBUG - Value is primitive type: str
+2025-11-23 16:40:28,533 - DEBUG - Resolving value: MetaValue = MetaValue(key='generate_fn')
+2025-11-23 16:40:28,533 - DEBUG - Resolving MetaValue with key: generate_fn
+2025-11-23 16:40:28,533 - DEBUG - Resolved MetaValue from meta: generate_fn -> method
+2025-11-23 16:40:28,533 - DEBUG - Resolving value: dict = {'__positional__': 'prompt_string'}
+2025-11-23 16:40:28,533 - DEBUG - Resolving dict with 1 items
+2025-11-23 16:40:28,533 - DEBUG - Resolving value: str = prompt_string
+2025-11-23 16:40:28,533 - DEBUG - Value is primitive type: str
+2025-11-23 16:40:28,533 - DEBUG - Resolving value: dict = {'output_key': 'clean_code', 'condition': {'key': 'script_exists', 'operator': 'is_false'}, 'function': MetaValue(key='clean_code_fn'), 'params': {'__positional__': 'raw_llm_response'}}
+2025-11-23 16:40:28,533 - DEBUG - Resolving dict with 4 items
+2025-11-23 16:40:28,533 - DEBUG - Resolving value: str = clean_code
+2025-11-23 16:40:28,533 - DEBUG - Value is primitive type: str
+2025-11-23 16:40:28,533 - DEBUG - Resolving value: dict = {'key': 'script_exists', 'operator': 'is_false'}
+2025-11-23 16:40:28,533 - DEBUG - Resolving dict with 2 items
+2025-11-23 16:40:28,533 - DEBUG - Resolving value: str = script_exists
+2025-11-23 16:40:28,533 - DEBUG - Value is primitive type: str
+2025-11-23 16:40:28,533 - DEBUG - Resolving value: str = is_false
+2025-11-23 16:40:28,533 - DEBUG - Value is primitive type: str
+2025-11-23 16:40:28,533 - DEBUG - Resolving value: MetaValue = MetaValue(key='clean_code_fn')
+2025-11-23 16:40:28,533 - DEBUG - Resolving MetaValue with key: clean_code_fn
+2025-11-23 16:40:28,533 - DEBUG - Resolved MetaValue from meta: clean_code_fn -> method
+2025-11-23 16:40:28,533 - DEBUG - Resolving value: dict = {'__positional__': 'raw_llm_response'}
+2025-11-23 16:40:28,533 - DEBUG - Resolving dict with 1 items
+2025-11-23 16:40:28,533 - DEBUG - Resolving value: str = raw_llm_response
+2025-11-23 16:40:28,533 - DEBUG - Value is primitive type: str
+2025-11-23 16:40:28,533 - DEBUG - Resolving value: dict = {'output_key': 'parsed_llm_json', 'condition': {'key': 'script_exists', 'operator': 'is_false'}, 'function': MetaValue(key='parse_json_fn'), 'params': {'__positional__': 'clean_code'}}
+2025-11-23 16:40:28,533 - DEBUG - Resolving dict with 4 items
+2025-11-23 16:40:28,533 - DEBUG - Resolving value: str = parsed_llm_json
+2025-11-23 16:40:28,533 - DEBUG - Value is primitive type: str
+2025-11-23 16:40:28,533 - DEBUG - Resolving value: dict = {'key': 'script_exists', 'operator': 'is_false'}
+2025-11-23 16:40:28,533 - DEBUG - Resolving dict with 2 items
+2025-11-23 16:40:28,533 - DEBUG - Resolving value: str = script_exists
+2025-11-23 16:40:28,533 - DEBUG - Value is primitive type: str
+2025-11-23 16:40:28,533 - DEBUG - Resolving value: str = is_false
+2025-11-23 16:40:28,533 - DEBUG - Value is primitive type: str
+2025-11-23 16:40:28,533 - DEBUG - Resolving value: MetaValue = MetaValue(key='parse_json_fn')
+2025-11-23 16:40:28,533 - DEBUG - Resolving MetaValue with key: parse_json_fn
+2025-11-23 16:40:28,533 - DEBUG - Resolved MetaValue from meta: parse_json_fn -> function
+2025-11-23 16:40:28,533 - DEBUG - Resolving value: dict = {'__positional__': 'clean_code'}
+2025-11-23 16:40:28,533 - DEBUG - Resolving dict with 1 items
+2025-11-23 16:40:28,549 - DEBUG - Resolving value: str = clean_code
+2025-11-23 16:40:28,549 - DEBUG - Value is primitive type: str
+2025-11-23 16:40:28,549 - DEBUG - Resolving value: dict = {'output_key': 'code_to_run', 'condition': {'key': 'script_exists', 'operator': 'is_false'}, 'function': MetaValue(key='dict_get_fn'), 'params': {'dictionary': 'parsed_llm_json'}, 'literal_params': {'key': 'answer'}}
+2025-11-23 16:40:28,549 - DEBUG - Resolving dict with 5 items
+2025-11-23 16:40:28,549 - DEBUG - Resolving value: str = code_to_run
+2025-11-23 16:40:28,549 - DEBUG - Value is primitive type: str
+2025-11-23 16:40:28,549 - DEBUG - Resolving value: dict = {'key': 'script_exists', 'operator': 'is_false'}
+2025-11-23 16:40:28,549 - DEBUG - Resolving dict with 2 items
+2025-11-23 16:40:28,549 - DEBUG - Resolving value: str = script_exists
+2025-11-23 16:40:28,549 - DEBUG - Value is primitive type: str
+2025-11-23 16:40:28,549 - DEBUG - Resolving value: str = is_false
+2025-11-23 16:40:28,549 - DEBUG - Value is primitive type: str
+2025-11-23 16:40:28,549 - DEBUG - Resolving value: MetaValue = MetaValue(key='dict_get_fn')
+2025-11-23 16:40:28,549 - DEBUG - Resolving MetaValue with key: dict_get_fn
+2025-11-23 16:40:28,549 - DEBUG - Resolved MetaValue from meta: dict_get_fn -> method
+2025-11-23 16:40:28,549 - DEBUG - Resolving value: dict = {'dictionary': 'parsed_llm_json'}
+2025-11-23 16:40:28,549 - DEBUG - Resolving dict with 1 items
+2025-11-23 16:40:28,549 - DEBUG - Resolving value: str = parsed_llm_json
+2025-11-23 16:40:28,549 - DEBUG - Value is primitive type: str
+2025-11-23 16:40:28,549 - DEBUG - Resolving value: dict = {'key': 'answer'}
+2025-11-23 16:40:28,549 - DEBUG - Resolving dict with 1 items
+2025-11-23 16:40:28,549 - DEBUG - Resolving value: str = answer
+2025-11-23 16:40:28,549 - DEBUG - Value is primitive type: str
+2025-11-23 16:40:28,549 - DEBUG - Resolving value: dict = {'output_key': 'save_confirmation', 'condition': {'key': 'script_exists', 'operator': 'is_false'}, 'function': MetaValue(key='save_fn'), 'params': {'content': 'code_to_run', 'location': 'script_location'}}
+2025-11-23 16:40:28,549 - DEBUG - Resolving dict with 4 items
+2025-11-23 16:40:28,549 - DEBUG - Resolving value: str = save_confirmation
+2025-11-23 16:40:28,549 - DEBUG - Value is primitive type: str
+2025-11-23 16:40:28,549 - DEBUG - Resolving value: dict = {'key': 'script_exists', 'operator': 'is_false'}
+2025-11-23 16:40:28,549 - DEBUG - Resolving dict with 2 items
+2025-11-23 16:40:28,549 - DEBUG - Resolving value: str = script_exists
+2025-11-23 16:40:28,549 - DEBUG - Value is primitive type: str
+2025-11-23 16:40:28,549 - DEBUG - Resolving value: str = is_false
+2025-11-23 16:40:28,549 - DEBUG - Value is primitive type: str
+2025-11-23 16:40:28,549 - DEBUG - Resolving value: MetaValue = MetaValue(key='save_fn')
+2025-11-23 16:40:28,549 - DEBUG - Resolving MetaValue with key: save_fn
+2025-11-23 16:40:28,549 - DEBUG - Resolved MetaValue from meta: save_fn -> method
+2025-11-23 16:40:28,549 - DEBUG - Resolving value: dict = {'content': 'code_to_run', 'location': 'script_location'}
+2025-11-23 16:40:28,549 - DEBUG - Resolving dict with 2 items
+2025-11-23 16:40:28,549 - DEBUG - Resolving value: str = code_to_run
+2025-11-23 16:40:28,549 - DEBUG - Value is primitive type: str
+2025-11-23 16:40:28,549 - DEBUG - Resolving value: str = script_location
+2025-11-23 16:40:28,549 - DEBUG - Value is primitive type: str
+2025-11-23 16:40:28,549 - DEBUG - Resolving value: dict = {'output_key': 'execution_result', 'function': MetaValue(key='function_execute_fn'), 'params': {'script_code': 'code_to_run', 'function_params': 'script_inputs'}, 'literal_params': {'function_name': 'main'}}
+2025-11-23 16:40:28,549 - DEBUG - Resolving dict with 4 items
+2025-11-23 16:40:28,549 - DEBUG - Resolving value: str = execution_result
+2025-11-23 16:40:28,549 - DEBUG - Value is primitive type: str
+2025-11-23 16:40:28,549 - DEBUG - Resolving value: MetaValue = MetaValue(key='function_execute_fn')
+2025-11-23 16:40:28,549 - DEBUG - Resolving MetaValue with key: function_execute_fn
+2025-11-23 16:40:28,549 - DEBUG - Resolved MetaValue from meta: function_execute_fn -> method
+2025-11-23 16:40:28,549 - DEBUG - Resolving value: dict = {'script_code': 'code_to_run', 'function_params': 'script_inputs'}
+2025-11-23 16:40:28,549 - DEBUG - Resolving dict with 2 items
+2025-11-23 16:40:28,549 - DEBUG - Resolving value: str = code_to_run
+2025-11-23 16:40:28,549 - DEBUG - Value is primitive type: str
+2025-11-23 16:40:28,549 - DEBUG - Resolving value: str = script_inputs
+2025-11-23 16:40:28,549 - DEBUG - Value is primitive type: str
+2025-11-23 16:40:28,549 - DEBUG - Resolving value: dict = {'function_name': 'main'}
+2025-11-23 16:40:28,549 - DEBUG - Resolving dict with 1 items
+2025-11-23 16:40:28,549 - DEBUG - Resolving value: str = main
+2025-11-23 16:40:28,549 - DEBUG - Value is primitive type: str
+2025-11-23 16:40:28,549 - DEBUG - Resolving value: dict = {'output_key': 'final_wrapped_result', 'function': MetaValue(key='wrap_fn'), 'params': {'__positional__': 'execution_result'}}
+2025-11-23 16:40:28,549 - DEBUG - Resolving dict with 3 items
+2025-11-23 16:40:28,549 - DEBUG - Resolving value: str = final_wrapped_result
+2025-11-23 16:40:28,549 - DEBUG - Value is primitive type: str
+2025-11-23 16:40:28,549 - DEBUG - Resolving value: MetaValue = MetaValue(key='wrap_fn')
+2025-11-23 16:40:28,549 - DEBUG - Resolving MetaValue with key: wrap_fn
+2025-11-23 16:40:28,549 - DEBUG - Resolved MetaValue from meta: wrap_fn -> method
+2025-11-23 16:40:28,549 - DEBUG - Resolving value: dict = {'__positional__': 'execution_result'}
+2025-11-23 16:40:28,549 - DEBUG - Resolving dict with 1 items
+2025-11-23 16:40:28,549 - DEBUG - Resolving value: str = execution_result
+2025-11-23 16:40:28,549 - DEBUG - Value is primitive type: str
+2025-11-23 16:40:28,549 - DEBUG - Resolving value: str = final_wrapped_result
+2025-11-23 16:40:28,549 - DEBUG - Value is primitive type: str
+2025-11-23 16:40:28,549 - DEBUG - Resolved params: {'plan': [{'output_key': 'script_location', 'function': <bound method FormatterTool.get of <infra._agent._models._formatter_tool.FormatterTool object at 0x00000290762C81D0>>, 'params': {'dictionary': '__initial_input__'}, 'literal_params': {'key': 'script_location'}}, {'output_key': 'script_inputs', 'function': <bound method FormatterTool.collect_script_inputs of <infra._agent._models._formatter_tool.FormatterTool object at 0x00000290762C81D0>>, 'params': {'all_inputs': '__initial_input__'}}, {'output_key': 'script_exists', 'function': <bound method FileSystemTool.exists of <infra._agent._models._file_system.FileSystemTool object at 0x00000290762C8150>>, 'params': {'__positional__': 'script_location'}}, {'condition': {'key': 'script_exists', 'operator': 'is_true'}, 'output_key': 'read_result', 'function': <bound method FileSystemTool.read of <infra._agent._models._file_system.FileSystemTool object at 0x00000290762C8150>>, 'params': {'__positional__': 'script_location'}}, {'condition': {'key': 'script_exists', 'operator': 'is_true'}, 'output_key': 'code_to_run', 'function': <bound method FormatterTool.get of <infra._agent._models._formatter_tool.FormatterTool object at 0x00000290762C81D0>>, 'params': {'dictionary': 'read_result'}, 'literal_params': {'key': 'content'}}, {'output_key': 'prompt_string', 'condition': {'key': 'script_exists', 'operator': 'is_false'}, 'function': <function FormatterTool.create_template_function.<locals>.substitute_fn at 0x00000290762C2DE0>, 'params': {'__positional__': 'script_inputs'}}, {'output_key': 'raw_llm_response', 'condition': {'key': 'script_exists', 'operator': 'is_false'}, 'function': <bound method LanguageModel.generate of <infra._agent._models._language_models.LanguageModel object at 0x00000290760AB110>>, 'params': {'__positional__': 'prompt_string'}}, {'output_key': 'clean_code', 'condition': {'key': 'script_exists', 'operator': 'is_false'}, 'function': <bound method FormatterTool.clean_code of <infra._agent._models._formatter_tool.FormatterTool object at 0x00000290762C81D0>>, 'params': {'__positional__': 'raw_llm_response'}}, {'output_key': 'parsed_llm_json', 'condition': {'key': 'script_exists', 'operator': 'is_false'}, 'function': <function loads at 0x00000290748E4680>, 'params': {'__positional__': 'clean_code'}}, {'output_key': 'code_to_run', 'condition': {'key': 'script_exists', 'operator': 'is_false'}, 'function': <bound method FormatterTool.get of <infra._agent._models._formatter_tool.FormatterTool object at 0x00000290762C81D0>>, 'params': {'dictionary': 'parsed_llm_json'}, 'literal_params': {'key': 'answer'}}, {'output_key': 'save_confirmation', 'condition': {'key': 'script_exists', 'operator': 'is_false'}, 'function': <bound method FileSystemTool.save of <infra._agent._models._file_system.FileSystemTool object at 0x00000290762C8150>>, 'params': {'content': 'code_to_run', 'location': 'script_location'}}, {'output_key': 'execution_result', 'function': <bound method PythonInterpreterTool.function_execute of <infra._agent._models._python_interpreter.PythonInterpreterTool object at 0x00000290762C8190>>, 'params': {'script_code': 'code_to_run', 'function_params': 'script_inputs'}, 'literal_params': {'function_name': 'main'}}, {'output_key': 'final_wrapped_result', 'function': <bound method FormatterTool.wrap of <infra._agent._models._formatter_tool.FormatterTool object at 0x00000290762C81D0>>, 'params': {'__positional__': 'execution_result'}}], 'return_key': 'final_wrapped_result'}
+2025-11-23 16:40:28,549 - DEBUG - Step 13 resolved params: {'plan': [{'output_key': 'script_location', 'function': <bound method FormatterTool.get of <infra._agent._models._formatter_tool.FormatterTool object at 0x00000290762C81D0>>, 'params': {'dictionary': '__initial_input__'}, 'literal_params': {'key': 'script_location'}}, {'output_key': 'script_inputs', 'function': <bound method FormatterTool.collect_script_inputs of <infra._agent._models._formatter_tool.FormatterTool object at 0x00000290762C81D0>>, 'params': {'all_inputs': '__initial_input__'}}, {'output_key': 'script_exists', 'function': <bound method FileSystemTool.exists of <infra._agent._models._file_system.FileSystemTool object at 0x00000290762C8150>>, 'params': {'__positional__': 'script_location'}}, {'condition': {'key': 'script_exists', 'operator': 'is_true'}, 'output_key': 'read_result', 'function': <bound method FileSystemTool.read of <infra._agent._models._file_system.FileSystemTool object at 0x00000290762C8150>>, 'params': {'__positional__': 'script_location'}}, {'condition': {'key': 'script_exists', 'operator': 'is_true'}, 'output_key': 'code_to_run', 'function': <bound method FormatterTool.get of <infra._agent._models._formatter_tool.FormatterTool object at 0x00000290762C81D0>>, 'params': {'dictionary': 'read_result'}, 'literal_params': {'key': 'content'}}, {'output_key': 'prompt_string', 'condition': {'key': 'script_exists', 'operator': 'is_false'}, 'function': <function FormatterTool.create_template_function.<locals>.substitute_fn at 0x00000290762C2DE0>, 'params': {'__positional__': 'script_inputs'}}, {'output_key': 'raw_llm_response', 'condition': {'key': 'script_exists', 'operator': 'is_false'}, 'function': <bound method LanguageModel.generate of <infra._agent._models._language_models.LanguageModel object at 0x00000290760AB110>>, 'params': {'__positional__': 'prompt_string'}}, {'output_key': 'clean_code', 'condition': {'key': 'script_exists', 'operator': 'is_false'}, 'function': <bound method FormatterTool.clean_code of <infra._agent._models._formatter_tool.FormatterTool object at 0x00000290762C81D0>>, 'params': {'__positional__': 'raw_llm_response'}}, {'output_key': 'parsed_llm_json', 'condition': {'key': 'script_exists', 'operator': 'is_false'}, 'function': <function loads at 0x00000290748E4680>, 'params': {'__positional__': 'clean_code'}}, {'output_key': 'code_to_run', 'condition': {'key': 'script_exists', 'operator': 'is_false'}, 'function': <bound method FormatterTool.get of <infra._agent._models._formatter_tool.FormatterTool object at 0x00000290762C81D0>>, 'params': {'dictionary': 'parsed_llm_json'}, 'literal_params': {'key': 'answer'}}, {'output_key': 'save_confirmation', 'condition': {'key': 'script_exists', 'operator': 'is_false'}, 'function': <bound method FileSystemTool.save of <infra._agent._models._file_system.FileSystemTool object at 0x00000290762C8150>>, 'params': {'content': 'code_to_run', 'location': 'script_location'}}, {'output_key': 'execution_result', 'function': <bound method PythonInterpreterTool.function_execute of <infra._agent._models._python_interpreter.PythonInterpreterTool object at 0x00000290762C8190>>, 'params': {'script_code': 'code_to_run', 'function_params': 'script_inputs'}, 'literal_params': {'function_name': 'main'}}, {'output_key': 'final_wrapped_result', 'function': <bound method FormatterTool.wrap of <infra._agent._models._formatter_tool.FormatterTool object at 0x00000290762C81D0>>, 'params': {'__positional__': 'execution_result'}}], 'return_key': 'final_wrapped_result'}
+2025-11-23 16:40:28,549 - DEBUG - Executing affordance: composition_tool.compose with params: {'plan': [{'output_key': 'script_location', 'function': <bound method FormatterTool.get of <infra._agent._models._formatter_tool.FormatterTool object at 0x00000290762C81D0>>, 'params': {'dictionary': '__initial_input__'}, 'literal_params': {'key': 'script_location'}}, {'output_key': 'script_inputs', 'function': <bound method FormatterTool.collect_script_inputs of <infra._agent._models._formatter_tool.FormatterTool object at 0x00000290762C81D0>>, 'params': {'all_inputs': '__initial_input__'}}, {'output_key': 'script_exists', 'function': <bound method FileSystemTool.exists of <infra._agent._models._file_system.FileSystemTool object at 0x00000290762C8150>>, 'params': {'__positional__': 'script_location'}}, {'condition': {'key': 'script_exists', 'operator': 'is_true'}, 'output_key': 'read_result', 'function': <bound method FileSystemTool.read of <infra._agent._models._file_system.FileSystemTool object at 0x00000290762C8150>>, 'params': {'__positional__': 'script_location'}}, {'condition': {'key': 'script_exists', 'operator': 'is_true'}, 'output_key': 'code_to_run', 'function': <bound method FormatterTool.get of <infra._agent._models._formatter_tool.FormatterTool object at 0x00000290762C81D0>>, 'params': {'dictionary': 'read_result'}, 'literal_params': {'key': 'content'}}, {'output_key': 'prompt_string', 'condition': {'key': 'script_exists', 'operator': 'is_false'}, 'function': <function FormatterTool.create_template_function.<locals>.substitute_fn at 0x00000290762C2DE0>, 'params': {'__positional__': 'script_inputs'}}, {'output_key': 'raw_llm_response', 'condition': {'key': 'script_exists', 'operator': 'is_false'}, 'function': <bound method LanguageModel.generate of <infra._agent._models._language_models.LanguageModel object at 0x00000290760AB110>>, 'params': {'__positional__': 'prompt_string'}}, {'output_key': 'clean_code', 'condition': {'key': 'script_exists', 'operator': 'is_false'}, 'function': <bound method FormatterTool.clean_code of <infra._agent._models._formatter_tool.FormatterTool object at 0x00000290762C81D0>>, 'params': {'__positional__': 'raw_llm_response'}}, {'output_key': 'parsed_llm_json', 'condition': {'key': 'script_exists', 'operator': 'is_false'}, 'function': <function loads at 0x00000290748E4680>, 'params': {'__positional__': 'clean_code'}}, {'output_key': 'code_to_run', 'condition': {'key': 'script_exists', 'operator': 'is_false'}, 'function': <bound method FormatterTool.get of <infra._agent._models._formatter_tool.FormatterTool object at 0x00000290762C81D0>>, 'params': {'dictionary': 'parsed_llm_json'}, 'literal_params': {'key': 'answer'}}, {'output_key': 'save_confirmation', 'condition': {'key': 'script_exists', 'operator': 'is_false'}, 'function': <bound method FileSystemTool.save of <infra._agent._models._file_system.FileSystemTool object at 0x00000290762C8150>>, 'params': {'content': 'code_to_run', 'location': 'script_location'}}, {'output_key': 'execution_result', 'function': <bound method PythonInterpreterTool.function_execute of <infra._agent._models._python_interpreter.PythonInterpreterTool object at 0x00000290762C8190>>, 'params': {'script_code': 'code_to_run', 'function_params': 'script_inputs'}, 'literal_params': {'function_name': 'main'}}, {'output_key': 'final_wrapped_result', 'function': <bound method FormatterTool.wrap of <infra._agent._models._formatter_tool.FormatterTool object at 0x00000290762C81D0>>, 'params': {'__positional__': 'execution_result'}}], 'return_key': 'final_wrapped_result'}
+2025-11-23 16:40:28,549 - DEBUG - Getting affordance: composition_tool.compose
+2025-11-23 16:40:28,549 - DEBUG - Resolving affordance: composition_tool.compose
+2025-11-23 16:40:28,549 - DEBUG - Resolved affordance composition_tool.compose -> tool: composition_tool, output_var: result
+2025-11-23 16:40:28,549 - DEBUG - Running affordance composition_tool.compose with runtime_params: {'plan': [{'output_key': 'script_location', 'function': <bound method FormatterTool.get of <infra._agent._models._formatter_tool.FormatterTool object at 0x00000290762C81D0>>, 'params': {'dictionary': '__initial_input__'}, 'literal_params': {'key': 'script_location'}}, {'output_key': 'script_inputs', 'function': <bound method FormatterTool.collect_script_inputs of <infra._agent._models._formatter_tool.FormatterTool object at 0x00000290762C81D0>>, 'params': {'all_inputs': '__initial_input__'}}, {'output_key': 'script_exists', 'function': <bound method FileSystemTool.exists of <infra._agent._models._file_system.FileSystemTool object at 0x00000290762C8150>>, 'params': {'__positional__': 'script_location'}}, {'condition': {'key': 'script_exists', 'operator': 'is_true'}, 'output_key': 'read_result', 'function': <bound method FileSystemTool.read of <infra._agent._models._file_system.FileSystemTool object at 0x00000290762C8150>>, 'params': {'__positional__': 'script_location'}}, {'condition': {'key': 'script_exists', 'operator': 'is_true'}, 'output_key': 'code_to_run', 'function': <bound method FormatterTool.get of <infra._agent._models._formatter_tool.FormatterTool object at 0x00000290762C81D0>>, 'params': {'dictionary': 'read_result'}, 'literal_params': {'key': 'content'}}, {'output_key': 'prompt_string', 'condition': {'key': 'script_exists', 'operator': 'is_false'}, 'function': <function FormatterTool.create_template_function.<locals>.substitute_fn at 0x00000290762C2DE0>, 'params': {'__positional__': 'script_inputs'}}, {'output_key': 'raw_llm_response', 'condition': {'key': 'script_exists', 'operator': 'is_false'}, 'function': <bound method LanguageModel.generate of <infra._agent._models._language_models.LanguageModel object at 0x00000290760AB110>>, 'params': {'__positional__': 'prompt_string'}}, {'output_key': 'clean_code', 'condition': {'key': 'script_exists', 'operator': 'is_false'}, 'function': <bound method FormatterTool.clean_code of <infra._agent._models._formatter_tool.FormatterTool object at 0x00000290762C81D0>>, 'params': {'__positional__': 'raw_llm_response'}}, {'output_key': 'parsed_llm_json', 'condition': {'key': 'script_exists', 'operator': 'is_false'}, 'function': <function loads at 0x00000290748E4680>, 'params': {'__positional__': 'clean_code'}}, {'output_key': 'code_to_run', 'condition': {'key': 'script_exists', 'operator': 'is_false'}, 'function': <bound method FormatterTool.get of <infra._agent._models._formatter_tool.FormatterTool object at 0x00000290762C81D0>>, 'params': {'dictionary': 'parsed_llm_json'}, 'literal_params': {'key': 'answer'}}, {'output_key': 'save_confirmation', 'condition': {'key': 'script_exists', 'operator': 'is_false'}, 'function': <bound method FileSystemTool.save of <infra._agent._models._file_system.FileSystemTool object at 0x00000290762C8150>>, 'params': {'content': 'code_to_run', 'location': 'script_location'}}, {'output_key': 'execution_result', 'function': <bound method PythonInterpreterTool.function_execute of <infra._agent._models._python_interpreter.PythonInterpreterTool object at 0x00000290762C8190>>, 'params': {'script_code': 'code_to_run', 'function_params': 'script_inputs'}, 'literal_params': {'function_name': 'main'}}, {'output_key': 'final_wrapped_result', 'function': <bound method FormatterTool.wrap of <infra._agent._models._formatter_tool.FormatterTool object at 0x00000290762C81D0>>, 'params': {'__positional__': 'execution_result'}}], 'return_key': 'final_wrapped_result'}
+2025-11-23 16:40:28,549 - DEBUG - Merged params for composition_tool.compose: {'plan': [{'output_key': 'script_location', 'function': <bound method FormatterTool.get of <infra._agent._models._formatter_tool.FormatterTool object at 0x00000290762C81D0>>, 'params': {'dictionary': '__initial_input__'}, 'literal_params': {'key': 'script_location'}}, {'output_key': 'script_inputs', 'function': <bound method FormatterTool.collect_script_inputs of <infra._agent._models._formatter_tool.FormatterTool object at 0x00000290762C81D0>>, 'params': {'all_inputs': '__initial_input__'}}, {'output_key': 'script_exists', 'function': <bound method FileSystemTool.exists of <infra._agent._models._file_system.FileSystemTool object at 0x00000290762C8150>>, 'params': {'__positional__': 'script_location'}}, {'condition': {'key': 'script_exists', 'operator': 'is_true'}, 'output_key': 'read_result', 'function': <bound method FileSystemTool.read of <infra._agent._models._file_system.FileSystemTool object at 0x00000290762C8150>>, 'params': {'__positional__': 'script_location'}}, {'condition': {'key': 'script_exists', 'operator': 'is_true'}, 'output_key': 'code_to_run', 'function': <bound method FormatterTool.get of <infra._agent._models._formatter_tool.FormatterTool object at 0x00000290762C81D0>>, 'params': {'dictionary': 'read_result'}, 'literal_params': {'key': 'content'}}, {'output_key': 'prompt_string', 'condition': {'key': 'script_exists', 'operator': 'is_false'}, 'function': <function FormatterTool.create_template_function.<locals>.substitute_fn at 0x00000290762C2DE0>, 'params': {'__positional__': 'script_inputs'}}, {'output_key': 'raw_llm_response', 'condition': {'key': 'script_exists', 'operator': 'is_false'}, 'function': <bound method LanguageModel.generate of <infra._agent._models._language_models.LanguageModel object at 0x00000290760AB110>>, 'params': {'__positional__': 'prompt_string'}}, {'output_key': 'clean_code', 'condition': {'key': 'script_exists', 'operator': 'is_false'}, 'function': <bound method FormatterTool.clean_code of <infra._agent._models._formatter_tool.FormatterTool object at 0x00000290762C81D0>>, 'params': {'__positional__': 'raw_llm_response'}}, {'output_key': 'parsed_llm_json', 'condition': {'key': 'script_exists', 'operator': 'is_false'}, 'function': <function loads at 0x00000290748E4680>, 'params': {'__positional__': 'clean_code'}}, {'output_key': 'code_to_run', 'condition': {'key': 'script_exists', 'operator': 'is_false'}, 'function': <bound method FormatterTool.get of <infra._agent._models._formatter_tool.FormatterTool object at 0x00000290762C81D0>>, 'params': {'dictionary': 'parsed_llm_json'}, 'literal_params': {'key': 'answer'}}, {'output_key': 'save_confirmation', 'condition': {'key': 'script_exists', 'operator': 'is_false'}, 'function': <bound method FileSystemTool.save of <infra._agent._models._file_system.FileSystemTool object at 0x00000290762C8150>>, 'params': {'content': 'code_to_run', 'location': 'script_location'}}, {'output_key': 'execution_result', 'function': <bound method PythonInterpreterTool.function_execute of <infra._agent._models._python_interpreter.PythonInterpreterTool object at 0x00000290762C8190>>, 'params': {'script_code': 'code_to_run', 'function_params': 'script_inputs'}, 'literal_params': {'function_name': 'main'}}, {'output_key': 'final_wrapped_result', 'function': <bound method FormatterTool.wrap of <infra._agent._models._formatter_tool.FormatterTool object at 0x00000290762C81D0>>, 'params': {'__positional__': 'execution_result'}}], 'return_key': 'final_wrapped_result'}
+2025-11-23 16:40:28,549 - DEBUG - Getting tool provider for: composition_tool
+2025-11-23 16:40:28,549 - DEBUG - Found tool provider at states.body.composition_tool
+2025-11-23 16:40:28,559 - DEBUG - Executing call_code for composition_tool.compose: result = tool.compose(plan=params['plan'], return_key=params.get('return_key'))...
+2025-11-23 16:40:28,559 - DEBUG - Affordance composition_tool.compose completed, result: function
+2025-11-23 16:40:28,559 - DEBUG - Affordance composition_tool.compose executed, result type: function
+2025-11-23 16:40:28,559 - DEBUG - Step 13 result type: function
+2025-11-23 16:40:28,559 - DEBUG - Storing step 13 result in meta with key: instruction_fn
+2025-11-23 16:40:28,559 - DEBUG - Sequence execution completed. Meta contains 13 items: ['template_fn', 'generate_fn', 'clean_code_fn', 'save_fn', 'function_execute_fn', 'dict_get_fn', 'read_fn', 'exists_fn', 'identity_fn', 'collect_inputs_fn', 'wrap_fn', 'parse_json_fn', 'instruction_fn']
+2025-11-23 16:40:28,560 - DEBUG - MFP completed. Function state after model run: [ReferenceRecordLite(step_name='IR', concept=ConceptInfoLite(id='dd56bfd8-71ea-44bd-aade-206fdc1d2cbf', name='py_exec_function', type='::({})', context='', axis_name='py_exec_function', natural_name='py_exec_function'), reference=<infra._core._reference.Reference object at 0x00000290762C9A90>, model=None), ReferenceRecordLite(step_name='MFP', concept=None, reference=<infra._core._reference.Reference object at 0x00000290762D5890>, model=None)]
+2025-11-23 16:40:28,560 - INFO - 
+--- States after MFP (Filtered by: MFP) ---
+2025-11-23 16:40:28,560 - INFO - Current Step: MFP
+2025-11-23 16:40:28,560 - INFO - Function:
+2025-11-23 16:40:28,560 - INFO -   Step Name: MFP
+2025-11-23 16:40:28,560 - INFO -     Reference Axes: ['axis_0']
+2025-11-23 16:40:28,560 - INFO -     Reference Shape: (1,)
+2025-11-23 16:40:28,560 - INFO -     Reference Tensor: [<function CompositionTool.compose.<locals>._composed_function at 0x00000290762C2F20>]
+2025-11-23 16:40:28,561 - INFO - Values:
+2025-11-23 16:40:28,561 - INFO -   (Empty or no matching records for filter)
+2025-11-23 16:40:28,561 - INFO - Context:
+2025-11-23 16:40:28,561 - INFO -   (Empty or no matching records for filter)
+2025-11-23 16:40:28,561 - INFO - Inference:
+2025-11-23 16:40:28,561 - INFO -   (Empty or no matching records for filter)
+2025-11-23 16:40:28,561 - INFO - -----------------------------------
+2025-11-23 16:40:28,561 - INFO - ---Step 4: Memory Value Perception (MVP)---
+2025-11-23 16:40:28,561 - DEBUG - Retrieved step function: MVP
+2025-11-23 16:40:28,561 - DEBUG - --- Starting MVP ---
+2025-11-23 16:40:28,562 - DEBUG - Parsed wrapper: type='script_location', id='id', content='generated_files\generated_script_prod_vertical.py'
+2025-11-23 16:40:28,562 - DEBUG - MVP completed. Final values set: <infra._core._reference.Reference object at 0x00000290762D6AD0>
+2025-11-23 16:40:28,562 - INFO - 
+--- States after MVP (Filtered by: MVP) ---
+2025-11-23 16:40:28,562 - INFO - Current Step: MVP
+2025-11-23 16:40:28,563 - INFO - Function:
+2025-11-23 16:40:28,563 - INFO -   (Empty or no matching records for filter)
+2025-11-23 16:40:28,563 - INFO - Values:
+2025-11-23 16:40:28,564 - INFO -   Step Name: MVP
+2025-11-23 16:40:28,564 - INFO -     Reference Axes: ['axis_0']
+2025-11-23 16:40:28,564 - INFO -     Reference Shape: (1,)
+2025-11-23 16:40:28,564 - INFO -     Reference Tensor: [{'script_location': 'generated_files\\generated_script_prod_vertical.py', 'input_1': '10', 'input_2': '12'}]
+2025-11-23 16:40:28,564 - INFO - Context:
+2025-11-23 16:40:28,564 - INFO -   (Empty or no matching records for filter)
+2025-11-23 16:40:28,564 - INFO - Inference:
+2025-11-23 16:40:28,565 - INFO -   (Empty or no matching records for filter)
+2025-11-23 16:40:28,565 - INFO - -----------------------------------
+2025-11-23 16:40:28,565 - INFO - ---Step 5: Tool Value Actuation (TVA)---
+2025-11-23 16:40:28,565 - DEBUG - Retrieved step function: TVA
+2025-11-23 16:40:28,565 - DEBUG - --- Composition Start ---
+2025-11-23 16:40:28,565 - DEBUG - Initial Context: {'__initial_input__': {'script_location': 'generated_files\\generated_script_prod_vertical.py', 'input_1': '10', 'input_2': '12'}}
+2025-11-23 16:40:28,566 - DEBUG - 
+--- Executing Step 1: Output Key: 'script_location' ---
+2025-11-23 16:40:28,566 - DEBUG - No condition, proceeding with execution.
+2025-11-23 16:40:28,566 - DEBUG - Calling function: get with args: 0, kwargs: dict_keys(['key', 'dictionary'])
+2025-11-23 16:40:28,566 - DEBUG - Context after step 1: {'__initial_input__': '{...3 items...}', 'script_location': 'generated_files\\generated_script_prod_vertical.py'}
+2025-11-23 16:40:28,566 - DEBUG - 
+--- Executing Step 2: Output Key: 'script_inputs' ---
+2025-11-23 16:40:28,567 - DEBUG - No condition, proceeding with execution.
+2025-11-23 16:40:28,567 - DEBUG - Calling function: collect_script_inputs with args: 0, kwargs: dict_keys(['all_inputs'])
+2025-11-23 16:40:28,567 - DEBUG - Context after step 2: {'__initial_input__': '{...3 items...}', 'script_location': 'generated_files\\generated_script_prod_vertical.py', 'script_inputs': {'input_1': '10', 'input_2': '12'}}
+2025-11-23 16:40:28,567 - DEBUG - 
+--- Executing Step 3: Output Key: 'script_exists' ---
+2025-11-23 16:40:28,567 - DEBUG - No condition, proceeding with execution.
+2025-11-23 16:40:28,567 - DEBUG - Calling function: exists with args: 1, kwargs: dict_keys([])
+2025-11-23 16:40:28,568 - DEBUG - Context after step 3: {'__initial_input__': '{...3 items...}', 'script_location': 'generated_files\\generated_script_prod_vertical.py', 'script_inputs': {'input_1': '10', 'input_2': '12'}, 'script_exists': True}
+2025-11-23 16:40:28,568 - DEBUG - 
+--- Executing Step 4: Output Key: 'read_result' ---
+2025-11-23 16:40:28,568 - DEBUG - Condition found: {'key': 'script_exists', 'operator': 'is_true'} -> Should Run: True
+2025-11-23 16:40:28,568 - DEBUG - Calling function: read with args: 1, kwargs: dict_keys([])
+2025-11-23 16:40:28,569 - INFO - Successfully read content from c:\Users\ProgU\PycharmProjects\normCode\infra\examples\or_imperative_python\generated_files\generated_script_prod_vertical.py
+2025-11-23 16:40:28,569 - DEBUG - Context after step 4: {'__initial_input__': '{...3 items...}', 'script_location': 'generated_files\\generated_script_prod_vertical.py', 'script_inputs': {'input_1': '10', 'input_2': '12'}, 'script_exists': True, 'read_result': {'status': 'success', 'content': 'def main(input_1, input_2):\n    return int(input_1) + int(input_2)'}}
+2025-11-23 16:40:28,569 - DEBUG - 
+--- Executing Step 5: Output Key: 'code_to_run' ---
+2025-11-23 16:40:28,569 - DEBUG - Condition found: {'key': 'script_exists', 'operator': 'is_true'} -> Should Run: True
+2025-11-23 16:40:28,569 - DEBUG - Calling function: get with args: 0, kwargs: dict_keys(['key', 'dictionary'])
+2025-11-23 16:40:28,569 - DEBUG - Context after step 5: {'__initial_input__': '{...3 items...}', 'script_location': 'generated_files\\generated_script_prod_vertical.py', 'script_inputs': {'input_1': '10', 'input_2': '12'}, 'script_exists': True, 'read_result': {'status': 'success', 'content': 'def main(input_1, input_2):\n    return int(input_1) + int(input_2)'}, 'code_to_run': 'def main(input_1, input_2):\n    return int(input_1) + int(input_2)'}
+2025-11-23 16:40:28,570 - DEBUG - 
+--- Executing Step 6: Output Key: 'prompt_string' ---
+2025-11-23 16:40:28,570 - DEBUG - Condition found: {'key': 'script_exists', 'operator': 'is_false'} -> Should Run: False
+2025-11-23 16:40:28,570 - DEBUG - Skipping step 6 due to condition.
+2025-11-23 16:40:28,570 - DEBUG - 
+--- Executing Step 7: Output Key: 'raw_llm_response' ---
+2025-11-23 16:40:28,570 - DEBUG - Condition found: {'key': 'script_exists', 'operator': 'is_false'} -> Should Run: False
+2025-11-23 16:40:28,570 - DEBUG - Skipping step 7 due to condition.
+2025-11-23 16:40:28,570 - DEBUG - 
+--- Executing Step 8: Output Key: 'clean_code' ---
+2025-11-23 16:40:28,570 - DEBUG - Condition found: {'key': 'script_exists', 'operator': 'is_false'} -> Should Run: False
+2025-11-23 16:40:28,570 - DEBUG - Skipping step 8 due to condition.
+2025-11-23 16:40:28,570 - DEBUG - 
+--- Executing Step 9: Output Key: 'parsed_llm_json' ---
+2025-11-23 16:40:28,570 - DEBUG - Condition found: {'key': 'script_exists', 'operator': 'is_false'} -> Should Run: False
+2025-11-23 16:40:28,570 - DEBUG - Skipping step 9 due to condition.
+2025-11-23 16:40:28,570 - DEBUG - 
+--- Executing Step 10: Output Key: 'code_to_run' ---
+2025-11-23 16:40:28,570 - DEBUG - Condition found: {'key': 'script_exists', 'operator': 'is_false'} -> Should Run: False
+2025-11-23 16:40:28,570 - DEBUG - Skipping step 10 due to condition.
+2025-11-23 16:40:28,570 - DEBUG - 
+--- Executing Step 11: Output Key: 'save_confirmation' ---
+2025-11-23 16:40:28,570 - DEBUG - Condition found: {'key': 'script_exists', 'operator': 'is_false'} -> Should Run: False
+2025-11-23 16:40:28,570 - DEBUG - Skipping step 11 due to condition.
+2025-11-23 16:40:28,570 - DEBUG - 
+--- Executing Step 12: Output Key: 'execution_result' ---
+2025-11-23 16:40:28,570 - DEBUG - No condition, proceeding with execution.
+2025-11-23 16:40:28,570 - DEBUG - Calling function: function_execute with args: 0, kwargs: dict_keys(['function_name', 'script_code', 'function_params'])
+2025-11-23 16:40:28,570 - INFO - Executing function 'main' with params: ['input_1', 'input_2']
+2025-11-23 16:40:28,570 - INFO - Function 'main' executed successfully. Result: 22
+2025-11-23 16:40:28,570 - DEBUG - Context after step 12: {'__initial_input__': '{...3 items...}', 'script_location': 'generated_files\\generated_script_prod_vertical.py', 'script_inputs': {'input_1': '10', 'input_2': '12'}, 'script_exists': True, 'read_result': {'status': 'success', 'content': 'def main(input_1, input_2):\n    return int(input_1) + int(input_2)'}, 'code_to_run': 'def main(input_1, input_2):\n    return int(input_1) + int(input_2)', 'execution_result': 22}
+2025-11-23 16:40:28,570 - DEBUG - 
+--- Executing Step 13: Output Key: 'final_wrapped_result' ---
+2025-11-23 16:40:28,570 - DEBUG - No condition, proceeding with execution.
+2025-11-23 16:40:28,570 - DEBUG - Calling function: wrap with args: 1, kwargs: dict_keys([])
+2025-11-23 16:40:28,570 - DEBUG - Context after step 13: {'__initial_input__': '{...3 items...}', 'script_location': 'generated_files\\generated_script_prod_vertical.py', 'script_inputs': {'input_1': '10', 'input_2': '12'}, 'script_exists': True, 'read_result': {'status': 'success', 'content': 'def main(input_1, input_2):\n    return int(input_1) + int(input_2)'}, 'code_to_run': 'def main(input_1, input_2):\n    return int(input_1) + int(input_2)', 'execution_result': 22, 'final_wrapped_result': '%ced(22)'}
+2025-11-23 16:40:28,570 - DEBUG - TVA completed. Inference state after actuation: [ReferenceRecordLite(step_name='TVA', concept=None, reference=<infra._core._reference.Reference object at 0x00000290762D6FD0>, model=None)]
+2025-11-23 16:40:28,570 - INFO - 
+--- States after TVA (Filtered by: TVA) ---
+2025-11-23 16:40:28,570 - INFO - Current Step: TVA
+2025-11-23 16:40:28,570 - INFO - Function:
+2025-11-23 16:40:28,570 - INFO -   (Empty or no matching records for filter)
+2025-11-23 16:40:28,570 - INFO - Values:
+2025-11-23 16:40:28,570 - INFO -   (Empty or no matching records for filter)
+2025-11-23 16:40:28,570 - INFO - Context:
+2025-11-23 16:40:28,570 - INFO -   (Empty or no matching records for filter)
+2025-11-23 16:40:28,570 - INFO - Inference:
+2025-11-23 16:40:28,570 - INFO -   Step Name: TVA
+2025-11-23 16:40:28,570 - INFO -     Reference Axes: ['axis_0']
+2025-11-23 16:40:28,570 - INFO -     Reference Shape: (1,)
+2025-11-23 16:40:28,570 - INFO -     Reference Tensor: [['%ced(22)']]
+2025-11-23 16:40:28,570 - INFO - -----------------------------------
+2025-11-23 16:40:28,570 - INFO - ---Step 6: Output Reference (OR)---
+2025-11-23 16:40:28,570 - DEBUG - Retrieved step function: OR
+2025-11-23 16:40:28,570 - DEBUG - OR: Found result from TVA, assigning to concept_to_infer.
+2025-11-23 16:40:28,570 - DEBUG - OR completed. Final inference state: <infra._core._reference.Reference object at 0x00000290762D6FD0>
+2025-11-23 16:40:28,570 - INFO - 
+--- States after OR (Filtered by: OR) ---
+2025-11-23 16:40:28,570 - INFO - Current Step: OR
+2025-11-23 16:40:28,570 - INFO - Function:
+2025-11-23 16:40:28,570 - INFO -   (Empty or no matching records for filter)
+2025-11-23 16:40:28,570 - INFO - Values:
+2025-11-23 16:40:28,570 - INFO -   (Empty or no matching records for filter)
+2025-11-23 16:40:28,570 - INFO - Context:
+2025-11-23 16:40:28,570 - INFO -   (Empty or no matching records for filter)
+2025-11-23 16:40:28,570 - INFO - Inference:
+2025-11-23 16:40:28,570 - INFO -   (Empty or no matching records for filter)
+2025-11-23 16:40:28,570 - INFO - -----------------------------------
+2025-11-23 16:40:28,570 - INFO - ---Step 7: Output Working Interpretation (OWI)---
+2025-11-23 16:40:28,570 - DEBUG - Retrieved step function: OWI
+2025-11-23 16:40:28,570 - DEBUG - OWI completed.
+2025-11-23 16:40:28,570 - INFO - 
+--- States after OWI (Filtered by: OWI) ---
+2025-11-23 16:40:28,570 - INFO - Current Step: OWI
+2025-11-23 16:40:28,570 - INFO - Function:
+2025-11-23 16:40:28,570 - INFO -   (Empty or no matching records for filter)
+2025-11-23 16:40:28,570 - INFO - Values:
+2025-11-23 16:40:28,570 - INFO -   (Empty or no matching records for filter)
+2025-11-23 16:40:28,570 - INFO - Context:
+2025-11-23 16:40:28,570 - INFO -   (Empty or no matching records for filter)
+2025-11-23 16:40:28,570 - INFO - Inference:
+2025-11-23 16:40:28,570 - INFO -   (Empty or no matching records for filter)
+2025-11-23 16:40:28,570 - INFO - -----------------------------------
+2025-11-23 16:40:28,570 - INFO - =====IMPERATIVE IN COMPOSITION SEQUENCE COMPLETED=====
+2025-11-23 16:40:28,570 - INFO - Sequence 'imperative_in_composition' executed successfully
+2025-11-23 16:40:28,570 - INFO -   -> Inference executed successfully for item 1
+2025-11-23 16:40:28,570 - INFO - Item 1 COMPLETED.
+2025-11-23 16:40:28,570 - INFO - Cycle 1: 1 executions, 1 completions
+2025-11-23 16:40:28,570 - INFO - --- Orchestration Finished for Waitlist dc09fdaa-ab4b-487c-b287-dcdbd5bd0a34 ---
+2025-11-23 16:40:28,570 - INFO - === Orchestration Summary (ID: dc09fdaa-ab4b-487c-b287-dcdbd5bd0a34) ===
+2025-11-23 16:40:28,570 - INFO - --- Item Status ---
+2025-11-23 16:40:28,570 - INFO -   - Item 1          (imperative_in_composition): completed
+2025-11-23 16:40:28,570 - INFO - --- Process Statistics ---
+2025-11-23 16:40:28,570 - INFO -   - Total cycles: 1
+2025-11-23 16:40:28,570 - INFO -   - Total executions: 1
+2025-11-23 16:40:28,570 - INFO -   - Successful completions: 1
+2025-11-23 16:40:28,570 - INFO -   - Skipped completions: 0
+2025-11-23 16:40:28,570 - INFO -   - Failed executions: 0
+2025-11-23 16:40:28,570 - INFO -   - Benign retries (pending): 0
+2025-11-23 16:40:28,570 - INFO -   - Success rate (successful/(successful+failed)): 100.0%
+2025-11-23 16:40:28,570 - INFO - --- Completion Order ---
+2025-11-23 16:40:28,570 - INFO -    1. 1
+2025-11-23 16:40:28,570 - INFO - --- Execution Flow ---
+2025-11-23 16:40:28,570 - INFO -   Cycle 1: [OK] 1 (imperative_in_composition) -> execution_result
+2025-11-23 16:40:28,570 - INFO - --- Final Concepts ---
+2025-11-23 16:40:28,570 - INFO -   - [Data Tensor] execution_result: [['%ced(22)']]
+2025-11-23 16:40:28,570 - INFO -   - [Axis Names] execution_result: ['axis_0']
+2025-11-23 16:40:28,570 - INFO -   - [Shape] execution_result: (1,)
+2025-11-23 16:40:28,570 - INFO - --- Final Concepts Returned ---
+2025-11-23 16:40:28,570 - INFO -   - execution_result: [['%ced(22)']]
+2025-11-23 16:40:28,570 - INFO - === Orchestrator Demo Complete - Log saved to c:\Users\ProgU\PycharmProjects\normCode\infra\examples\or_imperative_python\logs\orchestrator_log_20251123_164028.txt ===

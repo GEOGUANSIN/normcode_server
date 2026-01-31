@@ -1,0 +1,639 @@
+2025-11-23 16:14:11,318 - INFO - Logging to file: c:\Users\ProgU\PycharmProjects\normCode\infra\examples\or_imperative_python\logs\orchestrator_log_20251123_161411.txt
+2025-11-23 16:14:11,318 - INFO - === Starting Imperative in Composition Orchestrator Demo ===
+2025-11-23 16:14:11,318 - INFO - Assigning initial references to ground concepts.
+2025-11-23 16:14:11,318 - INFO - Added reference to concept 'input_1'.
+2025-11-23 16:14:11,318 - INFO - Added reference to concept 'input_2'.
+2025-11-23 16:14:11,318 - INFO - Added reference to concept 'prompt_info'.
+2025-11-23 16:14:11,318 - INFO - Added reference to concept 'save_path'.
+2025-11-23 16:14:11,318 - INFO - Added reference to concept 'greeting_function'.
+2025-11-23 16:14:11,318 - INFO - Initializing Inference instance with sequence: imperative_in_composition
+2025-11-23 16:14:11,318 - DEBUG - Concept to infer: <infra._core._concept.Concept object at 0x00000184D2984750>
+2025-11-23 16:14:11,318 - DEBUG - Value concepts: [<infra._core._concept.Concept object at 0x00000184CED84F90>, <infra._core._concept.Concept object at 0x00000184CED84ED0>, <infra._core._concept.Concept object at 0x00000184CED85A90>, <infra._core._concept.Concept object at 0x00000184D2987250>]
+2025-11-23 16:14:11,318 - DEBUG - Function concept: <infra._core._concept.Concept object at 0x00000184D2987410>
+2025-11-23 16:14:11,318 - DEBUG - Initializing 0 steps
+2025-11-23 16:14:11,318 - INFO - Inference instance initialized successfully
+2025-11-23 16:14:11,557 - INFO - Waitlist items sorted by flow_index: ['1']
+2025-11-23 16:14:11,557 - INFO - Created waitlist 65d40fda-dfc5-4be0-9458-9cc00d177823 with 1 items.
+2025-11-23 16:14:11,557 - INFO -   -> Blackboard: Recorded completion of 'input_1'.
+2025-11-23 16:14:11,557 - INFO - Blackboard: Initial ground concept 'input_1' set to 'complete'.
+2025-11-23 16:14:11,557 - INFO -   -> Blackboard: Recorded completion of 'input_2'.
+2025-11-23 16:14:11,557 - INFO - Blackboard: Initial ground concept 'input_2' set to 'complete'.
+2025-11-23 16:14:11,557 - INFO -   -> Blackboard: Recorded completion of 'prompt_info'.
+2025-11-23 16:14:11,557 - INFO - Blackboard: Initial ground concept 'prompt_info' set to 'complete'.
+2025-11-23 16:14:11,557 - INFO -   -> Blackboard: Recorded completion of 'save_path'.
+2025-11-23 16:14:11,557 - INFO - Blackboard: Initial ground concept 'save_path' set to 'complete'.
+2025-11-23 16:14:11,557 - INFO -   -> Blackboard: Recorded completion of 'greeting_function'.
+2025-11-23 16:14:11,557 - INFO - Blackboard: Initial ground concept 'greeting_function' set to 'complete'.
+2025-11-23 16:14:11,557 - INFO - Blackboard states initialized.
+2025-11-23 16:14:11,557 - INFO - --- Starting Orchestration for Waitlist 65d40fda-dfc5-4be0-9458-9cc00d177823 ---
+2025-11-23 16:14:11,557 - INFO - --- Cycle 1 ---
+2025-11-23 16:14:11,557 - DEBUG - --- Checking readiness for item 1 (Cycle: 1, Execution Count: 0) ---
+2025-11-23 16:14:11,557 - DEBUG -   - RESULT: IS READY. All checks passed.
+2025-11-23 16:14:11,557 - INFO - Item 1 is ready. Executing.
+2025-11-23 16:14:11,557 - INFO - Initializing AgentFrame with model: demo
+2025-11-23 16:14:11,557 - DEBUG - Setting up sequences for NormCode inference
+2025-11-23 16:14:11,557 - INFO - Setting up demo sequences: simple, imperative, grouping, quantifying, assigning, timing
+2025-11-23 16:14:11,557 - DEBUG - Setting up simple demo sequence
+2025-11-23 16:14:11,557 - DEBUG - Registering inference sequence: simple
+2025-11-23 16:14:11,557 - DEBUG - Successfully registered sequence method: simple
+2025-11-23 16:14:11,557 - DEBUG - Setting up imperative demo sequence
+2025-11-23 16:14:11,557 - DEBUG - Registering inference sequence: imperative
+2025-11-23 16:14:11,557 - DEBUG - Successfully registered sequence method: imperative
+2025-11-23 16:14:11,557 - DEBUG - Setting up grouping demo sequence
+2025-11-23 16:14:11,557 - DEBUG - Registering inference sequence: grouping
+2025-11-23 16:14:11,557 - DEBUG - Successfully registered sequence method: grouping
+2025-11-23 16:14:11,557 - DEBUG - Setting up quantifying demo sequence
+2025-11-23 16:14:11,557 - DEBUG - Registering inference sequence: quantifying
+2025-11-23 16:14:11,557 - DEBUG - Successfully registered sequence method: quantifying
+2025-11-23 16:14:11,557 - DEBUG - Setting up assigning demo sequence
+2025-11-23 16:14:11,557 - DEBUG - Registering inference sequence: assigning
+2025-11-23 16:14:11,557 - DEBUG - Successfully registered sequence method: assigning
+2025-11-23 16:14:11,557 - DEBUG - Setting up timing demo sequence
+2025-11-23 16:14:11,557 - DEBUG - Registering inference sequence: timing
+2025-11-23 16:14:11,557 - DEBUG - Successfully registered sequence method: timing
+2025-11-23 16:14:11,557 - DEBUG - Setting up judgement demo sequence
+2025-11-23 16:14:11,557 - DEBUG - Registering inference sequence: judgement
+2025-11-23 16:14:11,557 - DEBUG - Successfully registered sequence method: judgement
+2025-11-23 16:14:11,557 - DEBUG - Setting up imperative_direct demo sequence
+2025-11-23 16:14:11,557 - DEBUG - Registering inference sequence: imperative_direct
+2025-11-23 16:14:11,557 - DEBUG - Successfully registered sequence method: imperative_direct
+2025-11-23 16:14:11,557 - DEBUG - Setting up imperative_input demo sequence
+2025-11-23 16:14:11,557 - DEBUG - Registering inference sequence: imperative_input
+2025-11-23 16:14:11,568 - DEBUG - Successfully registered sequence method: imperative_input
+2025-11-23 16:14:11,568 - DEBUG - Setting up judgement_direct demo sequence
+2025-11-23 16:14:11,568 - DEBUG - Registering inference sequence: judgement_direct
+2025-11-23 16:14:11,568 - DEBUG - Successfully registered sequence method: judgement_direct
+2025-11-23 16:14:11,568 - DEBUG - Setting up imperative_python demo sequence
+2025-11-23 16:14:11,568 - DEBUG - Registering inference sequence: imperative_python
+2025-11-23 16:14:11,568 - DEBUG - Successfully registered sequence method: imperative_python
+2025-11-23 16:14:11,568 - DEBUG - Setting up judgement_python demo sequence
+2025-11-23 16:14:11,568 - DEBUG - Registering inference sequence: judgement_python
+2025-11-23 16:14:11,568 - DEBUG - Successfully registered sequence method: judgement_python
+2025-11-23 16:14:11,568 - DEBUG - Setting up imperative_python_indirect demo sequence
+2025-11-23 16:14:11,568 - DEBUG - Registering inference sequence: imperative_python_indirect
+2025-11-23 16:14:11,568 - DEBUG - Successfully registered sequence method: imperative_python_indirect
+2025-11-23 16:14:11,569 - DEBUG - Setting up judgement_python_indirect demo sequence
+2025-11-23 16:14:11,569 - DEBUG - Registering inference sequence: judgement_python_indirect
+2025-11-23 16:14:11,569 - DEBUG - Successfully registered sequence method: judgement_python_indirect
+2025-11-23 16:14:11,569 - DEBUG - Setting up imperative_in_composition demo sequence
+2025-11-23 16:14:11,569 - DEBUG - Registering inference sequence: imperative_in_composition
+2025-11-23 16:14:11,570 - DEBUG - Successfully registered sequence method: imperative_in_composition
+2025-11-23 16:14:11,570 - INFO - AgentFrame initialized successfully
+2025-11-23 16:14:11,570 - INFO - Configuring inference instance with sequence: imperative_in_composition
+2025-11-23 16:14:11,570 - INFO - Configuring imperative_in_composition demo sequence
+2025-11-23 16:14:11,570 - DEBUG - Configuring imperative_in_composition demo steps
+2025-11-23 16:14:11,570 - DEBUG - Registering step: IWI with metadata: {}
+2025-11-23 16:14:11,570 - DEBUG - Successfully registered step: IWI
+2025-11-23 16:14:11,570 - DEBUG - Registering step: IR with metadata: {}
+2025-11-23 16:14:11,570 - DEBUG - Successfully registered step: IR
+2025-11-23 16:14:11,571 - DEBUG - Registering step: MFP with metadata: {}
+2025-11-23 16:14:11,571 - DEBUG - Successfully registered step: MFP
+2025-11-23 16:14:11,571 - DEBUG - Registering step: MVP with metadata: {}
+2025-11-23 16:14:11,572 - DEBUG - Successfully registered step: MVP
+2025-11-23 16:14:11,572 - DEBUG - Registering step: TVA with metadata: {}
+2025-11-23 16:14:11,572 - DEBUG - Successfully registered step: TVA
+2025-11-23 16:14:11,572 - DEBUG - Registering step: OR with metadata: {}
+2025-11-23 16:14:11,572 - DEBUG - Successfully registered step: OR
+2025-11-23 16:14:11,572 - DEBUG - Registering step: OWI with metadata: {}
+2025-11-23 16:14:11,572 - DEBUG - Successfully registered step: OWI
+2025-11-23 16:14:11,572 - INFO - Executing sequence method: imperative_in_composition
+2025-11-23 16:14:11,572 - DEBUG - Input data: {}
+2025-11-23 16:14:11,573 - DEBUG - Discovered sequences: ['imperative_in_composition']
+2025-11-23 16:14:11,573 - INFO - =====EXECUTING IMPERATIVE IN COMPOSITION SEQUENCE=====
+2025-11-23 16:14:11,573 - INFO - ---Step 1: Input Working Interpretation (IWI)---
+2025-11-23 16:14:11,573 - DEBUG - Retrieved step function: IWI
+2025-11-23 16:14:11,573 - DEBUG - Running IWI for imperative_direct: Building specs for generic function.
+2025-11-23 16:14:11,573 - INFO - Loaded composition paradigm: 'h_PromptTemplate_SavePath-c_GenerateThinkJson-Extract-Save-o_FileLocation'
+2025-11-23 16:14:11,573 - INFO - Built and stored specs for creating a generic direct instruction function.
+2025-11-23 16:14:11,573 - INFO - 
+--- States after IWI (Filtered by: IWI) ---
+2025-11-23 16:14:11,574 - INFO - Current Step: IWI
+2025-11-23 16:14:11,574 - INFO - Function:
+2025-11-23 16:14:11,574 - INFO -   (Empty or no matching records for filter)
+2025-11-23 16:14:11,574 - INFO - Values:
+2025-11-23 16:14:11,574 - INFO -   (Empty or no matching records for filter)
+2025-11-23 16:14:11,574 - INFO - Context:
+2025-11-23 16:14:11,574 - INFO -   (Empty or no matching records for filter)
+2025-11-23 16:14:11,574 - INFO - Inference:
+2025-11-23 16:14:11,574 - INFO -   (Empty or no matching records for filter)
+2025-11-23 16:14:11,574 - INFO - -----------------------------------
+2025-11-23 16:14:11,574 - INFO - ---Step 2: Input References (IR)---
+2025-11-23 16:14:11,574 - DEBUG - Retrieved step function: IR
+2025-11-23 16:14:11,575 - DEBUG - IR completed. Function state: [ReferenceRecordLite(step_name='IR', concept=ConceptInfoLite(id='c0e70e3b-a416-47e8-938b-87eaf8c0206e', name='greeting_function', type='::({})', context='', axis_name='greeting_function', natural_name='greeting_function'), reference=<infra._core._reference.Reference object at 0x00000184D2A79E50>, model=None), ReferenceRecordLite(step_name='MFP', concept=None, reference=None, model=None)]
+2025-11-23 16:14:11,575 - DEBUG - IR completed. Values state: [ReferenceRecordLite(step_name='MVP', concept=None, reference=None, model=None), ReferenceRecordLite(step_name='IR', concept=ConceptInfoLite(id='403cadc1-a7bf-41cd-83de-7ccb12b5e12f', name='input_1', type='{}', context='', axis_name='input_1', natural_name='input_1'), reference=<infra._core._reference.Reference object at 0x00000184D2A7A4D0>, model=None), ReferenceRecordLite(step_name='IR', concept=ConceptInfoLite(id='f9bdde25-12de-47c3-91cb-b2b9a7516c47', name='input_2', type='{}', context='', axis_name='input_2', natural_name='input_2'), reference=<infra._core._reference.Reference object at 0x00000184D2A79A50>, model=None), ReferenceRecordLite(step_name='IR', concept=ConceptInfoLite(id='bf3640ea-937e-4261-9a9f-7f344706c5c0', name='prompt_info', type='{}', context='', axis_name='prompt_info', natural_name='prompt_info'), reference=<infra._core._reference.Reference object at 0x00000184D2A84590>, model=None), ReferenceRecordLite(step_name='IR', concept=ConceptInfoLite(id='7a94e51f-9687-4210-9253-7d20a76312ba', name='save_path', type='{}', context='', axis_name='save_path', natural_name='save_path'), reference=<infra._core._reference.Reference object at 0x00000184D2A84650>, model=None)]
+2025-11-23 16:14:11,575 - INFO - 
+--- States after IR (Filtered by: IR) ---
+2025-11-23 16:14:11,575 - INFO - Current Step: IR
+2025-11-23 16:14:11,575 - INFO - Function:
+2025-11-23 16:14:11,575 - INFO -   Step Name: IR
+2025-11-23 16:14:11,575 - INFO -     Concept ID: c0e70e3b-a416-47e8-938b-87eaf8c0206e, Name: greeting_function, Type: ::({}), Context: , Axis: greeting_function
+2025-11-23 16:14:11,575 - INFO -     Reference Axes: ['axis_0']
+2025-11-23 16:14:11,575 - INFO -     Reference Shape: (1,)
+2025-11-23 16:14:11,575 - INFO -     Reference Tensor: ['dummy']
+2025-11-23 16:14:11,576 - INFO - Values:
+2025-11-23 16:14:11,576 - INFO -   Step Name: IR
+2025-11-23 16:14:11,576 - INFO -     Concept ID: 403cadc1-a7bf-41cd-83de-7ccb12b5e12f, Name: input_1, Type: {}, Context: , Axis: input_1
+2025-11-23 16:14:11,576 - INFO -     Reference Axes: ['axis_0']
+2025-11-23 16:14:11,577 - INFO -     Reference Shape: (1,)
+2025-11-23 16:14:11,577 - INFO -     Reference Tensor: ['%9e3(Alice)']
+2025-11-23 16:14:11,577 - INFO -   Step Name: IR
+2025-11-23 16:14:11,577 - INFO -     Concept ID: f9bdde25-12de-47c3-91cb-b2b9a7516c47, Name: input_2, Type: {}, Context: , Axis: input_2
+2025-11-23 16:14:11,577 - INFO -     Reference Axes: ['axis_0']
+2025-11-23 16:14:11,577 - INFO -     Reference Shape: (1,)
+2025-11-23 16:14:11,577 - INFO -     Reference Tensor: ['%93t(Wonderland)']
+2025-11-23 16:14:11,577 - INFO -   Step Name: IR
+2025-11-23 16:14:11,577 - INFO -     Concept ID: bf3640ea-937e-4261-9a9f-7f344706c5c0, Name: prompt_info, Type: {}, Context: , Axis: prompt_info
+2025-11-23 16:14:11,577 - INFO -     Reference Axes: ['axis_0']
+2025-11-23 16:14:11,577 - INFO -     Reference Shape: (1,)
+2025-11-23 16:14:11,577 - INFO -     Reference Tensor: ["{%{prompt_template}: You are a friendly assistant. Your response must be a JSON object with two keys: 'thinking' (your reasoning) and 'answer' (the final greeting string). Create a friendly greeting for $input_1 from $input_2.}"]
+2025-11-23 16:14:11,577 - INFO -   Step Name: IR
+2025-11-23 16:14:11,578 - INFO -     Concept ID: 7a94e51f-9687-4210-9253-7d20a76312ba, Name: save_path, Type: {}, Context: , Axis: save_path
+2025-11-23 16:14:11,578 - INFO -     Reference Axes: ['axis_0']
+2025-11-23 16:14:11,578 - INFO -     Reference Shape: (1,)
+2025-11-23 16:14:11,578 - INFO -     Reference Tensor: ['%{save_path}id(generated_files\\generated_greeting.txt)']
+2025-11-23 16:14:11,578 - INFO - Context:
+2025-11-23 16:14:11,578 - INFO -   (Empty or no matching records for filter)
+2025-11-23 16:14:11,578 - INFO - Inference:
+2025-11-23 16:14:11,578 - INFO -   (Empty or no matching records for filter)
+2025-11-23 16:14:11,578 - INFO - -----------------------------------
+2025-11-23 16:14:11,578 - INFO - ---Step 3: Model Function Perception (MFP)---
+2025-11-23 16:14:11,578 - DEBUG - Retrieved step function: MFP
+2025-11-23 16:14:11,578 - DEBUG - MFP: Generating function for instruction: 'dummy'
+2025-11-23 16:14:11,578 - DEBUG - Initializing ModelSequenceRunner with 8 steps
+2025-11-23 16:14:11,578 - DEBUG - Initializing ModelEnv with spec: ModelEnvSpecLite
+2025-11-23 16:14:11,579 - DEBUG - Building affordance registry
+2025-11-23 16:14:11,579 - DEBUG - Adding tool spec: llm
+2025-11-23 16:14:11,579 - DEBUG - Adding tool spec: composition_tool
+2025-11-23 16:14:11,579 - DEBUG - Adding tool spec: formatter_tool
+2025-11-23 16:14:11,579 - DEBUG - Adding tool spec: file_system
+2025-11-23 16:14:11,579 - DEBUG - Processing tool: llm
+2025-11-23 16:14:11,579 - DEBUG - Registered affordance: llm.generate -> llm.generate
+2025-11-23 16:14:11,579 - DEBUG - Processing tool: composition_tool
+2025-11-23 16:14:11,579 - DEBUG - Registered affordance: composition_tool.compose -> composition_tool.compose
+2025-11-23 16:14:11,579 - DEBUG - Processing tool: formatter_tool
+2025-11-23 16:14:11,579 - DEBUG - Registered affordance: formatter_tool.create_substitute_function -> formatter_tool.create_substitute_function
+2025-11-23 16:14:11,579 - DEBUG - Registered affordance: formatter_tool.parse -> formatter_tool.parse
+2025-11-23 16:14:11,579 - DEBUG - Registered affordance: formatter_tool.get -> formatter_tool.get
+2025-11-23 16:14:11,579 - DEBUG - Registered affordance: formatter_tool.wrap -> formatter_tool.wrap
+2025-11-23 16:14:11,580 - DEBUG - Registered affordance: formatter_tool.clean_code -> formatter_tool.clean_code
+2025-11-23 16:14:11,580 - DEBUG - Processing tool: file_system
+2025-11-23 16:14:11,580 - DEBUG - Registered affordance: file_system.save -> file_system.save
+2025-11-23 16:14:11,580 - DEBUG - ModelEnv initialized with 8 affordances registered
+2025-11-23 16:14:11,580 - DEBUG - ModelSequenceRunner initialized
+2025-11-23 16:14:11,580 - DEBUG - Starting sequence execution with 8 steps
+2025-11-23 16:14:11,580 - DEBUG - Executing step 1: formatter_tool.create_substitute_function
+2025-11-23 16:14:11,580 - DEBUG - Resolving params: {'template_key': 'prompt_template'}
+2025-11-23 16:14:11,580 - DEBUG - Resolving value: dict = {'template_key': 'prompt_template'}
+2025-11-23 16:14:11,580 - DEBUG - Resolving dict with 1 items
+2025-11-23 16:14:11,580 - DEBUG - Resolving value: str = prompt_template
+2025-11-23 16:14:11,580 - DEBUG - Value is primitive type: str
+2025-11-23 16:14:11,581 - DEBUG - Resolved params: {'template_key': 'prompt_template'}
+2025-11-23 16:14:11,581 - DEBUG - Step 1 resolved params: {'template_key': 'prompt_template'}
+2025-11-23 16:14:11,581 - DEBUG - Executing affordance: formatter_tool.create_substitute_function with params: {'template_key': 'prompt_template'}
+2025-11-23 16:14:11,581 - DEBUG - Getting affordance: formatter_tool.create_substitute_function
+2025-11-23 16:14:11,581 - DEBUG - Resolving affordance: formatter_tool.create_substitute_function
+2025-11-23 16:14:11,581 - DEBUG - Resolved affordance formatter_tool.create_substitute_function -> tool: formatter_tool, output_var: result
+2025-11-23 16:14:11,581 - DEBUG - Running affordance formatter_tool.create_substitute_function with runtime_params: {'template_key': 'prompt_template'}
+2025-11-23 16:14:11,581 - DEBUG - Merged params for formatter_tool.create_substitute_function: {'template_key': 'prompt_template'}
+2025-11-23 16:14:11,581 - DEBUG - Getting tool provider for: formatter_tool
+2025-11-23 16:14:11,581 - DEBUG - Found tool provider at states.body.formatter_tool
+2025-11-23 16:14:11,581 - DEBUG - Executing call_code for formatter_tool.create_substitute_function: result = tool.create_substitute_function(template_key=params['template_key'])...
+2025-11-23 16:14:11,581 - DEBUG - Affordance formatter_tool.create_substitute_function completed, result: function
+2025-11-23 16:14:11,582 - DEBUG - Affordance formatter_tool.create_substitute_function executed, result type: function
+2025-11-23 16:14:11,582 - DEBUG - Step 1 result type: function
+2025-11-23 16:14:11,582 - DEBUG - Storing step 1 result in meta with key: template_fn
+2025-11-23 16:14:11,582 - DEBUG - Executing step 2: llm.generate
+2025-11-23 16:14:11,582 - DEBUG - Resolving params: {}
+2025-11-23 16:14:11,582 - DEBUG - Resolving value: dict = {}
+2025-11-23 16:14:11,582 - DEBUG - Resolving dict with 0 items
+2025-11-23 16:14:11,582 - DEBUG - Resolved params: {}
+2025-11-23 16:14:11,582 - DEBUG - Step 2 resolved params: {}
+2025-11-23 16:14:11,582 - DEBUG - Executing affordance: llm.generate with params: {}
+2025-11-23 16:14:11,582 - DEBUG - Getting affordance: llm.generate
+2025-11-23 16:14:11,583 - DEBUG - Resolving affordance: llm.generate
+2025-11-23 16:14:11,583 - DEBUG - Resolved affordance llm.generate -> tool: llm, output_var: result
+2025-11-23 16:14:11,583 - DEBUG - Running affordance llm.generate with runtime_params: {}
+2025-11-23 16:14:11,583 - DEBUG - Merged params for llm.generate: {}
+2025-11-23 16:14:11,583 - DEBUG - Getting tool provider for: llm
+2025-11-23 16:14:11,584 - DEBUG - Found tool provider at states.body.llm
+2025-11-23 16:14:11,584 - DEBUG - Executing call_code for llm.generate: result = tool.generate...
+2025-11-23 16:14:11,584 - DEBUG - Affordance llm.generate completed, result: method
+2025-11-23 16:14:11,584 - DEBUG - Affordance llm.generate executed, result type: method
+2025-11-23 16:14:11,584 - DEBUG - Step 2 result type: method
+2025-11-23 16:14:11,584 - DEBUG - Storing step 2 result in meta with key: generate_fn
+2025-11-23 16:14:11,584 - DEBUG - Executing step 3: formatter_tool.parse
+2025-11-23 16:14:11,584 - DEBUG - Resolving params: {}
+2025-11-23 16:14:11,584 - DEBUG - Resolving value: dict = {}
+2025-11-23 16:14:11,584 - DEBUG - Resolving dict with 0 items
+2025-11-23 16:14:11,584 - DEBUG - Resolved params: {}
+2025-11-23 16:14:11,584 - DEBUG - Step 3 resolved params: {}
+2025-11-23 16:14:11,584 - DEBUG - Executing affordance: formatter_tool.parse with params: {}
+2025-11-23 16:14:11,584 - DEBUG - Getting affordance: formatter_tool.parse
+2025-11-23 16:14:11,584 - DEBUG - Resolving affordance: formatter_tool.parse
+2025-11-23 16:14:11,584 - DEBUG - Resolved affordance formatter_tool.parse -> tool: formatter_tool, output_var: result
+2025-11-23 16:14:11,585 - DEBUG - Running affordance formatter_tool.parse with runtime_params: {}
+2025-11-23 16:14:11,585 - DEBUG - Merged params for formatter_tool.parse: {}
+2025-11-23 16:14:11,585 - DEBUG - Getting tool provider for: formatter_tool
+2025-11-23 16:14:11,585 - DEBUG - Found tool provider at states.body.formatter_tool
+2025-11-23 16:14:11,585 - DEBUG - Executing call_code for formatter_tool.parse: result = tool.parse...
+2025-11-23 16:14:11,585 - DEBUG - Affordance formatter_tool.parse completed, result: method
+2025-11-23 16:14:11,585 - DEBUG - Affordance formatter_tool.parse executed, result type: method
+2025-11-23 16:14:11,585 - DEBUG - Step 3 result type: method
+2025-11-23 16:14:11,585 - DEBUG - Storing step 3 result in meta with key: parse_fn
+2025-11-23 16:14:11,585 - DEBUG - Executing step 4: formatter_tool.wrap
+2025-11-23 16:14:11,585 - DEBUG - Resolving params: {}
+2025-11-23 16:14:11,585 - DEBUG - Resolving value: dict = {}
+2025-11-23 16:14:11,585 - DEBUG - Resolving dict with 0 items
+2025-11-23 16:14:11,585 - DEBUG - Resolved params: {}
+2025-11-23 16:14:11,586 - DEBUG - Step 4 resolved params: {}
+2025-11-23 16:14:11,586 - DEBUG - Executing affordance: formatter_tool.wrap with params: {}
+2025-11-23 16:14:11,586 - DEBUG - Getting affordance: formatter_tool.wrap
+2025-11-23 16:14:11,586 - DEBUG - Resolving affordance: formatter_tool.wrap
+2025-11-23 16:14:11,586 - DEBUG - Resolved affordance formatter_tool.wrap -> tool: formatter_tool, output_var: result
+2025-11-23 16:14:11,586 - DEBUG - Running affordance formatter_tool.wrap with runtime_params: {}
+2025-11-23 16:14:11,586 - DEBUG - Merged params for formatter_tool.wrap: {}
+2025-11-23 16:14:11,586 - DEBUG - Getting tool provider for: formatter_tool
+2025-11-23 16:14:11,586 - DEBUG - Found tool provider at states.body.formatter_tool
+2025-11-23 16:14:11,586 - DEBUG - Executing call_code for formatter_tool.wrap: result = tool.wrap...
+2025-11-23 16:14:11,586 - DEBUG - Affordance formatter_tool.wrap completed, result: method
+2025-11-23 16:14:11,586 - DEBUG - Affordance formatter_tool.wrap executed, result type: method
+2025-11-23 16:14:11,587 - DEBUG - Step 4 result type: method
+2025-11-23 16:14:11,587 - DEBUG - Storing step 4 result in meta with key: mia_fn
+2025-11-23 16:14:11,587 - DEBUG - Executing step 5: file_system.save
+2025-11-23 16:14:11,587 - DEBUG - Resolving params: {}
+2025-11-23 16:14:11,587 - DEBUG - Resolving value: dict = {}
+2025-11-23 16:14:11,587 - DEBUG - Resolving dict with 0 items
+2025-11-23 16:14:11,587 - DEBUG - Resolved params: {}
+2025-11-23 16:14:11,587 - DEBUG - Step 5 resolved params: {}
+2025-11-23 16:14:11,587 - DEBUG - Executing affordance: file_system.save with params: {}
+2025-11-23 16:14:11,587 - DEBUG - Getting affordance: file_system.save
+2025-11-23 16:14:11,587 - DEBUG - Resolving affordance: file_system.save
+2025-11-23 16:14:11,588 - DEBUG - Resolved affordance file_system.save -> tool: file_system, output_var: result
+2025-11-23 16:14:11,588 - DEBUG - Running affordance file_system.save with runtime_params: {}
+2025-11-23 16:14:11,588 - DEBUG - Merged params for file_system.save: {}
+2025-11-23 16:14:11,588 - DEBUG - Getting tool provider for: file_system
+2025-11-23 16:14:11,588 - DEBUG - Found tool provider at states.body.file_system
+2025-11-23 16:14:11,588 - DEBUG - Executing call_code for file_system.save: result = tool.save...
+2025-11-23 16:14:11,588 - DEBUG - Affordance file_system.save completed, result: method
+2025-11-23 16:14:11,588 - DEBUG - Affordance file_system.save executed, result type: method
+2025-11-23 16:14:11,588 - DEBUG - Step 5 result type: method
+2025-11-23 16:14:11,588 - DEBUG - Storing step 5 result in meta with key: save_fn
+2025-11-23 16:14:11,588 - DEBUG - Executing step 6: formatter_tool.get
+2025-11-23 16:14:11,589 - DEBUG - Resolving params: {}
+2025-11-23 16:14:11,589 - DEBUG - Resolving value: dict = {}
+2025-11-23 16:14:11,589 - DEBUG - Resolving dict with 0 items
+2025-11-23 16:14:11,589 - DEBUG - Resolved params: {}
+2025-11-23 16:14:11,589 - DEBUG - Step 6 resolved params: {}
+2025-11-23 16:14:11,590 - DEBUG - Executing affordance: formatter_tool.get with params: {}
+2025-11-23 16:14:11,590 - DEBUG - Getting affordance: formatter_tool.get
+2025-11-23 16:14:11,590 - DEBUG - Resolving affordance: formatter_tool.get
+2025-11-23 16:14:11,590 - DEBUG - Resolved affordance formatter_tool.get -> tool: formatter_tool, output_var: result
+2025-11-23 16:14:11,590 - DEBUG - Running affordance formatter_tool.get with runtime_params: {}
+2025-11-23 16:14:11,590 - DEBUG - Merged params for formatter_tool.get: {}
+2025-11-23 16:14:11,590 - DEBUG - Getting tool provider for: formatter_tool
+2025-11-23 16:14:11,590 - DEBUG - Found tool provider at states.body.formatter_tool
+2025-11-23 16:14:11,590 - DEBUG - Executing call_code for formatter_tool.get: result = tool.get...
+2025-11-23 16:14:11,590 - DEBUG - Affordance formatter_tool.get completed, result: method
+2025-11-23 16:14:11,590 - DEBUG - Affordance formatter_tool.get executed, result type: method
+2025-11-23 16:14:11,590 - DEBUG - Step 6 result type: method
+2025-11-23 16:14:11,591 - DEBUG - Storing step 6 result in meta with key: dict_get_fn
+2025-11-23 16:14:11,591 - DEBUG - Executing step 7: formatter_tool.clean_code
+2025-11-23 16:14:11,591 - DEBUG - Resolving params: {}
+2025-11-23 16:14:11,591 - DEBUG - Resolving value: dict = {}
+2025-11-23 16:14:11,591 - DEBUG - Resolving dict with 0 items
+2025-11-23 16:14:11,591 - DEBUG - Resolved params: {}
+2025-11-23 16:14:11,591 - DEBUG - Step 7 resolved params: {}
+2025-11-23 16:14:11,591 - DEBUG - Executing affordance: formatter_tool.clean_code with params: {}
+2025-11-23 16:14:11,591 - DEBUG - Getting affordance: formatter_tool.clean_code
+2025-11-23 16:14:11,591 - DEBUG - Resolving affordance: formatter_tool.clean_code
+2025-11-23 16:14:11,591 - DEBUG - Resolved affordance formatter_tool.clean_code -> tool: formatter_tool, output_var: result
+2025-11-23 16:14:11,591 - DEBUG - Running affordance formatter_tool.clean_code with runtime_params: {}
+2025-11-23 16:14:11,592 - DEBUG - Merged params for formatter_tool.clean_code: {}
+2025-11-23 16:14:11,592 - DEBUG - Getting tool provider for: formatter_tool
+2025-11-23 16:14:11,592 - DEBUG - Found tool provider at states.body.formatter_tool
+2025-11-23 16:14:11,592 - DEBUG - Executing call_code for formatter_tool.clean_code: result = tool.clean_code...
+2025-11-23 16:14:11,592 - DEBUG - Affordance formatter_tool.clean_code completed, result: method
+2025-11-23 16:14:11,593 - DEBUG - Affordance formatter_tool.clean_code executed, result type: method
+2025-11-23 16:14:11,593 - DEBUG - Step 7 result type: method
+2025-11-23 16:14:11,593 - DEBUG - Storing step 7 result in meta with key: clean_code_fn
+2025-11-23 16:14:11,593 - DEBUG - Executing step 8: composition_tool.compose
+2025-11-23 16:14:11,593 - DEBUG - Resolving params: {'plan': [{'output_key': 'prompt_string', 'function': MetaValue(key='template_fn'), 'params': {'__positional__': '__initial_input__'}}, {'output_key': 'raw_llm_response', 'function': MetaValue(key='generate_fn'), 'params': {'__positional__': 'prompt_string'}}, {'output_key': 'cleaned_response', 'function': MetaValue(key='clean_code_fn'), 'params': {'__positional__': 'raw_llm_response'}}, {'output_key': 'parsed_dict', 'function': MetaValue(key='parse_fn'), 'params': {'__positional__': 'cleaned_response'}}, {'output_key': 'final_answer', 'function': MetaValue(key='dict_get_fn'), 'params': {'dictionary': 'parsed_dict'}, 'literal_params': {'key': 'answer'}}, {'output_key': 'save_path_from_vars', 'function': MetaValue(key='dict_get_fn'), 'params': {'dictionary': '__initial_input__'}, 'literal_params': {'key': 'save_path'}}, {'output_key': 'save_confirmation', 'function': MetaValue(key='save_fn'), 'params': {'content': 'final_answer', 'location': 'save_path_from_vars'}}, {'output_key': 'saved_location', 'function': MetaValue(key='dict_get_fn'), 'params': {'dictionary': 'save_confirmation'}, 'literal_params': {'key': 'location'}}, {'output_key': 'mia_result', 'function': MetaValue(key='mia_fn'), 'params': {'__positional__': 'saved_location'}, 'literal_params': {'type': 'file_location'}}], 'return_key': 'mia_result'}
+2025-11-23 16:14:11,593 - DEBUG - Resolving value: dict = {'plan': [{'output_key': 'prompt_string', 'function': MetaValue(key='template_fn'), 'params': {'__positional__': '__initial_input__'}}, {'output_key': 'raw_llm_response', 'function': MetaValue(key='generate_fn'), 'params': {'__positional__': 'prompt_string'}}, {'output_key': 'cleaned_response', 'function': MetaValue(key='clean_code_fn'), 'params': {'__positional__': 'raw_llm_response'}}, {'output_key': 'parsed_dict', 'function': MetaValue(key='parse_fn'), 'params': {'__positional__': 'cleaned_response'}}, {'output_key': 'final_answer', 'function': MetaValue(key='dict_get_fn'), 'params': {'dictionary': 'parsed_dict'}, 'literal_params': {'key': 'answer'}}, {'output_key': 'save_path_from_vars', 'function': MetaValue(key='dict_get_fn'), 'params': {'dictionary': '__initial_input__'}, 'literal_params': {'key': 'save_path'}}, {'output_key': 'save_confirmation', 'function': MetaValue(key='save_fn'), 'params': {'content': 'final_answer', 'location': 'save_path_from_vars'}}, {'output_key': 'saved_location', 'function': MetaValue(key='dict_get_fn'), 'params': {'dictionary': 'save_confirmation'}, 'literal_params': {'key': 'location'}}, {'output_key': 'mia_result', 'function': MetaValue(key='mia_fn'), 'params': {'__positional__': 'saved_location'}, 'literal_params': {'type': 'file_location'}}], 'return_key': 'mia_result'}
+2025-11-23 16:14:11,593 - DEBUG - Resolving dict with 2 items
+2025-11-23 16:14:11,593 - DEBUG - Resolving value: list = [{'output_key': 'prompt_string', 'function': MetaValue(key='template_fn'), 'params': {'__positional__': '__initial_input__'}}, {'output_key': 'raw_llm_response', 'function': MetaValue(key='generate_fn'), 'params': {'__positional__': 'prompt_string'}}, {'output_key': 'cleaned_response', 'function': MetaValue(key='clean_code_fn'), 'params': {'__positional__': 'raw_llm_response'}}, {'output_key': 'parsed_dict', 'function': MetaValue(key='parse_fn'), 'params': {'__positional__': 'cleaned_response'}}, {'output_key': 'final_answer', 'function': MetaValue(key='dict_get_fn'), 'params': {'dictionary': 'parsed_dict'}, 'literal_params': {'key': 'answer'}}, {'output_key': 'save_path_from_vars', 'function': MetaValue(key='dict_get_fn'), 'params': {'dictionary': '__initial_input__'}, 'literal_params': {'key': 'save_path'}}, {'output_key': 'save_confirmation', 'function': MetaValue(key='save_fn'), 'params': {'content': 'final_answer', 'location': 'save_path_from_vars'}}, {'output_key': 'saved_location', 'function': MetaValue(key='dict_get_fn'), 'params': {'dictionary': 'save_confirmation'}, 'literal_params': {'key': 'location'}}, {'output_key': 'mia_result', 'function': MetaValue(key='mia_fn'), 'params': {'__positional__': 'saved_location'}, 'literal_params': {'type': 'file_location'}}]
+2025-11-23 16:14:11,593 - DEBUG - Resolving list with 9 items
+2025-11-23 16:14:11,594 - DEBUG - Resolving value: dict = {'output_key': 'prompt_string', 'function': MetaValue(key='template_fn'), 'params': {'__positional__': '__initial_input__'}}
+2025-11-23 16:14:11,594 - DEBUG - Resolving dict with 3 items
+2025-11-23 16:14:11,594 - DEBUG - Resolving value: str = prompt_string
+2025-11-23 16:14:11,594 - DEBUG - Value is primitive type: str
+2025-11-23 16:14:11,594 - DEBUG - Resolving value: MetaValue = MetaValue(key='template_fn')
+2025-11-23 16:14:11,594 - DEBUG - Resolving MetaValue with key: template_fn
+2025-11-23 16:14:11,594 - DEBUG - Resolved MetaValue from meta: template_fn -> function
+2025-11-23 16:14:11,594 - DEBUG - Resolving value: dict = {'__positional__': '__initial_input__'}
+2025-11-23 16:14:11,594 - DEBUG - Resolving dict with 1 items
+2025-11-23 16:14:11,594 - DEBUG - Resolving value: str = __initial_input__
+2025-11-23 16:14:11,594 - DEBUG - Value is primitive type: str
+2025-11-23 16:14:11,594 - DEBUG - Resolving value: dict = {'output_key': 'raw_llm_response', 'function': MetaValue(key='generate_fn'), 'params': {'__positional__': 'prompt_string'}}
+2025-11-23 16:14:11,594 - DEBUG - Resolving dict with 3 items
+2025-11-23 16:14:11,595 - DEBUG - Resolving value: str = raw_llm_response
+2025-11-23 16:14:11,595 - DEBUG - Value is primitive type: str
+2025-11-23 16:14:11,595 - DEBUG - Resolving value: MetaValue = MetaValue(key='generate_fn')
+2025-11-23 16:14:11,595 - DEBUG - Resolving MetaValue with key: generate_fn
+2025-11-23 16:14:11,595 - DEBUG - Resolved MetaValue from meta: generate_fn -> method
+2025-11-23 16:14:11,595 - DEBUG - Resolving value: dict = {'__positional__': 'prompt_string'}
+2025-11-23 16:14:11,595 - DEBUG - Resolving dict with 1 items
+2025-11-23 16:14:11,595 - DEBUG - Resolving value: str = prompt_string
+2025-11-23 16:14:11,595 - DEBUG - Value is primitive type: str
+2025-11-23 16:14:11,595 - DEBUG - Resolving value: dict = {'output_key': 'cleaned_response', 'function': MetaValue(key='clean_code_fn'), 'params': {'__positional__': 'raw_llm_response'}}
+2025-11-23 16:14:11,595 - DEBUG - Resolving dict with 3 items
+2025-11-23 16:14:11,596 - DEBUG - Resolving value: str = cleaned_response
+2025-11-23 16:14:11,596 - DEBUG - Value is primitive type: str
+2025-11-23 16:14:11,596 - DEBUG - Resolving value: MetaValue = MetaValue(key='clean_code_fn')
+2025-11-23 16:14:11,596 - DEBUG - Resolving MetaValue with key: clean_code_fn
+2025-11-23 16:14:11,596 - DEBUG - Resolved MetaValue from meta: clean_code_fn -> method
+2025-11-23 16:14:11,596 - DEBUG - Resolving value: dict = {'__positional__': 'raw_llm_response'}
+2025-11-23 16:14:11,596 - DEBUG - Resolving dict with 1 items
+2025-11-23 16:14:11,596 - DEBUG - Resolving value: str = raw_llm_response
+2025-11-23 16:14:11,596 - DEBUG - Value is primitive type: str
+2025-11-23 16:14:11,596 - DEBUG - Resolving value: dict = {'output_key': 'parsed_dict', 'function': MetaValue(key='parse_fn'), 'params': {'__positional__': 'cleaned_response'}}
+2025-11-23 16:14:11,596 - DEBUG - Resolving dict with 3 items
+2025-11-23 16:14:11,596 - DEBUG - Resolving value: str = parsed_dict
+2025-11-23 16:14:11,596 - DEBUG - Value is primitive type: str
+2025-11-23 16:14:11,596 - DEBUG - Resolving value: MetaValue = MetaValue(key='parse_fn')
+2025-11-23 16:14:11,596 - DEBUG - Resolving MetaValue with key: parse_fn
+2025-11-23 16:14:11,597 - DEBUG - Resolved MetaValue from meta: parse_fn -> method
+2025-11-23 16:14:11,597 - DEBUG - Resolving value: dict = {'__positional__': 'cleaned_response'}
+2025-11-23 16:14:11,597 - DEBUG - Resolving dict with 1 items
+2025-11-23 16:14:11,597 - DEBUG - Resolving value: str = cleaned_response
+2025-11-23 16:14:11,597 - DEBUG - Value is primitive type: str
+2025-11-23 16:14:11,597 - DEBUG - Resolving value: dict = {'output_key': 'final_answer', 'function': MetaValue(key='dict_get_fn'), 'params': {'dictionary': 'parsed_dict'}, 'literal_params': {'key': 'answer'}}
+2025-11-23 16:14:11,597 - DEBUG - Resolving dict with 4 items
+2025-11-23 16:14:11,597 - DEBUG - Resolving value: str = final_answer
+2025-11-23 16:14:11,597 - DEBUG - Value is primitive type: str
+2025-11-23 16:14:11,597 - DEBUG - Resolving value: MetaValue = MetaValue(key='dict_get_fn')
+2025-11-23 16:14:11,597 - DEBUG - Resolving MetaValue with key: dict_get_fn
+2025-11-23 16:14:11,597 - DEBUG - Resolved MetaValue from meta: dict_get_fn -> method
+2025-11-23 16:14:11,597 - DEBUG - Resolving value: dict = {'dictionary': 'parsed_dict'}
+2025-11-23 16:14:11,598 - DEBUG - Resolving dict with 1 items
+2025-11-23 16:14:11,598 - DEBUG - Resolving value: str = parsed_dict
+2025-11-23 16:14:11,598 - DEBUG - Value is primitive type: str
+2025-11-23 16:14:11,598 - DEBUG - Resolving value: dict = {'key': 'answer'}
+2025-11-23 16:14:11,598 - DEBUG - Resolving dict with 1 items
+2025-11-23 16:14:11,598 - DEBUG - Resolving value: str = answer
+2025-11-23 16:14:11,598 - DEBUG - Value is primitive type: str
+2025-11-23 16:14:11,598 - DEBUG - Resolving value: dict = {'output_key': 'save_path_from_vars', 'function': MetaValue(key='dict_get_fn'), 'params': {'dictionary': '__initial_input__'}, 'literal_params': {'key': 'save_path'}}
+2025-11-23 16:14:11,598 - DEBUG - Resolving dict with 4 items
+2025-11-23 16:14:11,598 - DEBUG - Resolving value: str = save_path_from_vars
+2025-11-23 16:14:11,598 - DEBUG - Value is primitive type: str
+2025-11-23 16:14:11,598 - DEBUG - Resolving value: MetaValue = MetaValue(key='dict_get_fn')
+2025-11-23 16:14:11,598 - DEBUG - Resolving MetaValue with key: dict_get_fn
+2025-11-23 16:14:11,598 - DEBUG - Resolved MetaValue from meta: dict_get_fn -> method
+2025-11-23 16:14:11,599 - DEBUG - Resolving value: dict = {'dictionary': '__initial_input__'}
+2025-11-23 16:14:11,599 - DEBUG - Resolving dict with 1 items
+2025-11-23 16:14:11,599 - DEBUG - Resolving value: str = __initial_input__
+2025-11-23 16:14:11,599 - DEBUG - Value is primitive type: str
+2025-11-23 16:14:11,599 - DEBUG - Resolving value: dict = {'key': 'save_path'}
+2025-11-23 16:14:11,599 - DEBUG - Resolving dict with 1 items
+2025-11-23 16:14:11,599 - DEBUG - Resolving value: str = save_path
+2025-11-23 16:14:11,599 - DEBUG - Value is primitive type: str
+2025-11-23 16:14:11,599 - DEBUG - Resolving value: dict = {'output_key': 'save_confirmation', 'function': MetaValue(key='save_fn'), 'params': {'content': 'final_answer', 'location': 'save_path_from_vars'}}
+2025-11-23 16:14:11,599 - DEBUG - Resolving dict with 3 items
+2025-11-23 16:14:11,599 - DEBUG - Resolving value: str = save_confirmation
+2025-11-23 16:14:11,599 - DEBUG - Value is primitive type: str
+2025-11-23 16:14:11,599 - DEBUG - Resolving value: MetaValue = MetaValue(key='save_fn')
+2025-11-23 16:14:11,599 - DEBUG - Resolving MetaValue with key: save_fn
+2025-11-23 16:14:11,599 - DEBUG - Resolved MetaValue from meta: save_fn -> method
+2025-11-23 16:14:11,600 - DEBUG - Resolving value: dict = {'content': 'final_answer', 'location': 'save_path_from_vars'}
+2025-11-23 16:14:11,600 - DEBUG - Resolving dict with 2 items
+2025-11-23 16:14:11,600 - DEBUG - Resolving value: str = final_answer
+2025-11-23 16:14:11,600 - DEBUG - Value is primitive type: str
+2025-11-23 16:14:11,600 - DEBUG - Resolving value: str = save_path_from_vars
+2025-11-23 16:14:11,600 - DEBUG - Value is primitive type: str
+2025-11-23 16:14:11,600 - DEBUG - Resolving value: dict = {'output_key': 'saved_location', 'function': MetaValue(key='dict_get_fn'), 'params': {'dictionary': 'save_confirmation'}, 'literal_params': {'key': 'location'}}
+2025-11-23 16:14:11,600 - DEBUG - Resolving dict with 4 items
+2025-11-23 16:14:11,600 - DEBUG - Resolving value: str = saved_location
+2025-11-23 16:14:11,600 - DEBUG - Value is primitive type: str
+2025-11-23 16:14:11,600 - DEBUG - Resolving value: MetaValue = MetaValue(key='dict_get_fn')
+2025-11-23 16:14:11,600 - DEBUG - Resolving MetaValue with key: dict_get_fn
+2025-11-23 16:14:11,600 - DEBUG - Resolved MetaValue from meta: dict_get_fn -> method
+2025-11-23 16:14:11,600 - DEBUG - Resolving value: dict = {'dictionary': 'save_confirmation'}
+2025-11-23 16:14:11,600 - DEBUG - Resolving dict with 1 items
+2025-11-23 16:14:11,601 - DEBUG - Resolving value: str = save_confirmation
+2025-11-23 16:14:11,601 - DEBUG - Value is primitive type: str
+2025-11-23 16:14:11,601 - DEBUG - Resolving value: dict = {'key': 'location'}
+2025-11-23 16:14:11,601 - DEBUG - Resolving dict with 1 items
+2025-11-23 16:14:11,601 - DEBUG - Resolving value: str = location
+2025-11-23 16:14:11,601 - DEBUG - Value is primitive type: str
+2025-11-23 16:14:11,601 - DEBUG - Resolving value: dict = {'output_key': 'mia_result', 'function': MetaValue(key='mia_fn'), 'params': {'__positional__': 'saved_location'}, 'literal_params': {'type': 'file_location'}}
+2025-11-23 16:14:11,601 - DEBUG - Resolving dict with 4 items
+2025-11-23 16:14:11,601 - DEBUG - Resolving value: str = mia_result
+2025-11-23 16:14:11,601 - DEBUG - Value is primitive type: str
+2025-11-23 16:14:11,601 - DEBUG - Resolving value: MetaValue = MetaValue(key='mia_fn')
+2025-11-23 16:14:11,601 - DEBUG - Resolving MetaValue with key: mia_fn
+2025-11-23 16:14:11,601 - DEBUG - Resolved MetaValue from meta: mia_fn -> method
+2025-11-23 16:14:11,601 - DEBUG - Resolving value: dict = {'__positional__': 'saved_location'}
+2025-11-23 16:14:11,602 - DEBUG - Resolving dict with 1 items
+2025-11-23 16:14:11,602 - DEBUG - Resolving value: str = saved_location
+2025-11-23 16:14:11,602 - DEBUG - Value is primitive type: str
+2025-11-23 16:14:11,602 - DEBUG - Resolving value: dict = {'type': 'file_location'}
+2025-11-23 16:14:11,602 - DEBUG - Resolving dict with 1 items
+2025-11-23 16:14:11,602 - DEBUG - Resolving value: str = file_location
+2025-11-23 16:14:11,602 - DEBUG - Value is primitive type: str
+2025-11-23 16:14:11,602 - DEBUG - Resolving value: str = mia_result
+2025-11-23 16:14:11,602 - DEBUG - Value is primitive type: str
+2025-11-23 16:14:11,603 - DEBUG - Resolved params: {'plan': [{'output_key': 'prompt_string', 'function': <function FormatterTool.create_substitute_function.<locals>.substitute_fn at 0x00000184D2A72D40>, 'params': {'__positional__': '__initial_input__'}}, {'output_key': 'raw_llm_response', 'function': <bound method LanguageModel.generate of <infra._agent._models._language_models.LanguageModel object at 0x00000184D29B0C50>>, 'params': {'__positional__': 'prompt_string'}}, {'output_key': 'cleaned_response', 'function': <bound method FormatterTool.clean_code of <infra._agent._models._formatter_tool.FormatterTool object at 0x00000184D2A786D0>>, 'params': {'__positional__': 'raw_llm_response'}}, {'output_key': 'parsed_dict', 'function': <bound method FormatterTool.parse of <infra._agent._models._formatter_tool.FormatterTool object at 0x00000184D2A786D0>>, 'params': {'__positional__': 'cleaned_response'}}, {'output_key': 'final_answer', 'function': <bound method FormatterTool.get of <infra._agent._models._formatter_tool.FormatterTool object at 0x00000184D2A786D0>>, 'params': {'dictionary': 'parsed_dict'}, 'literal_params': {'key': 'answer'}}, {'output_key': 'save_path_from_vars', 'function': <bound method FormatterTool.get of <infra._agent._models._formatter_tool.FormatterTool object at 0x00000184D2A786D0>>, 'params': {'dictionary': '__initial_input__'}, 'literal_params': {'key': 'save_path'}}, {'output_key': 'save_confirmation', 'function': <bound method FileSystemTool.save of <infra._agent._models._file_system.FileSystemTool object at 0x00000184D2A78650>>, 'params': {'content': 'final_answer', 'location': 'save_path_from_vars'}}, {'output_key': 'saved_location', 'function': <bound method FormatterTool.get of <infra._agent._models._formatter_tool.FormatterTool object at 0x00000184D2A786D0>>, 'params': {'dictionary': 'save_confirmation'}, 'literal_params': {'key': 'location'}}, {'output_key': 'mia_result', 'function': <bound method FormatterTool.wrap of <infra._agent._models._formatter_tool.FormatterTool object at 0x00000184D2A786D0>>, 'params': {'__positional__': 'saved_location'}, 'literal_params': {'type': 'file_location'}}], 'return_key': 'mia_result'}
+2025-11-23 16:14:11,603 - DEBUG - Step 8 resolved params: {'plan': [{'output_key': 'prompt_string', 'function': <function FormatterTool.create_substitute_function.<locals>.substitute_fn at 0x00000184D2A72D40>, 'params': {'__positional__': '__initial_input__'}}, {'output_key': 'raw_llm_response', 'function': <bound method LanguageModel.generate of <infra._agent._models._language_models.LanguageModel object at 0x00000184D29B0C50>>, 'params': {'__positional__': 'prompt_string'}}, {'output_key': 'cleaned_response', 'function': <bound method FormatterTool.clean_code of <infra._agent._models._formatter_tool.FormatterTool object at 0x00000184D2A786D0>>, 'params': {'__positional__': 'raw_llm_response'}}, {'output_key': 'parsed_dict', 'function': <bound method FormatterTool.parse of <infra._agent._models._formatter_tool.FormatterTool object at 0x00000184D2A786D0>>, 'params': {'__positional__': 'cleaned_response'}}, {'output_key': 'final_answer', 'function': <bound method FormatterTool.get of <infra._agent._models._formatter_tool.FormatterTool object at 0x00000184D2A786D0>>, 'params': {'dictionary': 'parsed_dict'}, 'literal_params': {'key': 'answer'}}, {'output_key': 'save_path_from_vars', 'function': <bound method FormatterTool.get of <infra._agent._models._formatter_tool.FormatterTool object at 0x00000184D2A786D0>>, 'params': {'dictionary': '__initial_input__'}, 'literal_params': {'key': 'save_path'}}, {'output_key': 'save_confirmation', 'function': <bound method FileSystemTool.save of <infra._agent._models._file_system.FileSystemTool object at 0x00000184D2A78650>>, 'params': {'content': 'final_answer', 'location': 'save_path_from_vars'}}, {'output_key': 'saved_location', 'function': <bound method FormatterTool.get of <infra._agent._models._formatter_tool.FormatterTool object at 0x00000184D2A786D0>>, 'params': {'dictionary': 'save_confirmation'}, 'literal_params': {'key': 'location'}}, {'output_key': 'mia_result', 'function': <bound method FormatterTool.wrap of <infra._agent._models._formatter_tool.FormatterTool object at 0x00000184D2A786D0>>, 'params': {'__positional__': 'saved_location'}, 'literal_params': {'type': 'file_location'}}], 'return_key': 'mia_result'}
+2025-11-23 16:14:11,603 - DEBUG - Executing affordance: composition_tool.compose with params: {'plan': [{'output_key': 'prompt_string', 'function': <function FormatterTool.create_substitute_function.<locals>.substitute_fn at 0x00000184D2A72D40>, 'params': {'__positional__': '__initial_input__'}}, {'output_key': 'raw_llm_response', 'function': <bound method LanguageModel.generate of <infra._agent._models._language_models.LanguageModel object at 0x00000184D29B0C50>>, 'params': {'__positional__': 'prompt_string'}}, {'output_key': 'cleaned_response', 'function': <bound method FormatterTool.clean_code of <infra._agent._models._formatter_tool.FormatterTool object at 0x00000184D2A786D0>>, 'params': {'__positional__': 'raw_llm_response'}}, {'output_key': 'parsed_dict', 'function': <bound method FormatterTool.parse of <infra._agent._models._formatter_tool.FormatterTool object at 0x00000184D2A786D0>>, 'params': {'__positional__': 'cleaned_response'}}, {'output_key': 'final_answer', 'function': <bound method FormatterTool.get of <infra._agent._models._formatter_tool.FormatterTool object at 0x00000184D2A786D0>>, 'params': {'dictionary': 'parsed_dict'}, 'literal_params': {'key': 'answer'}}, {'output_key': 'save_path_from_vars', 'function': <bound method FormatterTool.get of <infra._agent._models._formatter_tool.FormatterTool object at 0x00000184D2A786D0>>, 'params': {'dictionary': '__initial_input__'}, 'literal_params': {'key': 'save_path'}}, {'output_key': 'save_confirmation', 'function': <bound method FileSystemTool.save of <infra._agent._models._file_system.FileSystemTool object at 0x00000184D2A78650>>, 'params': {'content': 'final_answer', 'location': 'save_path_from_vars'}}, {'output_key': 'saved_location', 'function': <bound method FormatterTool.get of <infra._agent._models._formatter_tool.FormatterTool object at 0x00000184D2A786D0>>, 'params': {'dictionary': 'save_confirmation'}, 'literal_params': {'key': 'location'}}, {'output_key': 'mia_result', 'function': <bound method FormatterTool.wrap of <infra._agent._models._formatter_tool.FormatterTool object at 0x00000184D2A786D0>>, 'params': {'__positional__': 'saved_location'}, 'literal_params': {'type': 'file_location'}}], 'return_key': 'mia_result'}
+2025-11-23 16:14:11,603 - DEBUG - Getting affordance: composition_tool.compose
+2025-11-23 16:14:11,603 - DEBUG - Resolving affordance: composition_tool.compose
+2025-11-23 16:14:11,603 - DEBUG - Resolved affordance composition_tool.compose -> tool: composition_tool, output_var: result
+2025-11-23 16:14:11,603 - DEBUG - Running affordance composition_tool.compose with runtime_params: {'plan': [{'output_key': 'prompt_string', 'function': <function FormatterTool.create_substitute_function.<locals>.substitute_fn at 0x00000184D2A72D40>, 'params': {'__positional__': '__initial_input__'}}, {'output_key': 'raw_llm_response', 'function': <bound method LanguageModel.generate of <infra._agent._models._language_models.LanguageModel object at 0x00000184D29B0C50>>, 'params': {'__positional__': 'prompt_string'}}, {'output_key': 'cleaned_response', 'function': <bound method FormatterTool.clean_code of <infra._agent._models._formatter_tool.FormatterTool object at 0x00000184D2A786D0>>, 'params': {'__positional__': 'raw_llm_response'}}, {'output_key': 'parsed_dict', 'function': <bound method FormatterTool.parse of <infra._agent._models._formatter_tool.FormatterTool object at 0x00000184D2A786D0>>, 'params': {'__positional__': 'cleaned_response'}}, {'output_key': 'final_answer', 'function': <bound method FormatterTool.get of <infra._agent._models._formatter_tool.FormatterTool object at 0x00000184D2A786D0>>, 'params': {'dictionary': 'parsed_dict'}, 'literal_params': {'key': 'answer'}}, {'output_key': 'save_path_from_vars', 'function': <bound method FormatterTool.get of <infra._agent._models._formatter_tool.FormatterTool object at 0x00000184D2A786D0>>, 'params': {'dictionary': '__initial_input__'}, 'literal_params': {'key': 'save_path'}}, {'output_key': 'save_confirmation', 'function': <bound method FileSystemTool.save of <infra._agent._models._file_system.FileSystemTool object at 0x00000184D2A78650>>, 'params': {'content': 'final_answer', 'location': 'save_path_from_vars'}}, {'output_key': 'saved_location', 'function': <bound method FormatterTool.get of <infra._agent._models._formatter_tool.FormatterTool object at 0x00000184D2A786D0>>, 'params': {'dictionary': 'save_confirmation'}, 'literal_params': {'key': 'location'}}, {'output_key': 'mia_result', 'function': <bound method FormatterTool.wrap of <infra._agent._models._formatter_tool.FormatterTool object at 0x00000184D2A786D0>>, 'params': {'__positional__': 'saved_location'}, 'literal_params': {'type': 'file_location'}}], 'return_key': 'mia_result'}
+2025-11-23 16:14:11,603 - DEBUG - Merged params for composition_tool.compose: {'plan': [{'output_key': 'prompt_string', 'function': <function FormatterTool.create_substitute_function.<locals>.substitute_fn at 0x00000184D2A72D40>, 'params': {'__positional__': '__initial_input__'}}, {'output_key': 'raw_llm_response', 'function': <bound method LanguageModel.generate of <infra._agent._models._language_models.LanguageModel object at 0x00000184D29B0C50>>, 'params': {'__positional__': 'prompt_string'}}, {'output_key': 'cleaned_response', 'function': <bound method FormatterTool.clean_code of <infra._agent._models._formatter_tool.FormatterTool object at 0x00000184D2A786D0>>, 'params': {'__positional__': 'raw_llm_response'}}, {'output_key': 'parsed_dict', 'function': <bound method FormatterTool.parse of <infra._agent._models._formatter_tool.FormatterTool object at 0x00000184D2A786D0>>, 'params': {'__positional__': 'cleaned_response'}}, {'output_key': 'final_answer', 'function': <bound method FormatterTool.get of <infra._agent._models._formatter_tool.FormatterTool object at 0x00000184D2A786D0>>, 'params': {'dictionary': 'parsed_dict'}, 'literal_params': {'key': 'answer'}}, {'output_key': 'save_path_from_vars', 'function': <bound method FormatterTool.get of <infra._agent._models._formatter_tool.FormatterTool object at 0x00000184D2A786D0>>, 'params': {'dictionary': '__initial_input__'}, 'literal_params': {'key': 'save_path'}}, {'output_key': 'save_confirmation', 'function': <bound method FileSystemTool.save of <infra._agent._models._file_system.FileSystemTool object at 0x00000184D2A78650>>, 'params': {'content': 'final_answer', 'location': 'save_path_from_vars'}}, {'output_key': 'saved_location', 'function': <bound method FormatterTool.get of <infra._agent._models._formatter_tool.FormatterTool object at 0x00000184D2A786D0>>, 'params': {'dictionary': 'save_confirmation'}, 'literal_params': {'key': 'location'}}, {'output_key': 'mia_result', 'function': <bound method FormatterTool.wrap of <infra._agent._models._formatter_tool.FormatterTool object at 0x00000184D2A786D0>>, 'params': {'__positional__': 'saved_location'}, 'literal_params': {'type': 'file_location'}}], 'return_key': 'mia_result'}
+2025-11-23 16:14:11,603 - DEBUG - Getting tool provider for: composition_tool
+2025-11-23 16:14:11,603 - DEBUG - Found tool provider at states.body.composition_tool
+2025-11-23 16:14:11,603 - DEBUG - Executing call_code for composition_tool.compose: result = tool.compose(plan=params['plan'], return_key=params.get('return_key'))...
+2025-11-23 16:14:11,603 - DEBUG - Affordance composition_tool.compose completed, result: function
+2025-11-23 16:14:11,603 - DEBUG - Affordance composition_tool.compose executed, result type: function
+2025-11-23 16:14:11,603 - DEBUG - Step 8 result type: function
+2025-11-23 16:14:11,603 - DEBUG - Storing step 8 result in meta with key: instruction_fn
+2025-11-23 16:14:11,603 - DEBUG - Sequence execution completed. Meta contains 8 items: ['template_fn', 'generate_fn', 'parse_fn', 'mia_fn', 'save_fn', 'dict_get_fn', 'clean_code_fn', 'instruction_fn']
+2025-11-23 16:14:11,603 - DEBUG - MFP completed. Function state after model run: [ReferenceRecordLite(step_name='IR', concept=ConceptInfoLite(id='c0e70e3b-a416-47e8-938b-87eaf8c0206e', name='greeting_function', type='::({})', context='', axis_name='greeting_function', natural_name='greeting_function'), reference=<infra._core._reference.Reference object at 0x00000184D2A79E50>, model=None), ReferenceRecordLite(step_name='MFP', concept=None, reference=<infra._core._reference.Reference object at 0x00000184D2A84790>, model=None)]
+2025-11-23 16:14:11,603 - INFO - 
+--- States after MFP (Filtered by: MFP) ---
+2025-11-23 16:14:11,603 - INFO - Current Step: MFP
+2025-11-23 16:14:11,603 - INFO - Function:
+2025-11-23 16:14:11,603 - INFO -   Step Name: MFP
+2025-11-23 16:14:11,603 - INFO -     Reference Axes: ['axis_0']
+2025-11-23 16:14:11,603 - INFO -     Reference Shape: (1,)
+2025-11-23 16:14:11,603 - INFO -     Reference Tensor: [<function CompositionTool.compose.<locals>._composed_function at 0x00000184D2A72E80>]
+2025-11-23 16:14:11,603 - INFO - Values:
+2025-11-23 16:14:11,603 - INFO -   (Empty or no matching records for filter)
+2025-11-23 16:14:11,603 - INFO - Context:
+2025-11-23 16:14:11,603 - INFO -   (Empty or no matching records for filter)
+2025-11-23 16:14:11,603 - INFO - Inference:
+2025-11-23 16:14:11,603 - INFO -   (Empty or no matching records for filter)
+2025-11-23 16:14:11,603 - INFO - -----------------------------------
+2025-11-23 16:14:11,603 - INFO - ---Step 4: Memory Value Perception (MVP)---
+2025-11-23 16:14:11,603 - DEBUG - Retrieved step function: MVP
+2025-11-23 16:14:11,603 - DEBUG - --- Starting MVP ---
+2025-11-23 16:14:11,603 - DEBUG - Parsed wrapper: type='save_path', id='id', content='generated_files\generated_greeting.txt'
+2025-11-23 16:14:11,603 - DEBUG - MVP completed. Final values set: <infra._core._reference.Reference object at 0x00000184D2A85810>
+2025-11-23 16:14:11,603 - INFO - 
+--- States after MVP (Filtered by: MVP) ---
+2025-11-23 16:14:11,603 - INFO - Current Step: MVP
+2025-11-23 16:14:11,603 - INFO - Function:
+2025-11-23 16:14:11,603 - INFO -   (Empty or no matching records for filter)
+2025-11-23 16:14:11,603 - INFO - Values:
+2025-11-23 16:14:11,603 - INFO -   Step Name: MVP
+2025-11-23 16:14:11,603 - INFO -     Reference Axes: ['axis_0']
+2025-11-23 16:14:11,603 - INFO -     Reference Shape: (1,)
+2025-11-23 16:14:11,603 - INFO -     Reference Tensor: [{'prompt_template': "You are a friendly assistant. Your response must be a JSON object with two keys: 'thinking' (your reasoning) and 'answer' (the final greeting string). Create a friendly greeting for $input_1 from $input_2.", 'save_path': 'generated_files\\generated_greeting.txt', 'input_1': 'Alice', 'input_2': 'Wonderland'}]
+2025-11-23 16:14:11,603 - INFO - Context:
+2025-11-23 16:14:11,603 - INFO -   (Empty or no matching records for filter)
+2025-11-23 16:14:11,603 - INFO - Inference:
+2025-11-23 16:14:11,603 - INFO -   (Empty or no matching records for filter)
+2025-11-23 16:14:11,603 - INFO - -----------------------------------
+2025-11-23 16:14:11,603 - INFO - ---Step 5: Tool Value Actuation (TVA)---
+2025-11-23 16:14:11,603 - DEBUG - Retrieved step function: TVA
+2025-11-23 16:14:11,603 - DEBUG - --- Composition Start ---
+2025-11-23 16:14:11,603 - DEBUG - Initial Context: {'__initial_input__': {'prompt_template': "You are a friendly assistant. Your response must be a JSON object with two keys: 'thinking' (your reasoning) and 'answer' (the final greeting string). Create a friendly greeting for $input_1 from $input_2.", 'save_path': 'generated_files\\generated_greeting.txt', 'input_1': 'Alice', 'input_2': 'Wonderland'}}
+2025-11-23 16:14:11,603 - DEBUG - 
+--- Executing Step 1: Output Key: 'prompt_string' ---
+2025-11-23 16:14:11,603 - DEBUG - No condition, proceeding with execution.
+2025-11-23 16:14:11,608 - DEBUG - Calling function: substitute_fn with args: 1, kwargs: dict_keys([])
+2025-11-23 16:14:11,608 - DEBUG - Context after step 1: {'__initial_input__': '{...4 items...}', 'prompt_string': "You are a friendly assistant. Your response must be a JSON object with two keys: 'thinking' (your reasoning) and 'answer' (the final greeting string). Create a friendly greeting for Alice from Wonderland."}
+2025-11-23 16:14:11,608 - DEBUG - 
+--- Executing Step 2: Output Key: 'raw_llm_response' ---
+2025-11-23 16:14:11,608 - DEBUG - No condition, proceeding with execution.
+2025-11-23 16:14:11,608 - DEBUG - Calling function: generate with args: 1, kwargs: dict_keys([])
+2025-11-23 16:14:11,611 - DEBUG - Request options: {'method': 'post', 'url': '/chat/completions', 'files': None, 'idempotency_key': 'stainless-python-retry-98bae17e-a2ec-43b6-bf8c-4bb6cf8a3db4', 'json_data': {'messages': [{'role': 'system', 'content': 'You are a helpful assistant.'}, {'role': 'user', 'content': "You are a friendly assistant. Your response must be a JSON object with two keys: 'thinking' (your reasoning) and 'answer' (the final greeting string). Create a friendly greeting for Alice from Wonderland."}], 'model': 'qwen-turbo-latest', 'temperature': 0.0}}
+2025-11-23 16:14:11,648 - DEBUG - Sending HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions
+2025-11-23 16:14:11,648 - DEBUG - connect_tcp.started host='dashscope.aliyuncs.com' port=443 local_address=None timeout=5.0 socket_options=None
+2025-11-23 16:14:11,664 - DEBUG - connect_tcp.complete return_value=<httpcore._backends.sync.SyncStream object at 0x00000184D2A90250>
+2025-11-23 16:14:11,664 - DEBUG - start_tls.started ssl_context=<ssl.SSLContext object at 0x00000184D2A25B50> server_hostname='dashscope.aliyuncs.com' timeout=5.0
+2025-11-23 16:14:11,759 - DEBUG - start_tls.complete return_value=<httpcore._backends.sync.SyncStream object at 0x00000184D2A90210>
+2025-11-23 16:14:11,760 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2025-11-23 16:14:11,760 - DEBUG - send_request_headers.complete
+2025-11-23 16:14:11,761 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2025-11-23 16:14:11,761 - DEBUG - send_request_body.complete
+2025-11-23 16:14:11,762 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2025-11-23 16:14:13,142 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'vary', b'Origin,Access-Control-Request-Method,Access-Control-Request-Headers, Accept-Encoding'), (b'x-request-id', b'f4de5479-936e-4671-859d-647065e0d54e'), (b'x-dashscope-call-gateway', b'true'), (b'content-type', b'application/json'), (b'req-cost-time', b'1336'), (b'req-arrive-time', b'1763885651577'), (b'resp-start-time', b'1763885652913'), (b'x-envoy-upstream-service-time', b'1335'), (b'set-cookie', b'acw_tc=f4de5479-936e-4671-859d-647065e0d54ead4e7dfa97ef96a9d8ace2e86163bce2;path=/;HttpOnly;Max-Age=1800'), (b'content-encoding', b'gzip'), (b'date', b'Sun, 23 Nov 2025 08:14:12 GMT'), (b'server', b'istio-envoy'), (b'transfer-encoding', b'chunked')])
+2025-11-23 16:14:13,143 - INFO - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-23 16:14:13,144 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2025-11-23 16:14:13,144 - DEBUG - receive_response_body.complete
+2025-11-23 16:14:13,144 - DEBUG - response_closed.started
+2025-11-23 16:14:13,144 - DEBUG - response_closed.complete
+2025-11-23 16:14:13,145 - DEBUG - HTTP Response: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "200 OK" Headers({'vary': 'Origin,Access-Control-Request-Method,Access-Control-Request-Headers, Accept-Encoding', 'x-request-id': 'f4de5479-936e-4671-859d-647065e0d54e', 'x-dashscope-call-gateway': 'true', 'content-type': 'application/json', 'req-cost-time': '1336', 'req-arrive-time': '1763885651577', 'resp-start-time': '1763885652913', 'x-envoy-upstream-service-time': '1335', 'set-cookie': 'acw_tc=f4de5479-936e-4671-859d-647065e0d54ead4e7dfa97ef96a9d8ace2e86163bce2;path=/;HttpOnly;Max-Age=1800', 'content-encoding': 'gzip', 'date': 'Sun, 23 Nov 2025 08:14:12 GMT', 'server': 'istio-envoy', 'transfer-encoding': 'chunked'})
+2025-11-23 16:14:13,145 - DEBUG - request_id: f4de5479-936e-4671-859d-647065e0d54e
+2025-11-23 16:14:13,147 - DEBUG - Context after step 2: {'__initial_input__': '{...4 items...}', 'prompt_string': "You are a friendly assistant. Your response must be a JSON object with two keys: 'thinking' (your reasoning) and 'answer' (the final greeting string). Create a friendly greeting for Alice from Wonderland.", 'raw_llm_response': '{\n  "thinking": "Alice from Wonderland is a whimsical and curious character, so the greeting should reflect that playful and imaginative spirit. I\'ll use warm, magical language to match her world—perhaps with a touch of wonder and a smile.",\n  "answer": "Hello, Alice! How’s the rabbit hole treating you today? 🌟🐇"\n}'}
+2025-11-23 16:14:13,147 - DEBUG - 
+--- Executing Step 3: Output Key: 'cleaned_response' ---
+2025-11-23 16:14:13,147 - DEBUG - No condition, proceeding with execution.
+2025-11-23 16:14:13,147 - DEBUG - Calling function: clean_code with args: 1, kwargs: dict_keys([])
+2025-11-23 16:14:13,148 - DEBUG - Context after step 3: {'__initial_input__': '{...4 items...}', 'prompt_string': "You are a friendly assistant. Your response must be a JSON object with two keys: 'thinking' (your reasoning) and 'answer' (the final greeting string). Create a friendly greeting for Alice from Wonderland.", 'raw_llm_response': '{\n  "thinking": "Alice from Wonderland is a whimsical and curious character, so the greeting should reflect that playful and imaginative spirit. I\'ll use warm, magical language to match her world—perhaps with a touch of wonder and a smile.",\n  "answer": "Hello, Alice! How’s the rabbit hole treating you today? 🌟🐇"\n}', 'cleaned_response': '{\n  "thinking": "Alice from Wonderland is a whimsical and curious character, so the greeting should reflect that playful and imaginative spirit. I\'ll use warm, magical language to match her world—perhaps with a touch of wonder and a smile.",\n  "answer": "Hello, Alice! How’s the rabbit hole treating you today? 🌟🐇"\n}'}
+2025-11-23 16:14:13,148 - DEBUG - 
+--- Executing Step 4: Output Key: 'parsed_dict' ---
+2025-11-23 16:14:13,148 - DEBUG - No condition, proceeding with execution.
+2025-11-23 16:14:13,148 - DEBUG - Calling function: parse with args: 1, kwargs: dict_keys([])
+2025-11-23 16:14:13,149 - DEBUG - Context after step 4: {'__initial_input__': '{...4 items...}', 'prompt_string': "You are a friendly assistant. Your response must be a JSON object with two keys: 'thinking' (your reasoning) and 'answer' (the final greeting string). Create a friendly greeting for Alice from Wonderland.", 'raw_llm_response': '{\n  "thinking": "Alice from Wonderland is a whimsical and curious character, so the greeting should reflect that playful and imaginative spirit. I\'ll use warm, magical language to match her world—perhaps with a touch of wonder and a smile.",\n  "answer": "Hello, Alice! How’s the rabbit hole treating you today? 🌟🐇"\n}', 'cleaned_response': '{\n  "thinking": "Alice from Wonderland is a whimsical and curious character, so the greeting should reflect that playful and imaginative spirit. I\'ll use warm, magical language to match her world—perhaps with a touch of wonder and a smile.",\n  "answer": "Hello, Alice! How’s the rabbit hole treating you today? 🌟🐇"\n}', 'parsed_dict': {'thinking': "Alice from Wonderland is a whimsical and curious character, so the greeting should reflect that playful and imaginative spirit. I'll use warm, magical language to match her world—perhaps with a touch of wonder and a smile.", 'answer': 'Hello, Alice! How’s the rabbit hole treating you today? 🌟🐇'}}
+2025-11-23 16:14:13,149 - DEBUG - 
+--- Executing Step 5: Output Key: 'final_answer' ---
+2025-11-23 16:14:13,149 - DEBUG - No condition, proceeding with execution.
+2025-11-23 16:14:13,149 - DEBUG - Calling function: get with args: 0, kwargs: dict_keys(['key', 'dictionary'])
+2025-11-23 16:14:13,149 - DEBUG - Context after step 5: {'__initial_input__': '{...4 items...}', 'prompt_string': "You are a friendly assistant. Your response must be a JSON object with two keys: 'thinking' (your reasoning) and 'answer' (the final greeting string). Create a friendly greeting for Alice from Wonderland.", 'raw_llm_response': '{\n  "thinking": "Alice from Wonderland is a whimsical and curious character, so the greeting should reflect that playful and imaginative spirit. I\'ll use warm, magical language to match her world—perhaps with a touch of wonder and a smile.",\n  "answer": "Hello, Alice! How’s the rabbit hole treating you today? 🌟🐇"\n}', 'cleaned_response': '{\n  "thinking": "Alice from Wonderland is a whimsical and curious character, so the greeting should reflect that playful and imaginative spirit. I\'ll use warm, magical language to match her world—perhaps with a touch of wonder and a smile.",\n  "answer": "Hello, Alice! How’s the rabbit hole treating you today? 🌟🐇"\n}', 'parsed_dict': {'thinking': "Alice from Wonderland is a whimsical and curious character, so the greeting should reflect that playful and imaginative spirit. I'll use warm, magical language to match her world—perhaps with a touch of wonder and a smile.", 'answer': 'Hello, Alice! How’s the rabbit hole treating you today? 🌟🐇'}, 'final_answer': 'Hello, Alice! How’s the rabbit hole treating you today? 🌟🐇'}
+2025-11-23 16:14:13,150 - DEBUG - 
+--- Executing Step 6: Output Key: 'save_path_from_vars' ---
+2025-11-23 16:14:13,150 - DEBUG - No condition, proceeding with execution.
+2025-11-23 16:14:13,150 - DEBUG - Calling function: get with args: 0, kwargs: dict_keys(['key', 'dictionary'])
+2025-11-23 16:14:13,150 - DEBUG - Context after step 6: {'__initial_input__': '{...4 items...}', 'prompt_string': "You are a friendly assistant. Your response must be a JSON object with two keys: 'thinking' (your reasoning) and 'answer' (the final greeting string). Create a friendly greeting for Alice from Wonderland.", 'raw_llm_response': '{\n  "thinking": "Alice from Wonderland is a whimsical and curious character, so the greeting should reflect that playful and imaginative spirit. I\'ll use warm, magical language to match her world—perhaps with a touch of wonder and a smile.",\n  "answer": "Hello, Alice! How’s the rabbit hole treating you today? 🌟🐇"\n}', 'cleaned_response': '{\n  "thinking": "Alice from Wonderland is a whimsical and curious character, so the greeting should reflect that playful and imaginative spirit. I\'ll use warm, magical language to match her world—perhaps with a touch of wonder and a smile.",\n  "answer": "Hello, Alice! How’s the rabbit hole treating you today? 🌟🐇"\n}', 'parsed_dict': {'thinking': "Alice from Wonderland is a whimsical and curious character, so the greeting should reflect that playful and imaginative spirit. I'll use warm, magical language to match her world—perhaps with a touch of wonder and a smile.", 'answer': 'Hello, Alice! How’s the rabbit hole treating you today? 🌟🐇'}, 'final_answer': 'Hello, Alice! How’s the rabbit hole treating you today? 🌟🐇', 'save_path_from_vars': 'generated_files\\generated_greeting.txt'}
+2025-11-23 16:14:13,150 - DEBUG - 
+--- Executing Step 7: Output Key: 'save_confirmation' ---
+2025-11-23 16:14:13,150 - DEBUG - No condition, proceeding with execution.
+2025-11-23 16:14:13,150 - DEBUG - Calling function: save with args: 0, kwargs: dict_keys(['content', 'location'])
+2025-11-23 16:14:13,151 - INFO - Successfully saved content to c:\Users\ProgU\PycharmProjects\normCode\infra\examples\or_imperative_python\generated_files\generated_greeting.txt
+2025-11-23 16:14:13,151 - DEBUG - Context after step 7: {'__initial_input__': '{...4 items...}', 'prompt_string': "You are a friendly assistant. Your response must be a JSON object with two keys: 'thinking' (your reasoning) and 'answer' (the final greeting string). Create a friendly greeting for Alice from Wonderland.", 'raw_llm_response': '{\n  "thinking": "Alice from Wonderland is a whimsical and curious character, so the greeting should reflect that playful and imaginative spirit. I\'ll use warm, magical language to match her world—perhaps with a touch of wonder and a smile.",\n  "answer": "Hello, Alice! How’s the rabbit hole treating you today? 🌟🐇"\n}', 'cleaned_response': '{\n  "thinking": "Alice from Wonderland is a whimsical and curious character, so the greeting should reflect that playful and imaginative spirit. I\'ll use warm, magical language to match her world—perhaps with a touch of wonder and a smile.",\n  "answer": "Hello, Alice! How’s the rabbit hole treating you today? 🌟🐇"\n}', 'parsed_dict': {'thinking': "Alice from Wonderland is a whimsical and curious character, so the greeting should reflect that playful and imaginative spirit. I'll use warm, magical language to match her world—perhaps with a touch of wonder and a smile.", 'answer': 'Hello, Alice! How’s the rabbit hole treating you today? 🌟🐇'}, 'final_answer': 'Hello, Alice! How’s the rabbit hole treating you today? 🌟🐇', 'save_path_from_vars': 'generated_files\\generated_greeting.txt', 'save_confirmation': {'status': 'success', 'location': 'c:\\Users\\ProgU\\PycharmProjects\\normCode\\infra\\examples\\or_imperative_python\\generated_files\\generated_greeting.txt'}}
+2025-11-23 16:14:13,151 - DEBUG - 
+--- Executing Step 8: Output Key: 'saved_location' ---
+2025-11-23 16:14:13,152 - DEBUG - No condition, proceeding with execution.
+2025-11-23 16:14:13,152 - DEBUG - Calling function: get with args: 0, kwargs: dict_keys(['key', 'dictionary'])
+2025-11-23 16:14:13,152 - DEBUG - Context after step 8: {'__initial_input__': '{...4 items...}', 'prompt_string': "You are a friendly assistant. Your response must be a JSON object with two keys: 'thinking' (your reasoning) and 'answer' (the final greeting string). Create a friendly greeting for Alice from Wonderland.", 'raw_llm_response': '{\n  "thinking": "Alice from Wonderland is a whimsical and curious character, so the greeting should reflect that playful and imaginative spirit. I\'ll use warm, magical language to match her world—perhaps with a touch of wonder and a smile.",\n  "answer": "Hello, Alice! How’s the rabbit hole treating you today? 🌟🐇"\n}', 'cleaned_response': '{\n  "thinking": "Alice from Wonderland is a whimsical and curious character, so the greeting should reflect that playful and imaginative spirit. I\'ll use warm, magical language to match her world—perhaps with a touch of wonder and a smile.",\n  "answer": "Hello, Alice! How’s the rabbit hole treating you today? 🌟🐇"\n}', 'parsed_dict': {'thinking': "Alice from Wonderland is a whimsical and curious character, so the greeting should reflect that playful and imaginative spirit. I'll use warm, magical language to match her world—perhaps with a touch of wonder and a smile.", 'answer': 'Hello, Alice! How’s the rabbit hole treating you today? 🌟🐇'}, 'final_answer': 'Hello, Alice! How’s the rabbit hole treating you today? 🌟🐇', 'save_path_from_vars': 'generated_files\\generated_greeting.txt', 'save_confirmation': {'status': 'success', 'location': 'c:\\Users\\ProgU\\PycharmProjects\\normCode\\infra\\examples\\or_imperative_python\\generated_files\\generated_greeting.txt'}, 'saved_location': 'c:\\Users\\ProgU\\PycharmProjects\\normCode\\infra\\examples\\or_imperative_python\\generated_files\\generated_greeting.txt'}
+2025-11-23 16:14:13,152 - DEBUG - 
+--- Executing Step 9: Output Key: 'mia_result' ---
+2025-11-23 16:14:13,152 - DEBUG - No condition, proceeding with execution.
+2025-11-23 16:14:13,152 - DEBUG - Calling function: wrap with args: 1, kwargs: dict_keys(['type'])
+2025-11-23 16:14:13,152 - DEBUG - Context after step 9: {'__initial_input__': '{...4 items...}', 'prompt_string': "You are a friendly assistant. Your response must be a JSON object with two keys: 'thinking' (your reasoning) and 'answer' (the final greeting string). Create a friendly greeting for Alice from Wonderland.", 'raw_llm_response': '{\n  "thinking": "Alice from Wonderland is a whimsical and curious character, so the greeting should reflect that playful and imaginative spirit. I\'ll use warm, magical language to match her world—perhaps with a touch of wonder and a smile.",\n  "answer": "Hello, Alice! How’s the rabbit hole treating you today? 🌟🐇"\n}', 'cleaned_response': '{\n  "thinking": "Alice from Wonderland is a whimsical and curious character, so the greeting should reflect that playful and imaginative spirit. I\'ll use warm, magical language to match her world—perhaps with a touch of wonder and a smile.",\n  "answer": "Hello, Alice! How’s the rabbit hole treating you today? 🌟🐇"\n}', 'parsed_dict': {'thinking': "Alice from Wonderland is a whimsical and curious character, so the greeting should reflect that playful and imaginative spirit. I'll use warm, magical language to match her world—perhaps with a touch of wonder and a smile.", 'answer': 'Hello, Alice! How’s the rabbit hole treating you today? 🌟🐇'}, 'final_answer': 'Hello, Alice! How’s the rabbit hole treating you today? 🌟🐇', 'save_path_from_vars': 'generated_files\\generated_greeting.txt', 'save_confirmation': {'status': 'success', 'location': 'c:\\Users\\ProgU\\PycharmProjects\\normCode\\infra\\examples\\or_imperative_python\\generated_files\\generated_greeting.txt'}, 'saved_location': 'c:\\Users\\ProgU\\PycharmProjects\\normCode\\infra\\examples\\or_imperative_python\\generated_files\\generated_greeting.txt', 'mia_result': '%{file_location}555(c:\\Users\\ProgU\\PycharmProjects\\normCode\\infra\\examples\\or_imperative_python\\generated_files\\generated_greeting.txt)'}
+2025-11-23 16:14:13,153 - DEBUG - TVA completed. Inference state after actuation: [ReferenceRecordLite(step_name='TVA', concept=None, reference=<infra._core._reference.Reference object at 0x00000184D29B2A50>, model=None)]
+2025-11-23 16:14:13,153 - INFO - 
+--- States after TVA (Filtered by: TVA) ---
+2025-11-23 16:14:13,153 - INFO - Current Step: TVA
+2025-11-23 16:14:13,153 - INFO - Function:
+2025-11-23 16:14:13,153 - INFO -   (Empty or no matching records for filter)
+2025-11-23 16:14:13,153 - INFO - Values:
+2025-11-23 16:14:13,153 - INFO -   (Empty or no matching records for filter)
+2025-11-23 16:14:13,153 - INFO - Context:
+2025-11-23 16:14:13,153 - INFO -   (Empty or no matching records for filter)
+2025-11-23 16:14:13,153 - INFO - Inference:
+2025-11-23 16:14:13,153 - INFO -   Step Name: TVA
+2025-11-23 16:14:13,153 - INFO -     Reference Axes: ['axis_0']
+2025-11-23 16:14:13,153 - INFO -     Reference Shape: (1,)
+2025-11-23 16:14:13,153 - INFO -     Reference Tensor: [['%{file_location}555(c:\\Users\\ProgU\\PycharmProjects\\normCode\\infra\\examples\\or_imperative_python\\generated_files\\generated_greeting.txt)']]
+2025-11-23 16:14:13,153 - INFO - -----------------------------------
+2025-11-23 16:14:13,153 - INFO - ---Step 6: Output Reference (OR)---
+2025-11-23 16:14:13,153 - DEBUG - Retrieved step function: OR
+2025-11-23 16:14:13,153 - DEBUG - OR: Found result from TVA, assigning to concept_to_infer.
+2025-11-23 16:14:13,153 - DEBUG - OR completed. Final inference state: <infra._core._reference.Reference object at 0x00000184D29B2A50>
+2025-11-23 16:14:13,153 - INFO - 
+--- States after OR (Filtered by: OR) ---
+2025-11-23 16:14:13,153 - INFO - Current Step: OR
+2025-11-23 16:14:13,153 - INFO - Function:
+2025-11-23 16:14:13,153 - INFO -   (Empty or no matching records for filter)
+2025-11-23 16:14:13,153 - INFO - Values:
+2025-11-23 16:14:13,153 - INFO -   (Empty or no matching records for filter)
+2025-11-23 16:14:13,153 - INFO - Context:
+2025-11-23 16:14:13,153 - INFO -   (Empty or no matching records for filter)
+2025-11-23 16:14:13,153 - INFO - Inference:
+2025-11-23 16:14:13,153 - INFO -   (Empty or no matching records for filter)
+2025-11-23 16:14:13,153 - INFO - -----------------------------------
+2025-11-23 16:14:13,153 - INFO - ---Step 7: Output Working Interpretation (OWI)---
+2025-11-23 16:14:13,153 - DEBUG - Retrieved step function: OWI
+2025-11-23 16:14:13,153 - DEBUG - OWI completed.
+2025-11-23 16:14:13,153 - INFO - 
+--- States after OWI (Filtered by: OWI) ---
+2025-11-23 16:14:13,153 - INFO - Current Step: OWI
+2025-11-23 16:14:13,153 - INFO - Function:
+2025-11-23 16:14:13,153 - INFO -   (Empty or no matching records for filter)
+2025-11-23 16:14:13,153 - INFO - Values:
+2025-11-23 16:14:13,153 - INFO -   (Empty or no matching records for filter)
+2025-11-23 16:14:13,153 - INFO - Context:
+2025-11-23 16:14:13,153 - INFO -   (Empty or no matching records for filter)
+2025-11-23 16:14:13,153 - INFO - Inference:
+2025-11-23 16:14:13,153 - INFO -   (Empty or no matching records for filter)
+2025-11-23 16:14:13,153 - INFO - -----------------------------------
+2025-11-23 16:14:13,153 - INFO - =====IMPERATIVE IN COMPOSITION SEQUENCE COMPLETED=====
+2025-11-23 16:14:13,153 - INFO - Sequence 'imperative_in_composition' executed successfully
+2025-11-23 16:14:13,153 - INFO -   -> Inference executed successfully for item 1
+2025-11-23 16:14:13,153 - INFO - Item 1 COMPLETED.
+2025-11-23 16:14:13,153 - INFO - Cycle 1: 1 executions, 1 completions
+2025-11-23 16:14:13,153 - INFO - --- Orchestration Finished for Waitlist 65d40fda-dfc5-4be0-9458-9cc00d177823 ---
+2025-11-23 16:14:13,153 - INFO - === Orchestration Summary (ID: 65d40fda-dfc5-4be0-9458-9cc00d177823) ===
+2025-11-23 16:14:13,153 - INFO - --- Item Status ---
+2025-11-23 16:14:13,153 - INFO -   - Item 1          (imperative_in_composition): completed
+2025-11-23 16:14:13,153 - INFO - --- Process Statistics ---
+2025-11-23 16:14:13,158 - INFO -   - Total cycles: 1
+2025-11-23 16:14:13,158 - INFO -   - Total executions: 1
+2025-11-23 16:14:13,158 - INFO -   - Successful completions: 1
+2025-11-23 16:14:13,158 - INFO -   - Skipped completions: 0
+2025-11-23 16:14:13,158 - INFO -   - Failed executions: 0
+2025-11-23 16:14:13,158 - INFO -   - Benign retries (pending): 0
+2025-11-23 16:14:13,158 - INFO -   - Success rate (successful/(successful+failed)): 100.0%
+2025-11-23 16:14:13,158 - INFO - --- Completion Order ---
+2025-11-23 16:14:13,158 - INFO -    1. 1
+2025-11-23 16:14:13,158 - INFO - --- Execution Flow ---
+2025-11-23 16:14:13,158 - INFO -   Cycle 1: [OK] 1 (imperative_in_composition) -> final_greeting
+2025-11-23 16:14:13,158 - INFO - --- Final Concepts ---
+2025-11-23 16:14:13,158 - INFO -   - [Data Tensor] final_greeting: [['%{file_location}555(c:\\Users\\ProgU\\PycharmProjects\\normCode\\infra\\examples\\or_imperative_python\\generated_files\\generated_greeting.txt)']]
+2025-11-23 16:14:13,159 - INFO -   - [Axis Names] final_greeting: ['axis_0']
+2025-11-23 16:14:13,159 - INFO -   - [Shape] final_greeting: (1,)
+2025-11-23 16:14:13,159 - INFO - --- Final Concepts Returned ---
+2025-11-23 16:14:13,159 - INFO -   - final_greeting: [['%{file_location}555(c:\\Users\\ProgU\\PycharmProjects\\normCode\\infra\\examples\\or_imperative_python\\generated_files\\generated_greeting.txt)']]
+2025-11-23 16:14:13,159 - INFO - === Orchestrator Demo Complete - Log saved to c:\Users\ProgU\PycharmProjects\normCode\infra\examples\or_imperative_python\logs\orchestrator_log_20251123_161411.txt ===

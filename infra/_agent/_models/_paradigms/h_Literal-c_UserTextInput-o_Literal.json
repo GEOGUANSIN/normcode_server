@@ -1,0 +1,105 @@
+{
+  "metadata": {
+    "description": "Prompt user for text input via text editor. Takes prompt text as horizontal literal input.",
+    "inputs": {
+      "vertical": {},
+      "horizontal": {
+        "prompt_text": "The prompt/instruction text to show the user (literal string from sibling value concept)"
+      }
+    },
+    "outputs": {
+      "type": "Literal",
+      "description": "The user's text input as a string"
+    }
+  },
+  "env_spec": {
+    "tools": [
+      {
+        "tool_name": "user_input",
+        "affordances": [
+          {
+            "affordance_name": "create_text_editor_function",
+            "call_code": "result = tool.create_text_editor_function(prompt_key='prompt_text', initial_text_key='initial_text')"
+          }
+        ]
+      },
+      {
+        "tool_name": "formatter_tool",
+        "affordances": [
+          {
+            "affordance_name": "get",
+            "call_code": "result = tool.get"
+          },
+          {
+            "affordance_name": "wrap",
+            "call_code": "result = tool.wrap"
+          }
+        ]
+      },
+      {
+        "tool_name": "composition_tool",
+        "affordances": [
+          {
+            "affordance_name": "compose",
+            "call_code": "result = tool.compose(plan=params['plan'], return_key=params.get('return_key'))"
+          }
+        ]
+      }
+    ]
+  },
+  "sequence_spec": {
+    "steps": [
+      {
+        "step_index": 1,
+        "affordance": "formatter_tool.get",
+        "params": {},
+        "result_key": "get_fn"
+      },
+      {
+        "step_index": 2,
+        "affordance": "user_input.create_text_editor_function",
+        "params": {},
+        "result_key": "user_input_fn"
+      },
+      {
+        "step_index": 3,
+        "affordance": "formatter_tool.wrap",
+        "params": {},
+        "result_key": "wrap_fn"
+      },
+      {
+        "step_index": 4,
+        "affordance": "composition_tool.compose",
+        "params": {
+          "plan": [
+            {
+              "output_key": "prompt_text",
+              "function": {"__type__": "MetaValue", "key": "get_fn"},
+              "params": {"dictionary": "__initial_input__"},
+              "literal_params": {"key": "input_1"}
+            },
+            {
+              "output_key": "user_response",
+              "function": {"__type__": "MetaValue", "key": "user_input_fn"},
+              "params": {
+                "prompt_text": "prompt_text"
+              },
+              "literal_params": {
+                "initial_text": ""
+              }
+            },
+            {
+              "output_key": "final_result",
+              "function": {"__type__": "MetaValue", "key": "wrap_fn"},
+              "params": {"__positional__": "user_response"},
+              "literal_params": {"type": "literal"}
+            }
+          ],
+          "return_key": "final_result"
+        },
+        "result_key": "instruction_fn"
+      }
+    ]
+  }
+}
+

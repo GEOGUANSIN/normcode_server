@@ -1,0 +1,377 @@
+2025-11-28 14:09:20,798 - INFO - Logging to file: c:\Users\ProgU\PycharmProjects\normCode\infra\examples\or_imperative_python\logs\orchestrator_log_20251128_140920.txt
+2025-11-28 14:09:20,798 - INFO - === Starting Imperative Python Orchestrator Demo ===
+2025-11-28 14:09:20,803 - INFO - Removed existing script at c:\Users\ProgU\PycharmProjects\normCode\infra\examples\generated_scripts\add_and_structure_for_orchest.py to ensure generation.
+2025-11-28 14:09:20,803 - INFO - Assigning initial references to ground concepts.
+2025-11-28 14:09:20,803 - INFO - Added reference to concept 'input_1'.
+2025-11-28 14:09:20,803 - INFO - Added reference to concept 'input_2'.
+2025-11-28 14:09:20,803 - INFO - Added reference to concept 'nominalized_action'.
+2025-11-28 14:09:20,803 - INFO - Added reference to concept 'nominalized_prompt'.
+2025-11-28 14:09:20,803 - INFO - Added reference to concept 'run_python_script_function'.
+2025-11-28 14:09:20,803 - INFO - Initializing Inference instance with sequence: imperative_python
+2025-11-28 14:09:20,803 - DEBUG - Concept to infer: <infra._core._concept.Concept object at 0x000002BF10D458D0>
+2025-11-28 14:09:20,803 - DEBUG - Value concepts: [<infra._core._concept.Concept object at 0x000002BF10C35890>, <infra._core._concept.Concept object at 0x000002BF10C357D0>, <infra._core._concept.Concept object at 0x000002BF146A2950>, <infra._core._concept.Concept object at 0x000002BF146A2910>]
+2025-11-28 14:09:20,804 - DEBUG - Function concept: <infra._core._concept.Concept object at 0x000002BF146A2310>
+2025-11-28 14:09:20,804 - DEBUG - Initializing 0 steps
+2025-11-28 14:09:20,804 - INFO - Inference instance initialized successfully
+2025-11-28 14:09:21,061 - INFO - Waitlist items sorted by flow_index: ['1']
+2025-11-28 14:09:21,061 - INFO - Created waitlist 2ce47a1a-3b6d-4676-8991-9d73876d3c43 with 1 items.
+2025-11-28 14:09:21,061 - INFO -   -> Blackboard: Recorded completion of 'input_1'.
+2025-11-28 14:09:21,061 - INFO - Blackboard: Initial ground concept 'input_1' set to 'complete'.
+2025-11-28 14:09:21,061 - INFO -   -> Blackboard: Recorded completion of 'input_2'.
+2025-11-28 14:09:21,061 - INFO - Blackboard: Initial ground concept 'input_2' set to 'complete'.
+2025-11-28 14:09:21,061 - INFO -   -> Blackboard: Recorded completion of 'nominalized_action'.
+2025-11-28 14:09:21,061 - INFO - Blackboard: Initial ground concept 'nominalized_action' set to 'complete'.
+2025-11-28 14:09:21,061 - INFO -   -> Blackboard: Recorded completion of 'nominalized_prompt'.
+2025-11-28 14:09:21,062 - INFO - Blackboard: Initial ground concept 'nominalized_prompt' set to 'complete'.
+2025-11-28 14:09:21,062 - INFO -   -> Blackboard: Recorded completion of 'run_python_script_function'.
+2025-11-28 14:09:21,062 - INFO - Blackboard: Initial ground concept 'run_python_script_function' set to 'complete'.
+2025-11-28 14:09:21,062 - INFO - Blackboard states initialized.
+2025-11-28 14:09:21,062 - INFO - --- Starting Orchestration for Waitlist 2ce47a1a-3b6d-4676-8991-9d73876d3c43 ---
+2025-11-28 14:09:21,063 - INFO - --- Cycle 1 ---
+2025-11-28 14:09:21,063 - DEBUG - --- Checking readiness for item 1 (Cycle: 1, Execution Count: 0) ---
+2025-11-28 14:09:21,063 - DEBUG -   - RESULT: IS READY. All checks passed.
+2025-11-28 14:09:21,063 - INFO - Item 1 is ready. Executing.
+2025-11-28 14:09:21,063 - INFO - Initializing AgentFrame with model: demo
+2025-11-28 14:09:21,063 - DEBUG - Setting up sequences for NormCode inference
+2025-11-28 14:09:21,063 - INFO - Setting up demo sequences: simple, imperative, grouping, quantifying, assigning, timing
+2025-11-28 14:09:21,063 - DEBUG - Setting up simple demo sequence
+2025-11-28 14:09:21,063 - DEBUG - Registering inference sequence: simple
+2025-11-28 14:09:21,063 - DEBUG - Successfully registered sequence method: simple
+2025-11-28 14:09:21,063 - DEBUG - Setting up imperative demo sequence
+2025-11-28 14:09:21,063 - DEBUG - Registering inference sequence: imperative
+2025-11-28 14:09:21,063 - DEBUG - Successfully registered sequence method: imperative
+2025-11-28 14:09:21,063 - DEBUG - Setting up grouping demo sequence
+2025-11-28 14:09:21,063 - DEBUG - Registering inference sequence: grouping
+2025-11-28 14:09:21,063 - DEBUG - Successfully registered sequence method: grouping
+2025-11-28 14:09:21,063 - DEBUG - Setting up quantifying demo sequence
+2025-11-28 14:09:21,063 - DEBUG - Registering inference sequence: quantifying
+2025-11-28 14:09:21,063 - DEBUG - Successfully registered sequence method: quantifying
+2025-11-28 14:09:21,063 - DEBUG - Setting up assigning demo sequence
+2025-11-28 14:09:21,063 - DEBUG - Registering inference sequence: assigning
+2025-11-28 14:09:21,063 - DEBUG - Successfully registered sequence method: assigning
+2025-11-28 14:09:21,063 - DEBUG - Setting up timing demo sequence
+2025-11-28 14:09:21,063 - DEBUG - Registering inference sequence: timing
+2025-11-28 14:09:21,063 - DEBUG - Successfully registered sequence method: timing
+2025-11-28 14:09:21,063 - DEBUG - Setting up judgement demo sequence
+2025-11-28 14:09:21,063 - DEBUG - Registering inference sequence: judgement
+2025-11-28 14:09:21,063 - DEBUG - Successfully registered sequence method: judgement
+2025-11-28 14:09:21,063 - DEBUG - Setting up imperative_direct demo sequence
+2025-11-28 14:09:21,063 - DEBUG - Registering inference sequence: imperative_direct
+2025-11-28 14:09:21,063 - DEBUG - Successfully registered sequence method: imperative_direct
+2025-11-28 14:09:21,063 - DEBUG - Setting up imperative_input demo sequence
+2025-11-28 14:09:21,063 - DEBUG - Registering inference sequence: imperative_input
+2025-11-28 14:09:21,063 - DEBUG - Successfully registered sequence method: imperative_input
+2025-11-28 14:09:21,063 - DEBUG - Setting up judgement_direct demo sequence
+2025-11-28 14:09:21,063 - DEBUG - Registering inference sequence: judgement_direct
+2025-11-28 14:09:21,063 - DEBUG - Successfully registered sequence method: judgement_direct
+2025-11-28 14:09:21,063 - DEBUG - Setting up imperative_python demo sequence
+2025-11-28 14:09:21,063 - DEBUG - Registering inference sequence: imperative_python
+2025-11-28 14:09:21,063 - DEBUG - Successfully registered sequence method: imperative_python
+2025-11-28 14:09:21,063 - DEBUG - Setting up judgement_python demo sequence
+2025-11-28 14:09:21,063 - DEBUG - Registering inference sequence: judgement_python
+2025-11-28 14:09:21,063 - DEBUG - Successfully registered sequence method: judgement_python
+2025-11-28 14:09:21,063 - DEBUG - Setting up imperative_python_indirect demo sequence
+2025-11-28 14:09:21,067 - DEBUG - Registering inference sequence: imperative_python_indirect
+2025-11-28 14:09:21,067 - DEBUG - Successfully registered sequence method: imperative_python_indirect
+2025-11-28 14:09:21,067 - DEBUG - Setting up judgement_python_indirect demo sequence
+2025-11-28 14:09:21,067 - DEBUG - Registering inference sequence: judgement_python_indirect
+2025-11-28 14:09:21,067 - DEBUG - Successfully registered sequence method: judgement_python_indirect
+2025-11-28 14:09:21,067 - DEBUG - Setting up imperative_in_composition demo sequence
+2025-11-28 14:09:21,067 - DEBUG - Registering inference sequence: imperative_in_composition
+2025-11-28 14:09:21,067 - DEBUG - Successfully registered sequence method: imperative_in_composition
+2025-11-28 14:09:21,067 - INFO - AgentFrame initialized successfully
+2025-11-28 14:09:21,067 - INFO - Configuring inference instance with sequence: imperative_python
+2025-11-28 14:09:21,067 - INFO - Configuring imperative_python demo sequence
+2025-11-28 14:09:21,067 - DEBUG - Configuring imperative_python demo steps
+2025-11-28 14:09:21,067 - DEBUG - Registering step: IWI with metadata: {}
+2025-11-28 14:09:21,067 - DEBUG - Successfully registered step: IWI
+2025-11-28 14:09:21,067 - DEBUG - Registering step: IR with metadata: {}
+2025-11-28 14:09:21,067 - DEBUG - Successfully registered step: IR
+2025-11-28 14:09:21,067 - DEBUG - Registering step: MFP with metadata: {}
+2025-11-28 14:09:21,067 - DEBUG - Successfully registered step: MFP
+2025-11-28 14:09:21,067 - DEBUG - Registering step: MVP with metadata: {}
+2025-11-28 14:09:21,069 - DEBUG - Successfully registered step: MVP
+2025-11-28 14:09:21,069 - DEBUG - Registering step: TVA with metadata: {}
+2025-11-28 14:09:21,069 - DEBUG - Successfully registered step: TVA
+2025-11-28 14:09:21,069 - DEBUG - Registering step: TIP with metadata: {}
+2025-11-28 14:09:21,069 - DEBUG - Successfully registered step: TIP
+2025-11-28 14:09:21,069 - DEBUG - Registering step: MIA with metadata: {}
+2025-11-28 14:09:21,069 - DEBUG - Successfully registered step: MIA
+2025-11-28 14:09:21,069 - DEBUG - Registering step: OR with metadata: {}
+2025-11-28 14:09:21,069 - DEBUG - Successfully registered step: OR
+2025-11-28 14:09:21,069 - DEBUG - Registering step: OWI with metadata: {}
+2025-11-28 14:09:21,069 - DEBUG - Successfully registered step: OWI
+2025-11-28 14:09:21,069 - INFO - Executing sequence method: imperative_python
+2025-11-28 14:09:21,069 - DEBUG - Input data: {}
+2025-11-28 14:09:21,069 - DEBUG - Discovered sequences: ['imperative_python']
+2025-11-28 14:09:21,069 - INFO - =====EXECUTING IMPERATIVE PYTHON SEQUENCE=====
+2025-11-28 14:09:21,069 - INFO - ---Step 1: Input Working Interpretation (IWI)---
+2025-11-28 14:09:21,069 - DEBUG - Retrieved step function: IWI
+2025-11-28 14:09:21,069 - DEBUG - Running IWI for imperative_python: Building specs for python execution.
+2025-11-28 14:09:21,069 - INFO - Built and stored specs for creating a generic direct instruction function.
+2025-11-28 14:09:21,069 - INFO - 
+--- States after IWI (Filtered by: IWI) ---
+2025-11-28 14:09:21,069 - INFO - Current Step: IWI
+2025-11-28 14:09:21,070 - INFO - Function:
+2025-11-28 14:09:21,070 - INFO -   (Empty or no matching records for filter)
+2025-11-28 14:09:21,070 - INFO - Values:
+2025-11-28 14:09:21,070 - INFO -   (Empty or no matching records for filter)
+2025-11-28 14:09:21,070 - INFO - Context:
+2025-11-28 14:09:21,070 - INFO -   (Empty or no matching records for filter)
+2025-11-28 14:09:21,070 - INFO - Inference:
+2025-11-28 14:09:21,070 - INFO -   (Empty or no matching records for filter)
+2025-11-28 14:09:21,070 - INFO - -----------------------------------
+2025-11-28 14:09:21,070 - INFO - ---Step 2: Input References (IR)---
+2025-11-28 14:09:21,070 - DEBUG - Retrieved step function: IR
+2025-11-28 14:09:21,070 - DEBUG - IR completed. Function state: [ReferenceRecordLite(step_name='MFP', concept=ConceptInfoLite(id='41011755-e096-49be-b70e-4147ce36a90f', name='run_python_script_function', type='::({})', context='', axis_name='run_python_script_function', natural_name='run_python_script_function'), reference=<infra._core._reference.Reference object at 0x000002BF14DCD490>, model=None)]
+2025-11-28 14:09:21,071 - DEBUG - IR completed. Values state: [ReferenceRecordLite(step_name='MVP', concept=None, reference=None, model=None), ReferenceRecordLite(step_name='IR', concept=ConceptInfoLite(id='fe320cf6-2520-4605-b5e9-255d195d1939', name='input_1', type='{}', context='', axis_name='input_1', natural_name='input_1'), reference=<infra._core._reference.Reference object at 0x000002BF14DCD550>, model=None), ReferenceRecordLite(step_name='IR', concept=ConceptInfoLite(id='dafa5883-0969-4ff3-b5e6-97da35cce78e', name='input_2', type='{}', context='', axis_name='input_2', natural_name='input_2'), reference=<infra._core._reference.Reference object at 0x000002BF14DCD610>, model=None), ReferenceRecordLite(step_name='IR', concept=ConceptInfoLite(id='59b85854-3ca6-46fd-98dd-db116867b2a2', name='nominalized_action', type='{}', context='', axis_name='nominalized_action', natural_name='nominalized_action'), reference=<infra._core._reference.Reference object at 0x000002BF14DCD710>, model=None), ReferenceRecordLite(step_name='IR', concept=ConceptInfoLite(id='7da5c3b6-a476-460f-be01-844042df2545', name='nominalized_prompt', type='{}', context='', axis_name='nominalized_prompt', natural_name='nominalized_prompt'), reference=<infra._core._reference.Reference object at 0x000002BF14DCD7D0>, model=None)]
+2025-11-28 14:09:21,071 - INFO - 
+--- States after IR (Filtered by: IR) ---
+2025-11-28 14:09:21,071 - INFO - Current Step: IR
+2025-11-28 14:09:21,071 - INFO - Function:
+2025-11-28 14:09:21,071 - INFO -   (Empty or no matching records for filter)
+2025-11-28 14:09:21,071 - INFO - Values:
+2025-11-28 14:09:21,071 - INFO -   Step Name: IR
+2025-11-28 14:09:21,071 - INFO -     Concept ID: fe320cf6-2520-4605-b5e9-255d195d1939, Name: input_1, Type: {}, Context: , Axis: input_1
+2025-11-28 14:09:21,071 - INFO -     Reference Axes: ['input_1_items']
+2025-11-28 14:09:21,071 - INFO -     Reference Shape: (1,)
+2025-11-28 14:09:21,071 - INFO -     Reference Tensor: [['%(20)', '%(30)', '%(40)']]
+2025-11-28 14:09:21,071 - INFO -   Step Name: IR
+2025-11-28 14:09:21,072 - INFO -     Concept ID: dafa5883-0969-4ff3-b5e6-97da35cce78e, Name: input_2, Type: {}, Context: , Axis: input_2
+2025-11-28 14:09:21,072 - INFO -     Reference Axes: ['items']
+2025-11-28 14:09:21,072 - INFO -     Reference Shape: (1,)
+2025-11-28 14:09:21,072 - INFO -     Reference Tensor: [[{'value': '%(10)', 'name': '%(number_1)'}, {'value': '%(22)', 'name': '%(number_2)'}]]
+2025-11-28 14:09:21,072 - INFO -   Step Name: IR
+2025-11-28 14:09:21,072 - INFO -     Concept ID: 59b85854-3ca6-46fd-98dd-db116867b2a2, Name: nominalized_action, Type: {}, Context: , Axis: nominalized_action
+2025-11-28 14:09:21,072 - INFO -     Reference Axes: ['nominalized_action']
+2025-11-28 14:09:21,072 - INFO -     Reference Shape: (1,)
+2025-11-28 14:09:21,072 - INFO -     Reference Tensor: ['%{script_location}(generated_scripts\\add_and_structure_for_orchest.py)']
+2025-11-28 14:09:21,072 - INFO -   Step Name: IR
+2025-11-28 14:09:21,072 - INFO -     Concept ID: 7da5c3b6-a476-460f-be01-844042df2545, Name: nominalized_prompt, Type: {}, Context: , Axis: nominalized_prompt
+2025-11-28 14:09:21,072 - INFO -     Reference Axes: ['nominalized_prompt']
+2025-11-28 14:09:21,072 - INFO -     Reference Shape: (1,)
+2025-11-28 14:09:21,072 - INFO -     Reference Tensor: ['%{prompt_location}(prompts\\add_and_structure_prompt_with_thinking.txt)']
+2025-11-28 14:09:21,073 - INFO - Context:
+2025-11-28 14:09:21,073 - INFO -   (Empty or no matching records for filter)
+2025-11-28 14:09:21,073 - INFO - Inference:
+2025-11-28 14:09:21,073 - INFO -   (Empty or no matching records for filter)
+2025-11-28 14:09:21,073 - INFO - -----------------------------------
+2025-11-28 14:09:21,073 - INFO - ---Step 3: Model Function Perception (MFP)---
+2025-11-28 14:09:21,073 - DEBUG - Retrieved step function: MFP
+2025-11-28 14:09:21,073 - DEBUG - Initializing ModelSequenceRunner with 1 steps
+2025-11-28 14:09:21,074 - DEBUG - Initializing ModelEnv with spec: ModelEnvSpecLite
+2025-11-28 14:09:21,074 - DEBUG - Building affordance registry
+2025-11-28 14:09:21,074 - DEBUG - Adding model spec: llm
+2025-11-28 14:09:21,074 - DEBUG - Processing tool: llm
+2025-11-28 14:09:21,074 - DEBUG - Registered affordance: llm.create_python_generate_and_run_function -> llm.create_python_generate_and_run_function
+2025-11-28 14:09:21,074 - DEBUG - ModelEnv initialized with 1 affordances registered
+2025-11-28 14:09:21,074 - DEBUG - ModelSequenceRunner initialized
+2025-11-28 14:09:21,074 - DEBUG - Starting sequence execution with 1 steps
+2025-11-28 14:09:21,074 - DEBUG - Executing step 1: llm.create_python_generate_and_run_function
+2025-11-28 14:09:21,074 - DEBUG - Resolving params: {'prompt_key': 'prompt_location', 'script_key': 'script_location', 'with_thinking': True}
+2025-11-28 14:09:21,074 - DEBUG - Resolving value: dict = {'prompt_key': 'prompt_location', 'script_key': 'script_location', 'with_thinking': True}
+2025-11-28 14:09:21,074 - DEBUG - Resolving dict with 3 items
+2025-11-28 14:09:21,074 - DEBUG - Resolving value: str = prompt_location
+2025-11-28 14:09:21,074 - DEBUG - Value is primitive type: str
+2025-11-28 14:09:21,075 - DEBUG - Resolving value: str = script_location
+2025-11-28 14:09:21,075 - DEBUG - Value is primitive type: str
+2025-11-28 14:09:21,075 - DEBUG - Resolving value: bool = True
+2025-11-28 14:09:21,075 - DEBUG - Value is primitive type: bool
+2025-11-28 14:09:21,075 - DEBUG - Resolved params: {'prompt_key': 'prompt_location', 'script_key': 'script_location', 'with_thinking': True}
+2025-11-28 14:09:21,075 - DEBUG - Step 1 resolved params: {'prompt_key': 'prompt_location', 'script_key': 'script_location', 'with_thinking': True}
+2025-11-28 14:09:21,075 - DEBUG - Executing affordance: llm.create_python_generate_and_run_function with params: {'prompt_key': 'prompt_location', 'script_key': 'script_location', 'with_thinking': True}
+2025-11-28 14:09:21,075 - DEBUG - Getting affordance: llm.create_python_generate_and_run_function
+2025-11-28 14:09:21,075 - DEBUG - Resolving affordance: llm.create_python_generate_and_run_function
+2025-11-28 14:09:21,075 - DEBUG - Resolved affordance llm.create_python_generate_and_run_function -> tool: llm, output_var: result
+2025-11-28 14:09:21,075 - DEBUG - Running affordance llm.create_python_generate_and_run_function with runtime_params: {'prompt_key': 'prompt_location', 'script_key': 'script_location', 'with_thinking': True}
+2025-11-28 14:09:21,075 - DEBUG - Merged params for llm.create_python_generate_and_run_function: {'prompt_key': 'prompt_location', 'script_key': 'script_location', 'with_thinking': True}
+2025-11-28 14:09:21,075 - DEBUG - Getting tool provider for: llm
+2025-11-28 14:09:21,075 - DEBUG - Found tool provider at states.body.llm
+2025-11-28 14:09:21,075 - DEBUG - Executing call_code for llm.create_python_generate_and_run_function: result = tool.create_python_generate_and_run_function(prompt_key=params['prompt_key'], script_key=pa...
+2025-11-28 14:09:21,077 - DEBUG - Affordance llm.create_python_generate_and_run_function completed, result: function
+2025-11-28 14:09:21,077 - DEBUG - Affordance llm.create_python_generate_and_run_function executed, result type: function
+2025-11-28 14:09:21,077 - DEBUG - Step 1 result type: function
+2025-11-28 14:09:21,077 - DEBUG - Storing step 1 result in meta with key: instruction_fn
+2025-11-28 14:09:21,077 - DEBUG - Sequence execution completed. Meta contains 1 items: ['instruction_fn']
+2025-11-28 14:09:21,077 - DEBUG - MFP completed. Function state after model run: [ReferenceRecordLite(step_name='MFP', concept=ConceptInfoLite(id='41011755-e096-49be-b70e-4147ce36a90f', name='run_python_script_function', type='::({})', context='', axis_name='run_python_script_function', natural_name='run_python_script_function'), reference=<infra._core._reference.Reference object at 0x000002BF14DCD890>, model=None)]
+2025-11-28 14:09:21,077 - INFO - 
+--- States after MFP (Filtered by: MFP) ---
+2025-11-28 14:09:21,077 - INFO - Current Step: MFP
+2025-11-28 14:09:21,077 - INFO - Function:
+2025-11-28 14:09:21,077 - INFO -   Step Name: MFP
+2025-11-28 14:09:21,077 - INFO -     Concept ID: 41011755-e096-49be-b70e-4147ce36a90f, Name: run_python_script_function, Type: ::({}), Context: , Axis: run_python_script_function
+2025-11-28 14:09:21,077 - INFO -     Reference Axes: ['_none_axis']
+2025-11-28 14:09:21,077 - INFO -     Reference Shape: (1,)
+2025-11-28 14:09:21,077 - INFO -     Reference Tensor: [<function LanguageModel.create_python_generate_and_run_function.<locals>._generate_and_run at 0x000002BF14DD1760>]
+2025-11-28 14:09:21,077 - INFO - Values:
+2025-11-28 14:09:21,077 - INFO -   (Empty or no matching records for filter)
+2025-11-28 14:09:21,077 - INFO - Context:
+2025-11-28 14:09:21,077 - INFO -   (Empty or no matching records for filter)
+2025-11-28 14:09:21,077 - INFO - Inference:
+2025-11-28 14:09:21,077 - INFO -   (Empty or no matching records for filter)
+2025-11-28 14:09:21,079 - INFO - -----------------------------------
+2025-11-28 14:09:21,079 - INFO - ---Step 4: Memory Value Perception (MVP)---
+2025-11-28 14:09:21,079 - DEBUG - Retrieved step function: MVP
+2025-11-28 14:09:21,079 - DEBUG - --- Starting MVP ---
+2025-11-28 14:09:21,079 - DEBUG - MVP completed. Final values set: <infra._core._reference.Reference object at 0x000002BF14DCEB10>
+2025-11-28 14:09:21,079 - INFO - 
+--- States after MVP (Filtered by: MVP) ---
+2025-11-28 14:09:21,079 - INFO - Current Step: MVP
+2025-11-28 14:09:21,079 - INFO - Function:
+2025-11-28 14:09:21,079 - INFO -   (Empty or no matching records for filter)
+2025-11-28 14:09:21,079 - INFO - Values:
+2025-11-28 14:09:21,079 - INFO -   Step Name: MVP
+2025-11-28 14:09:21,079 - INFO -     Reference Axes: ['input_1_items', 'items', 'nominalized_action', 'nominalized_prompt']
+2025-11-28 14:09:21,079 - INFO -     Reference Shape: (1, 1, 1, 1)
+2025-11-28 14:09:21,079 - INFO -     Reference Tensor: [[[[{'script_location': 'generated_scripts\\add_and_structure_for_orchest.py', 'prompt_location': 'prompts\\add_and_structure_prompt_with_thinking.txt', 'input_1': '20', 'input_2': '10'}]]]]
+2025-11-28 14:09:21,079 - INFO - Context:
+2025-11-28 14:09:21,081 - INFO -   (Empty or no matching records for filter)
+2025-11-28 14:09:21,081 - INFO - Inference:
+2025-11-28 14:09:21,082 - INFO -   (Empty or no matching records for filter)
+2025-11-28 14:09:21,082 - INFO - -----------------------------------
+2025-11-28 14:09:21,082 - INFO - ---Step 5: Tool Value Actuation (TVA)---
+2025-11-28 14:09:21,082 - DEBUG - Retrieved step function: TVA
+2025-11-28 14:09:21,082 - DEBUG - Executing python_generate_and_run with vars: {'script_location': 'generated_scripts\\add_and_structure_for_orchest.py', 'prompt_location': 'prompts\\add_and_structure_prompt_with_thinking.txt', 'input_1': '20', 'input_2': '10'}
+2025-11-28 14:09:21,082 - WARNING - File not found at c:\Users\ProgU\PycharmProjects\normCode\infra\examples\generated_scripts\add_and_structure_for_orchest.py
+2025-11-28 14:09:21,082 - INFO - Script not found at generated_scripts\add_and_structure_for_orchest.py. Generating a new one.
+2025-11-28 14:09:21,082 - INFO - Successfully read content from c:\Users\ProgU\PycharmProjects\normCode\infra\examples\prompts\add_and_structure_prompt_with_thinking.txt
+2025-11-28 14:09:21,082 - DEBUG - Generating code with thinking (JSON output expected).
+2025-11-28 14:09:21,087 - DEBUG - Request options: {'method': 'post', 'url': '/chat/completions', 'files': None, 'idempotency_key': 'stainless-python-retry-b02b5476-8f48-4914-8d50-b9b8f057c9a6', 'json_data': {'messages': [{'role': 'system', 'content': 'You are a helpful assistant.'}, {'role': 'user', 'content': 'You are a Python coding assistant. Your task is to write a Python script that will:\n1. Receive two input variables, `input_1` and `input_2`, which will be string representations of numbers. These variables will be provided by the execution environment; do not declare or hardcode them in your script.\n2. Convert both inputs to numbers (e.g., floats).\n3. Calculate the sum of these two numbers.\n4. Create a JSON object containing the original inputs (as numbers) and their sum. The JSON object must have keys named "input_1", "input_2", and "sum".\n5. Assign this JSON string to a variable named `result`.\n\nThe `result` variable MUST be a string containing a valid JSON object; no other data types or formats are acceptable.\n\nDo not define a function; the script should be directly executable.\n\nRespond with a single JSON object containing two keys: "thinking" and "code".\n- "thinking": Explain your plan for generating the script step-by-step.\n- "code": The full Python script as a string.\n\nExample of the required JSON output format:\n```json\n{\n  "thinking": "A step-by-step explanation of the plan to generate the code goes here.",\n  "code": "The complete Python script to be executed goes here as a string."\n}\n```\n\n\nRespond with a JSON object containing "thinking" and "code" keys.'}], 'model': 'qwen-turbo-latest', 'response_format': {'type': 'json_object'}, 'temperature': 0.0}}
+2025-11-28 14:09:21,121 - DEBUG - Sending HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions
+2025-11-28 14:09:21,121 - DEBUG - connect_tcp.started host='dashscope.aliyuncs.com' port=443 local_address=None timeout=5.0 socket_options=None
+2025-11-28 14:09:21,176 - DEBUG - connect_tcp.complete return_value=<httpcore._backends.sync.SyncStream object at 0x000002BF14DEA110>
+2025-11-28 14:09:21,176 - DEBUG - start_tls.started ssl_context=<ssl.SSLContext object at 0x000002BF14D81130> server_hostname='dashscope.aliyuncs.com' timeout=5.0
+2025-11-28 14:09:21,308 - DEBUG - start_tls.complete return_value=<httpcore._backends.sync.SyncStream object at 0x000002BF14CFCED0>
+2025-11-28 14:09:21,308 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2025-11-28 14:09:21,309 - DEBUG - send_request_headers.complete
+2025-11-28 14:09:21,309 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2025-11-28 14:09:21,310 - DEBUG - send_request_body.complete
+2025-11-28 14:09:21,310 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2025-11-28 14:09:24,911 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'vary', b'Origin,Access-Control-Request-Method,Access-Control-Request-Headers, Accept-Encoding'), (b'x-request-id', b'8752e326-bee6-4e91-8101-b9e6da0a9dc7'), (b'x-dashscope-call-gateway', b'true'), (b'content-type', b'application/json'), (b'req-cost-time', b'3506'), (b'req-arrive-time', b'1764310160909'), (b'resp-start-time', b'1764310164416'), (b'x-envoy-upstream-service-time', b'3418'), (b'set-cookie', b'acw_tc=8752e326-bee6-4e91-8101-b9e6da0a9dc7d81f31956bf4317f265fd3670dafbc18;path=/;HttpOnly;Max-Age=1800'), (b'content-encoding', b'gzip'), (b'date', b'Fri, 28 Nov 2025 06:09:24 GMT'), (b'server', b'istio-envoy'), (b'transfer-encoding', b'chunked')])
+2025-11-28 14:09:24,912 - INFO - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-28 14:09:24,912 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2025-11-28 14:09:24,913 - DEBUG - receive_response_body.complete
+2025-11-28 14:09:24,913 - DEBUG - response_closed.started
+2025-11-28 14:09:24,913 - DEBUG - response_closed.complete
+2025-11-28 14:09:24,913 - DEBUG - HTTP Response: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "200 OK" Headers({'vary': 'Origin,Access-Control-Request-Method,Access-Control-Request-Headers, Accept-Encoding', 'x-request-id': '8752e326-bee6-4e91-8101-b9e6da0a9dc7', 'x-dashscope-call-gateway': 'true', 'content-type': 'application/json', 'req-cost-time': '3506', 'req-arrive-time': '1764310160909', 'resp-start-time': '1764310164416', 'x-envoy-upstream-service-time': '3418', 'set-cookie': 'acw_tc=8752e326-bee6-4e91-8101-b9e6da0a9dc7d81f31956bf4317f265fd3670dafbc18;path=/;HttpOnly;Max-Age=1800', 'content-encoding': 'gzip', 'date': 'Fri, 28 Nov 2025 06:09:24 GMT', 'server': 'istio-envoy', 'transfer-encoding': 'chunked'})
+2025-11-28 14:09:24,913 - DEBUG - request_id: 8752e326-bee6-4e91-8101-b9e6da0a9dc7
+2025-11-28 14:09:24,914 - DEBUG - Thinking process: My plan is to first convert the string inputs `input_1` and `input_2` into numeric values (floats). Then, I will compute their sum. After that, I will create a dictionary with keys 'input_1', 'input_2', and 'sum', assigning the converted numbers and their sum respectively. Finally, I will use the `json.dumps()` function to serialize this dictionary into a JSON-formatted string and assign it to the variable `result`. This ensures the output is a valid JSON string as required.
+2025-11-28 14:09:24,915 - INFO - Successfully saved content to c:\Users\ProgU\PycharmProjects\normCode\infra\examples\generated_scripts\add_and_structure_for_orchest.py
+2025-11-28 14:09:24,916 - INFO - Generated script saved to c:\Users\ProgU\PycharmProjects\normCode\infra\examples\generated_scripts\add_and_structure_for_orchest.py for future reuse.
+2025-11-28 14:09:24,916 - INFO - Executing script with inputs: ['input_1', 'input_2']
+2025-11-28 14:09:24,916 - INFO - Script executed successfully. Result: {"input_1": 20.0, "input_2": 10.0, "sum": 30.0}
+2025-11-28 14:09:24,916 - DEBUG - TVA completed. Inference state after actuation: [ReferenceRecordLite(step_name='TIP', concept=None, reference=None, model=None), ReferenceRecordLite(step_name='MIA', concept=None, reference=None, model=None), ReferenceRecordLite(step_name='TVA', concept=None, reference=<infra._core._reference.Reference object at 0x000002BF14D34290>, model=None)]
+2025-11-28 14:09:24,916 - INFO - 
+--- States after TVA (Filtered by: TVA) ---
+2025-11-28 14:09:24,916 - INFO - Current Step: TVA
+2025-11-28 14:09:24,916 - INFO - Function:
+2025-11-28 14:09:24,917 - INFO -   (Empty or no matching records for filter)
+2025-11-28 14:09:24,917 - INFO - Values:
+2025-11-28 14:09:24,917 - INFO -   (Empty or no matching records for filter)
+2025-11-28 14:09:24,917 - INFO - Context:
+2025-11-28 14:09:24,917 - INFO -   (Empty or no matching records for filter)
+2025-11-28 14:09:24,917 - INFO - Inference:
+2025-11-28 14:09:24,917 - INFO -   Step Name: TVA
+2025-11-28 14:09:24,917 - INFO -     Reference Axes: ['input_1_items', 'items', 'nominalized_action', 'nominalized_prompt']
+2025-11-28 14:09:24,917 - INFO -     Reference Shape: (1, 1, 1, 1)
+2025-11-28 14:09:24,917 - INFO -     Reference Tensor: [[[[['{"input_1": 20.0, "input_2": 10.0, "sum": 30.0}']]]]]
+2025-11-28 14:09:24,917 - INFO - -----------------------------------
+2025-11-28 14:09:24,917 - INFO - ---Step 6: Tool Inference Perception (TIP)---
+2025-11-28 14:09:24,917 - DEBUG - Retrieved step function: TIP
+2025-11-28 14:09:24,918 - DEBUG - TIP completed. Inference state: [ReferenceRecordLite(step_name='TIP', concept=None, reference=<infra._core._reference.Reference object at 0x000002BF1477BB90>, model=None), ReferenceRecordLite(step_name='MIA', concept=None, reference=None, model=None), ReferenceRecordLite(step_name='TVA', concept=None, reference=<infra._core._reference.Reference object at 0x000002BF14D34290>, model=None)]
+2025-11-28 14:09:24,918 - INFO - 
+--- States after TIP (Filtered by: TIP) ---
+2025-11-28 14:09:24,918 - INFO - Current Step: TIP
+2025-11-28 14:09:24,918 - INFO - Function:
+2025-11-28 14:09:24,918 - INFO -   (Empty or no matching records for filter)
+2025-11-28 14:09:24,918 - INFO - Values:
+2025-11-28 14:09:24,919 - INFO -   (Empty or no matching records for filter)
+2025-11-28 14:09:24,919 - INFO - Context:
+2025-11-28 14:09:24,919 - INFO -   (Empty or no matching records for filter)
+2025-11-28 14:09:24,919 - INFO - Inference:
+2025-11-28 14:09:24,919 - INFO -   Step Name: TIP
+2025-11-28 14:09:24,919 - INFO -     Reference Axes: ['input_1_items', 'items', 'nominalized_action', 'nominalized_prompt']
+2025-11-28 14:09:24,919 - INFO -     Reference Shape: (1, 1, 1, 1)
+2025-11-28 14:09:24,919 - INFO -     Reference Tensor: [[[[['{"input_1": 20.0, "input_2": 10.0, "sum": 30.0}']]]]]
+2025-11-28 14:09:24,919 - INFO - -----------------------------------
+2025-11-28 14:09:24,919 - INFO - ---Step 7: Memory Inference Actuation (MIA)---
+2025-11-28 14:09:24,919 - DEBUG - Retrieved step function: MIA
+2025-11-28 14:09:24,919 - DEBUG - MIA completed. Inference state after wrapping: [ReferenceRecordLite(step_name='TIP', concept=None, reference=<infra._core._reference.Reference object at 0x000002BF1477BB90>, model=None), ReferenceRecordLite(step_name='MIA', concept=None, reference=<infra._core._reference.Reference object at 0x000002BF14DCEA10>, model=None), ReferenceRecordLite(step_name='TVA', concept=None, reference=<infra._core._reference.Reference object at 0x000002BF14D34290>, model=None)]
+2025-11-28 14:09:24,920 - INFO - 
+--- States after MIA (Filtered by: MIA) ---
+2025-11-28 14:09:24,920 - INFO - Current Step: MIA
+2025-11-28 14:09:24,920 - INFO - Function:
+2025-11-28 14:09:24,920 - INFO -   (Empty or no matching records for filter)
+2025-11-28 14:09:24,920 - INFO - Values:
+2025-11-28 14:09:24,920 - INFO -   (Empty or no matching records for filter)
+2025-11-28 14:09:24,920 - INFO - Context:
+2025-11-28 14:09:24,920 - INFO -   (Empty or no matching records for filter)
+2025-11-28 14:09:24,920 - INFO - Inference:
+2025-11-28 14:09:24,920 - INFO -   Step Name: MIA
+2025-11-28 14:09:24,920 - INFO -     Reference Axes: ['input_1_items', 'items', 'nominalized_action', 'nominalized_prompt']
+2025-11-28 14:09:24,920 - INFO -     Reference Shape: (1, 1, 1, 1)
+2025-11-28 14:09:24,920 - INFO -     Reference Tensor: [[[['%899({"input_1": 20.0, "input_2": 10.0, "sum": 30.0})']]]]
+2025-11-28 14:09:24,920 - INFO - -----------------------------------
+2025-11-28 14:09:24,920 - INFO - ---Step 8: Output Reference (OR)---
+2025-11-28 14:09:24,921 - DEBUG - Retrieved step function: OR
+2025-11-28 14:09:24,921 - DEBUG - OR completed. Final inference state: [ReferenceRecordLite(step_name='TIP', concept=None, reference=<infra._core._reference.Reference object at 0x000002BF1477BB90>, model=None), ReferenceRecordLite(step_name='MIA', concept=None, reference=<infra._core._reference.Reference object at 0x000002BF14DCEA10>, model=None), ReferenceRecordLite(step_name='TVA', concept=None, reference=<infra._core._reference.Reference object at 0x000002BF14D34290>, model=None), ReferenceRecordLite(step_name='OR', concept=None, reference=<infra._core._reference.Reference object at 0x000002BF14DCEBD0>, model=None)]
+2025-11-28 14:09:24,921 - INFO - 
+--- States after OR (Filtered by: OR) ---
+2025-11-28 14:09:24,921 - INFO - Current Step: OR
+2025-11-28 14:09:24,921 - INFO - Function:
+2025-11-28 14:09:24,921 - INFO -   (Empty or no matching records for filter)
+2025-11-28 14:09:24,922 - INFO - Values:
+2025-11-28 14:09:24,922 - INFO -   (Empty or no matching records for filter)
+2025-11-28 14:09:24,922 - INFO - Context:
+2025-11-28 14:09:24,922 - INFO -   (Empty or no matching records for filter)
+2025-11-28 14:09:24,922 - INFO - Inference:
+2025-11-28 14:09:24,922 - INFO -   Step Name: OR
+2025-11-28 14:09:24,922 - INFO -     Reference Axes: ['input_1_items', 'items', 'nominalized_action', 'nominalized_prompt']
+2025-11-28 14:09:24,922 - INFO -     Reference Shape: (1, 1, 1, 1)
+2025-11-28 14:09:24,922 - INFO -     Reference Tensor: [[[['%899({"input_1": 20.0, "input_2": 10.0, "sum": 30.0})']]]]
+2025-11-28 14:09:24,922 - INFO - -----------------------------------
+2025-11-28 14:09:24,922 - INFO - ---Step 9: Output Working Interpretation (OWI)---
+2025-11-28 14:09:24,922 - DEBUG - Retrieved step function: OWI
+2025-11-28 14:09:24,922 - DEBUG - OWI completed.
+2025-11-28 14:09:24,922 - INFO - 
+--- States after OWI (Filtered by: OWI) ---
+2025-11-28 14:09:24,922 - INFO - Current Step: OWI
+2025-11-28 14:09:24,923 - INFO - Function:
+2025-11-28 14:09:24,923 - INFO -   (Empty or no matching records for filter)
+2025-11-28 14:09:24,923 - INFO - Values:
+2025-11-28 14:09:24,923 - INFO -   (Empty or no matching records for filter)
+2025-11-28 14:09:24,923 - INFO - Context:
+2025-11-28 14:09:24,924 - INFO -   (Empty or no matching records for filter)
+2025-11-28 14:09:24,924 - INFO - Inference:
+2025-11-28 14:09:24,924 - INFO -   (Empty or no matching records for filter)
+2025-11-28 14:09:24,924 - INFO - -----------------------------------
+2025-11-28 14:09:24,924 - INFO - =====IMPERATIVE PYTHON SEQUENCE COMPLETED=====
+2025-11-28 14:09:24,924 - INFO - Sequence 'imperative_python' executed successfully
+2025-11-28 14:09:24,924 - INFO -   -> Inference executed successfully for item 1
+2025-11-28 14:09:24,924 - INFO - Updated reference for concept 'output_result' from inference state.
+2025-11-28 14:09:24,924 - INFO -   -> Blackboard: Recorded completion of 'output_result'.
+2025-11-28 14:09:24,924 - INFO - Concept 'output_result' set to 'complete' on blackboard after reference update.
+2025-11-28 14:09:24,925 - INFO - Item 1 COMPLETED.
+2025-11-28 14:09:24,925 - INFO - Cycle 1: 1 executions, 1 completions
+2025-11-28 14:09:24,925 - INFO - --- Orchestration Finished for Waitlist 2ce47a1a-3b6d-4676-8991-9d73876d3c43 ---
+2025-11-28 14:09:24,925 - INFO - === Orchestration Summary (ID: 2ce47a1a-3b6d-4676-8991-9d73876d3c43) ===
+2025-11-28 14:09:24,925 - INFO - --- Item Status ---
+2025-11-28 14:09:24,925 - INFO -   - Item 1          (imperative_python): completed
+2025-11-28 14:09:24,925 - INFO - --- Process Statistics ---
+2025-11-28 14:09:24,925 - INFO -   - Total cycles: 1
+2025-11-28 14:09:24,925 - INFO -   - Total executions: 1
+2025-11-28 14:09:24,925 - INFO -   - Successful completions: 1
+2025-11-28 14:09:24,925 - INFO -   - Skipped completions: 0
+2025-11-28 14:09:24,925 - INFO -   - Failed executions: 0
+2025-11-28 14:09:24,925 - INFO -   - Benign retries (pending): 0
+2025-11-28 14:09:24,926 - INFO -   - Success rate (successful/(successful+failed)): 100.0%
+2025-11-28 14:09:24,926 - INFO - --- Completion Order ---
+2025-11-28 14:09:24,926 - INFO -    1. 1
+2025-11-28 14:09:24,926 - INFO - --- Execution Flow ---
+2025-11-28 14:09:24,926 - INFO - --- Final Concepts ---
+2025-11-28 14:09:24,926 - INFO -   - [Data Tensor] output_result: [[[['%899({"input_1": 20.0, "input_2": 10.0, "sum": 30.0})']]]]
+2025-11-28 14:09:24,926 - INFO -   - [Axis Names] output_result: ['input_1_items', 'items', 'nominalized_action', 'nominalized_prompt']
+2025-11-28 14:09:24,926 - INFO -   - [Shape] output_result: (1, 1, 1, 1)
+2025-11-28 14:09:24,926 - INFO - --- Final Concepts Returned ---
+2025-11-28 14:09:24,926 - INFO -   - output_result: [[[['%899({"input_1": 20.0, "input_2": 10.0, "sum": 30.0})']]]]
+2025-11-28 14:09:24,927 - INFO - === Orchestrator Demo Complete - Log saved to c:\Users\ProgU\PycharmProjects\normCode\infra\examples\or_imperative_python\logs\orchestrator_log_20251128_140920.txt ===

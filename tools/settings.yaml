@@ -1,0 +1,7 @@
+BASE_URL: https://dashscope.aliyuncs.com/compatible-mode/v1
+deepseek-r1-distill-qwen-1.5b:
+  DASHSCOPE_API_KEY: sk-1fbd0fcfdaa94ba0972f9d60c1e9c7cb
+qwen-plus:
+  DASHSCOPE_API_KEY: sk-1fbd0fcfdaa94ba0972f9d60c1e9c7cb
+qwen-turbo-latest:
+  DASHSCOPE_API_KEY: sk-1fbd0fcfdaa94ba0972f9d60c1e9c7cb

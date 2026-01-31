@@ -1,0 +1,340 @@
+2025-11-24 16:25:25,574 - INFO - Logging to file: c:\Users\ProgU\PycharmProjects\normCode\infra\_agent\_models\_paradigms\experiments\logs\orchestrator_log_20251124_162525.txt
+2025-11-24 16:25:25,574 - INFO - === Starting Simplified Pipeline Execution ===
+2025-11-24 16:25:25,574 - INFO - Added initial reference to concept '{prompt}<:{prompt}>'.
+2025-11-24 16:25:25,574 - INFO - Added initial reference to concept '{initial_text}<:{text}>'.
+2025-11-24 16:25:25,574 - INFO - Added initial reference to concept '{save_path}<:{path}>'.
+2025-11-24 16:25:25,574 - INFO - Added initial reference to concept '::{%(composition)}(Edit and Save text)'.
+2025-11-24 16:25:25,574 - INFO - Initializing Inference instance with sequence: imperative_in_composition
+2025-11-24 16:25:25,574 - DEBUG - Concept to infer: <infra._core._concept.Concept object at 0x000002407FA44690>
+2025-11-24 16:25:25,574 - DEBUG - Value concepts: [<infra._core._concept.Concept object at 0x000002407B781610>, <infra._core._concept.Concept object at 0x000002407FA287D0>, <infra._core._concept.Concept object at 0x000002407FA29290>]
+2025-11-24 16:25:25,574 - DEBUG - Function concept: <infra._core._concept.Concept object at 0x000002407FA44810>
+2025-11-24 16:25:25,574 - DEBUG - Initializing 0 steps
+2025-11-24 16:25:25,574 - INFO - Inference instance initialized successfully
+2025-11-24 16:25:25,821 - INFO - Waitlist items sorted by flow_index: ['1']
+2025-11-24 16:25:25,821 - INFO - Created waitlist f2f3cb84-d3f2-4522-9988-a4ebced439dd with 1 items.
+2025-11-24 16:25:25,821 - INFO -   -> Blackboard: Recorded completion of '{prompt}<:{prompt}>'.
+2025-11-24 16:25:25,837 - INFO - Blackboard: Initial ground concept '{prompt}<:{prompt}>' set to 'complete'.
+2025-11-24 16:25:25,837 - INFO -   -> Blackboard: Recorded completion of '{initial_text}<:{text}>'.
+2025-11-24 16:25:25,837 - INFO - Blackboard: Initial ground concept '{initial_text}<:{text}>' set to 'complete'.
+2025-11-24 16:25:25,837 - INFO -   -> Blackboard: Recorded completion of '{save_path}<:{path}>'.
+2025-11-24 16:25:25,837 - INFO - Blackboard: Initial ground concept '{save_path}<:{path}>' set to 'complete'.
+2025-11-24 16:25:25,837 - INFO -   -> Blackboard: Recorded completion of '::{%(composition)}(Edit and Save text)'.
+2025-11-24 16:25:25,837 - INFO - Blackboard: Initial ground concept '::{%(composition)}(Edit and Save text)' set to 'complete'.
+2025-11-24 16:25:25,837 - INFO - Blackboard states initialized.
+2025-11-24 16:25:25,837 - INFO - --- Starting Orchestration for Waitlist f2f3cb84-d3f2-4522-9988-a4ebced439dd ---
+2025-11-24 16:25:25,837 - INFO - --- Cycle 1 ---
+2025-11-24 16:25:25,837 - DEBUG - --- Checking readiness for item 1 (Cycle: 1, Execution Count: 0) ---
+2025-11-24 16:25:25,837 - DEBUG -   - RESULT: IS READY. All checks passed.
+2025-11-24 16:25:25,837 - INFO - Item 1 is ready. Executing.
+2025-11-24 16:25:25,837 - INFO - Initializing AgentFrame with model: demo
+2025-11-24 16:25:25,837 - DEBUG - Setting up sequences for NormCode inference
+2025-11-24 16:25:25,837 - INFO - Setting up demo sequences: simple, imperative, grouping, quantifying, assigning, timing
+2025-11-24 16:25:25,837 - DEBUG - Setting up simple demo sequence
+2025-11-24 16:25:25,837 - DEBUG - Registering inference sequence: simple
+2025-11-24 16:25:25,837 - DEBUG - Successfully registered sequence method: simple
+2025-11-24 16:25:25,837 - DEBUG - Setting up imperative demo sequence
+2025-11-24 16:25:25,837 - DEBUG - Registering inference sequence: imperative
+2025-11-24 16:25:25,837 - DEBUG - Successfully registered sequence method: imperative
+2025-11-24 16:25:25,837 - DEBUG - Setting up grouping demo sequence
+2025-11-24 16:25:25,837 - DEBUG - Registering inference sequence: grouping
+2025-11-24 16:25:25,837 - DEBUG - Successfully registered sequence method: grouping
+2025-11-24 16:25:25,837 - DEBUG - Setting up quantifying demo sequence
+2025-11-24 16:25:25,837 - DEBUG - Registering inference sequence: quantifying
+2025-11-24 16:25:25,837 - DEBUG - Successfully registered sequence method: quantifying
+2025-11-24 16:25:25,837 - DEBUG - Setting up assigning demo sequence
+2025-11-24 16:25:25,837 - DEBUG - Registering inference sequence: assigning
+2025-11-24 16:25:25,837 - DEBUG - Successfully registered sequence method: assigning
+2025-11-24 16:25:25,837 - DEBUG - Setting up timing demo sequence
+2025-11-24 16:25:25,837 - DEBUG - Registering inference sequence: timing
+2025-11-24 16:25:25,837 - DEBUG - Successfully registered sequence method: timing
+2025-11-24 16:25:25,842 - DEBUG - Setting up judgement demo sequence
+2025-11-24 16:25:25,842 - DEBUG - Registering inference sequence: judgement
+2025-11-24 16:25:25,843 - DEBUG - Successfully registered sequence method: judgement
+2025-11-24 16:25:25,843 - DEBUG - Setting up imperative_direct demo sequence
+2025-11-24 16:25:25,843 - DEBUG - Registering inference sequence: imperative_direct
+2025-11-24 16:25:25,843 - DEBUG - Successfully registered sequence method: imperative_direct
+2025-11-24 16:25:25,843 - DEBUG - Setting up imperative_input demo sequence
+2025-11-24 16:25:25,843 - DEBUG - Registering inference sequence: imperative_input
+2025-11-24 16:25:25,843 - DEBUG - Successfully registered sequence method: imperative_input
+2025-11-24 16:25:25,843 - DEBUG - Setting up judgement_direct demo sequence
+2025-11-24 16:25:25,844 - DEBUG - Registering inference sequence: judgement_direct
+2025-11-24 16:25:25,844 - DEBUG - Successfully registered sequence method: judgement_direct
+2025-11-24 16:25:25,844 - DEBUG - Setting up imperative_python demo sequence
+2025-11-24 16:25:25,845 - DEBUG - Registering inference sequence: imperative_python
+2025-11-24 16:25:25,845 - DEBUG - Successfully registered sequence method: imperative_python
+2025-11-24 16:25:25,845 - DEBUG - Setting up judgement_python demo sequence
+2025-11-24 16:25:25,845 - DEBUG - Registering inference sequence: judgement_python
+2025-11-24 16:25:25,845 - DEBUG - Successfully registered sequence method: judgement_python
+2025-11-24 16:25:25,845 - DEBUG - Setting up imperative_python_indirect demo sequence
+2025-11-24 16:25:25,845 - DEBUG - Registering inference sequence: imperative_python_indirect
+2025-11-24 16:25:25,845 - DEBUG - Successfully registered sequence method: imperative_python_indirect
+2025-11-24 16:25:25,846 - DEBUG - Setting up judgement_python_indirect demo sequence
+2025-11-24 16:25:25,846 - DEBUG - Registering inference sequence: judgement_python_indirect
+2025-11-24 16:25:25,846 - DEBUG - Successfully registered sequence method: judgement_python_indirect
+2025-11-24 16:25:25,846 - DEBUG - Setting up imperative_in_composition demo sequence
+2025-11-24 16:25:25,846 - DEBUG - Registering inference sequence: imperative_in_composition
+2025-11-24 16:25:25,846 - DEBUG - Successfully registered sequence method: imperative_in_composition
+2025-11-24 16:25:25,846 - INFO - AgentFrame initialized successfully
+2025-11-24 16:25:25,846 - INFO - Configuring inference instance with sequence: imperative_in_composition
+2025-11-24 16:25:25,846 - INFO - Configuring imperative_in_composition demo sequence
+2025-11-24 16:25:25,846 - DEBUG - Configuring imperative_in_composition demo steps
+2025-11-24 16:25:25,846 - DEBUG - Registering step: IWI with metadata: {}
+2025-11-24 16:25:25,847 - DEBUG - Successfully registered step: IWI
+2025-11-24 16:25:25,847 - DEBUG - Registering step: IR with metadata: {}
+2025-11-24 16:25:25,847 - DEBUG - Successfully registered step: IR
+2025-11-24 16:25:25,847 - DEBUG - Registering step: MFP with metadata: {}
+2025-11-24 16:25:25,847 - DEBUG - Successfully registered step: MFP
+2025-11-24 16:25:25,847 - DEBUG - Registering step: MVP with metadata: {}
+2025-11-24 16:25:25,847 - DEBUG - Successfully registered step: MVP
+2025-11-24 16:25:25,847 - DEBUG - Registering step: TVA with metadata: {}
+2025-11-24 16:25:25,847 - DEBUG - Successfully registered step: TVA
+2025-11-24 16:25:25,848 - DEBUG - Registering step: OR with metadata: {}
+2025-11-24 16:25:25,848 - DEBUG - Successfully registered step: OR
+2025-11-24 16:25:25,848 - DEBUG - Registering step: OWI with metadata: {}
+2025-11-24 16:25:25,848 - DEBUG - Successfully registered step: OWI
+2025-11-24 16:25:25,848 - INFO - Executing sequence method: imperative_in_composition
+2025-11-24 16:25:25,848 - DEBUG - Input data: {}
+2025-11-24 16:25:25,848 - DEBUG - Discovered sequences: ['imperative_in_composition']
+2025-11-24 16:25:25,848 - INFO - =====EXECUTING IMPERATIVE IN COMPOSITION SEQUENCE=====
+2025-11-24 16:25:25,848 - INFO - ---Step 1: Input Working Interpretation (IWI)---
+2025-11-24 16:25:25,848 - DEBUG - Retrieved step function: IWI
+2025-11-24 16:25:25,848 - DEBUG - Running IWI for imperative_direct: Building specs for generic function.
+2025-11-24 16:25:25,848 - INFO - Loaded composition paradigm: 'h_InitialText_SavePath-c_EditText_Save-o_FileLocation'
+2025-11-24 16:25:25,848 - INFO - Built and stored specs for creating a generic direct instruction function.
+2025-11-24 16:25:25,848 - INFO - 
+--- States after IWI (Filtered by: IWI) ---
+2025-11-24 16:25:25,848 - INFO - Current Step: IWI
+2025-11-24 16:25:25,848 - INFO - Function:
+2025-11-24 16:25:25,848 - INFO -   (Empty or no matching records for filter)
+2025-11-24 16:25:25,848 - INFO - Values:
+2025-11-24 16:25:25,848 - INFO -   (Empty or no matching records for filter)
+2025-11-24 16:25:25,848 - INFO - Context:
+2025-11-24 16:25:25,848 - INFO -   (Empty or no matching records for filter)
+2025-11-24 16:25:25,848 - INFO - Inference:
+2025-11-24 16:25:25,848 - INFO -   (Empty or no matching records for filter)
+2025-11-24 16:25:25,848 - INFO - -----------------------------------
+2025-11-24 16:25:25,848 - INFO - ---Step 2: Input References (IR)---
+2025-11-24 16:25:25,848 - DEBUG - Retrieved step function: IR
+2025-11-24 16:25:25,848 - DEBUG - IR completed. Function state: [ReferenceRecordLite(step_name='IR', concept=ConceptInfoLite(id='0a55bad9-7d6e-4b2e-94d5-1742fa16add3', name='::{%(composition)}(Edit and Save text)', type='::({})', context='', axis_name='::{%(composition)}(Edit and Save text)', natural_name='::{%(composition)}(Edit and Save text)'), reference=<infra._core._reference.Reference object at 0x000002407FB1DD90>, model=None), ReferenceRecordLite(step_name='MFP', concept=None, reference=None, model=None)]
+2025-11-24 16:25:25,848 - DEBUG - IR completed. Values state: [ReferenceRecordLite(step_name='MVP', concept=None, reference=None, model=None), ReferenceRecordLite(step_name='IR', concept=ConceptInfoLite(id='f0ae63cd-9923-4824-9732-2a961e3f195b', name='{prompt}<:{prompt}>', type='{}', context='', axis_name='{prompt}<:{prompt}>', natural_name='{prompt}<:{prompt}>'), reference=<infra._core._reference.Reference object at 0x000002407FB1DBD0>, model=None), ReferenceRecordLite(step_name='IR', concept=ConceptInfoLite(id='7f9fd795-5c56-465c-a670-e8e4669d5434', name='{initial_text}<:{text}>', type='{}', context='', axis_name='{initial_text}<:{text}>', natural_name='{initial_text}<:{text}>'), reference=<infra._core._reference.Reference object at 0x000002407FB1D710>, model=None), ReferenceRecordLite(step_name='IR', concept=ConceptInfoLite(id='1895b897-b9cf-4878-84ec-b5f354a3a698', name='{save_path}<:{path}>', type='{}', context='', axis_name='{save_path}<:{path}>', natural_name='{save_path}<:{path}>'), reference=<infra._core._reference.Reference object at 0x000002407FB1F810>, model=None)]
+2025-11-24 16:25:25,848 - INFO - 
+--- States after IR (Filtered by: IR) ---
+2025-11-24 16:25:25,848 - INFO - Current Step: IR
+2025-11-24 16:25:25,848 - INFO - Function:
+2025-11-24 16:25:25,848 - INFO -   Step Name: IR
+2025-11-24 16:25:25,848 - INFO -     Concept ID: 0a55bad9-7d6e-4b2e-94d5-1742fa16add3, Name: ::{%(composition)}(Edit and Save text), Type: ::({}), Context: , Axis: ::{%(composition)}(Edit and Save text)
+2025-11-24 16:25:25,848 - INFO -     Reference Axes: ['axis_0']
+2025-11-24 16:25:25,848 - INFO -     Reference Shape: (1,)
+2025-11-24 16:25:25,848 - INFO -     Reference Tensor: ['Edit and Save text']
+2025-11-24 16:25:25,848 - INFO - Values:
+2025-11-24 16:25:25,848 - INFO -   Step Name: IR
+2025-11-24 16:25:25,848 - INFO -     Concept ID: f0ae63cd-9923-4824-9732-2a961e3f195b, Name: {prompt}<:{prompt}>, Type: {}, Context: , Axis: {prompt}<:{prompt}>
+2025-11-24 16:25:25,848 - INFO -     Reference Axes: ['axis_0']
+2025-11-24 16:25:25,848 - INFO -     Reference Shape: (1,)
+2025-11-24 16:25:25,848 - INFO -     Reference Tensor: ['%{file_location}prompt(prompts/5.7_user_prompt.md)']
+2025-11-24 16:25:25,848 - INFO -   Step Name: IR
+2025-11-24 16:25:25,848 - INFO -     Concept ID: 7f9fd795-5c56-465c-a670-e8e4669d5434, Name: {initial_text}<:{text}>, Type: {}, Context: , Axis: {initial_text}<:{text}>
+2025-11-24 16:25:25,853 - INFO -     Reference Axes: ['axis_0']
+2025-11-24 16:25:25,853 - INFO -     Reference Shape: (1,)
+2025-11-24 16:25:25,853 - INFO -     Reference Tensor: ['%{file_location}initial_text(prompts/5.7_initial_text.md)']
+2025-11-24 16:25:25,853 - INFO -   Step Name: IR
+2025-11-24 16:25:25,853 - INFO -     Concept ID: 1895b897-b9cf-4878-84ec-b5f354a3a698, Name: {save_path}<:{path}>, Type: {}, Context: , Axis: {save_path}<:{path}>
+2025-11-24 16:25:25,853 - INFO -     Reference Axes: ['axis_0']
+2025-11-24 16:25:25,853 - INFO -     Reference Shape: (1,)
+2025-11-24 16:25:25,853 - INFO -     Reference Tensor: ['%{save_path}save_loc(outputs/5.7_result.txt)']
+2025-11-24 16:25:25,853 - INFO - Context:
+2025-11-24 16:25:25,853 - INFO -   (Empty or no matching records for filter)
+2025-11-24 16:25:25,853 - INFO - Inference:
+2025-11-24 16:25:25,853 - INFO -   (Empty or no matching records for filter)
+2025-11-24 16:25:25,854 - INFO - -----------------------------------
+2025-11-24 16:25:25,854 - INFO - ---Step 3: Model Function Perception (MFP)---
+2025-11-24 16:25:25,854 - DEBUG - Retrieved step function: MFP
+2025-11-24 16:25:25,854 - DEBUG - MFP: Generating function for instruction: 'Edit and Save text'
+2025-11-24 16:25:25,854 - DEBUG - Initializing ModelSequenceRunner with 5 steps
+2025-11-24 16:25:25,854 - DEBUG - Initializing ModelEnv with spec: ModelEnvSpecLite
+2025-11-24 16:25:25,854 - DEBUG - Building affordance registry
+2025-11-24 16:25:25,854 - DEBUG - Adding tool spec: composition_tool
+2025-11-24 16:25:25,854 - DEBUG - Adding tool spec: formatter_tool
+2025-11-24 16:25:25,854 - DEBUG - Adding tool spec: user_input
+2025-11-24 16:25:25,854 - DEBUG - Adding tool spec: file_system
+2025-11-24 16:25:25,854 - DEBUG - Processing tool: composition_tool
+2025-11-24 16:25:25,854 - DEBUG - Registered affordance: composition_tool.compose -> composition_tool.compose
+2025-11-24 16:25:25,855 - DEBUG - Processing tool: formatter_tool
+2025-11-24 16:25:25,855 - DEBUG - Registered affordance: formatter_tool.get -> formatter_tool.get
+2025-11-24 16:25:25,855 - DEBUG - Registered affordance: formatter_tool.wrap -> formatter_tool.wrap
+2025-11-24 16:25:25,855 - DEBUG - Processing tool: user_input
+2025-11-24 16:25:25,856 - DEBUG - Registered affordance: user_input.create_text_editor_function -> user_input.create_text_editor_function
+2025-11-24 16:25:25,856 - DEBUG - Processing tool: file_system
+2025-11-24 16:25:25,856 - DEBUG - Registered affordance: file_system.write -> file_system.write
+2025-11-24 16:25:25,856 - DEBUG - ModelEnv initialized with 5 affordances registered
+2025-11-24 16:25:25,856 - DEBUG - ModelSequenceRunner initialized
+2025-11-24 16:25:25,856 - DEBUG - Starting sequence execution with 5 steps
+2025-11-24 16:25:25,856 - DEBUG - Executing step 1: formatter_tool.get
+2025-11-24 16:25:25,856 - DEBUG - Resolving params: {}
+2025-11-24 16:25:25,856 - DEBUG - Resolving value: dict = {}
+2025-11-24 16:25:25,856 - DEBUG - Resolving dict with 0 items
+2025-11-24 16:25:25,856 - DEBUG - Resolved params: {}
+2025-11-24 16:25:25,856 - DEBUG - Step 1 resolved params: {}
+2025-11-24 16:25:25,856 - DEBUG - Executing affordance: formatter_tool.get with params: {}
+2025-11-24 16:25:25,856 - DEBUG - Getting affordance: formatter_tool.get
+2025-11-24 16:25:25,856 - DEBUG - Resolving affordance: formatter_tool.get
+2025-11-24 16:25:25,856 - DEBUG - Resolved affordance formatter_tool.get -> tool: formatter_tool, output_var: result
+2025-11-24 16:25:25,856 - DEBUG - Running affordance formatter_tool.get with runtime_params: {}
+2025-11-24 16:25:25,856 - DEBUG - Merged params for formatter_tool.get: {}
+2025-11-24 16:25:25,856 - DEBUG - Getting tool provider for: formatter_tool
+2025-11-24 16:25:25,856 - DEBUG - Found tool provider at states.body.formatter_tool
+2025-11-24 16:25:25,856 - DEBUG - Executing call_code for formatter_tool.get: result = tool.get...
+2025-11-24 16:25:25,856 - DEBUG - Affordance formatter_tool.get completed, result: method
+2025-11-24 16:25:25,856 - DEBUG - Affordance formatter_tool.get executed, result type: method
+2025-11-24 16:25:25,856 - DEBUG - Step 1 result type: method
+2025-11-24 16:25:25,856 - DEBUG - Storing step 1 result in meta with key: dict_get_fn
+2025-11-24 16:25:25,856 - DEBUG - Executing step 2: user_input.create_text_editor_function
+2025-11-24 16:25:25,856 - DEBUG - Resolving params: {}
+2025-11-24 16:25:25,856 - DEBUG - Resolving value: dict = {}
+2025-11-24 16:25:25,856 - DEBUG - Resolving dict with 0 items
+2025-11-24 16:25:25,856 - DEBUG - Resolved params: {}
+2025-11-24 16:25:25,856 - DEBUG - Step 2 resolved params: {}
+2025-11-24 16:25:25,856 - DEBUG - Executing affordance: user_input.create_text_editor_function with params: {}
+2025-11-24 16:25:25,856 - DEBUG - Getting affordance: user_input.create_text_editor_function
+2025-11-24 16:25:25,856 - DEBUG - Resolving affordance: user_input.create_text_editor_function
+2025-11-24 16:25:25,856 - DEBUG - Resolved affordance user_input.create_text_editor_function -> tool: user_input, output_var: result
+2025-11-24 16:25:25,856 - DEBUG - Running affordance user_input.create_text_editor_function with runtime_params: {}
+2025-11-24 16:25:25,856 - DEBUG - Merged params for user_input.create_text_editor_function: {}
+2025-11-24 16:25:25,856 - DEBUG - Getting tool provider for: user_input
+2025-11-24 16:25:25,856 - DEBUG - Found tool provider at states.body.user_input
+2025-11-24 16:25:25,856 - DEBUG - Executing call_code for user_input.create_text_editor_function: result = tool.create_text_editor_function()...
+2025-11-24 16:25:25,856 - DEBUG - GUI available: True
+2025-11-24 16:25:25,856 - DEBUG - Affordance user_input.create_text_editor_function completed, result: function
+2025-11-24 16:25:25,856 - DEBUG - Affordance user_input.create_text_editor_function executed, result type: function
+2025-11-24 16:25:25,856 - DEBUG - Step 2 result type: function
+2025-11-24 16:25:25,856 - DEBUG - Storing step 2 result in meta with key: text_editor_fn
+2025-11-24 16:25:25,856 - DEBUG - Executing step 3: file_system.write
+2025-11-24 16:25:25,856 - DEBUG - Resolving params: {}
+2025-11-24 16:25:25,856 - DEBUG - Resolving value: dict = {}
+2025-11-24 16:25:25,856 - DEBUG - Resolving dict with 0 items
+2025-11-24 16:25:25,856 - DEBUG - Resolved params: {}
+2025-11-24 16:25:25,856 - DEBUG - Step 3 resolved params: {}
+2025-11-24 16:25:25,856 - DEBUG - Executing affordance: file_system.write with params: {}
+2025-11-24 16:25:25,856 - DEBUG - Getting affordance: file_system.write
+2025-11-24 16:25:25,856 - DEBUG - Resolving affordance: file_system.write
+2025-11-24 16:25:25,856 - DEBUG - Resolved affordance file_system.write -> tool: file_system, output_var: result
+2025-11-24 16:25:25,856 - DEBUG - Running affordance file_system.write with runtime_params: {}
+2025-11-24 16:25:25,856 - DEBUG - Merged params for file_system.write: {}
+2025-11-24 16:25:25,856 - DEBUG - Getting tool provider for: file_system
+2025-11-24 16:25:25,856 - DEBUG - Found tool provider at states.body.file_system
+2025-11-24 16:25:25,856 - DEBUG - Executing call_code for file_system.write: result = tool.write_file...
+2025-11-24 16:25:25,861 - DEBUG - MFP completed. Function state after model run: [ReferenceRecordLite(step_name='IR', concept=ConceptInfoLite(id='0a55bad9-7d6e-4b2e-94d5-1742fa16add3', name='::{%(composition)}(Edit and Save text)', type='::({})', context='', axis_name='::{%(composition)}(Edit and Save text)', natural_name='::{%(composition)}(Edit and Save text)'), reference=<infra._core._reference.Reference object at 0x000002407FB1DD90>, model=None), ReferenceRecordLite(step_name='MFP', concept=None, reference=<infra._core._reference.Reference object at 0x000002407FB1FDD0>, model=None)]
+2025-11-24 16:25:25,861 - INFO - 
+--- States after MFP (Filtered by: MFP) ---
+2025-11-24 16:25:25,862 - INFO - Current Step: MFP
+2025-11-24 16:25:25,862 - INFO - Function:
+2025-11-24 16:25:25,862 - INFO -   Step Name: MFP
+2025-11-24 16:25:25,862 - INFO -     Reference Axes: ['axis_0']
+2025-11-24 16:25:25,862 - INFO -     Reference Shape: (1,)
+2025-11-24 16:25:25,862 - INFO -     Reference Tensor: ['@#SKIP#@']
+2025-11-24 16:25:25,862 - INFO - Values:
+2025-11-24 16:25:25,862 - INFO -   (Empty or no matching records for filter)
+2025-11-24 16:25:25,862 - INFO - Context:
+2025-11-24 16:25:25,862 - INFO -   (Empty or no matching records for filter)
+2025-11-24 16:25:25,862 - INFO - Inference:
+2025-11-24 16:25:25,862 - INFO -   (Empty or no matching records for filter)
+2025-11-24 16:25:25,862 - INFO - -----------------------------------
+2025-11-24 16:25:25,862 - INFO - ---Step 4: Memory Value Perception (MVP)---
+2025-11-24 16:25:25,862 - DEBUG - Retrieved step function: MVP
+2025-11-24 16:25:25,862 - DEBUG - --- Starting MVP ---
+2025-11-24 16:25:25,862 - DEBUG - Parsed wrapper: type='file_location', id='prompt', content='prompts/5.7_user_prompt.md'
+2025-11-24 16:25:25,862 - INFO - Successfully read content from C:\Users\ProgU\PycharmProjects\normCode\infra\_agent\_models\_paradigms\experiments\prompts\5.7_user_prompt.md
+2025-11-24 16:25:25,862 - DEBUG - Parsed wrapper: type='file_location', id='initial_text', content='prompts/5.7_initial_text.md'
+2025-11-24 16:25:25,862 - INFO - Successfully read content from C:\Users\ProgU\PycharmProjects\normCode\infra\_agent\_models\_paradigms\experiments\prompts\5.7_initial_text.md
+2025-11-24 16:25:25,862 - DEBUG - Parsed wrapper: type='save_path', id='save_loc', content='outputs/5.7_result.txt'
+2025-11-24 16:25:25,862 - DEBUG - MVP completed. Final values set: <infra._core._reference.Reference object at 0x000002407FB24390>
+2025-11-24 16:25:25,862 - INFO - 
+--- States after MVP (Filtered by: MVP) ---
+2025-11-24 16:25:25,862 - INFO - Current Step: MVP
+2025-11-24 16:25:25,862 - INFO - Function:
+2025-11-24 16:25:25,862 - INFO -   (Empty or no matching records for filter)
+2025-11-24 16:25:25,862 - INFO - Values:
+2025-11-24 16:25:25,862 - INFO -   Step Name: MVP
+2025-11-24 16:25:25,862 - INFO -     Reference Axes: ['axis_0']
+2025-11-24 16:25:25,862 - INFO -     Reference Shape: (1,)
+2025-11-24 16:25:25,862 - INFO -     Reference Tensor: [{'save_path': 'outputs/5.7_result.txt', 'input_1': 'Please edit the text below to your liking.\n\n', 'input_2': 'This is the initial text.\nIt has multiple lines.\nYou can edit this as you wish.\n\n'}]
+2025-11-24 16:25:25,862 - INFO - Context:
+2025-11-24 16:25:25,862 - INFO -   (Empty or no matching records for filter)
+2025-11-24 16:25:25,862 - INFO - Inference:
+2025-11-24 16:25:25,862 - INFO -   (Empty or no matching records for filter)
+2025-11-24 16:25:25,862 - INFO - -----------------------------------
+2025-11-24 16:25:25,862 - INFO - ---Step 5: Tool Value Actuation (TVA)---
+2025-11-24 16:25:25,862 - DEBUG - Retrieved step function: TVA
+2025-11-24 16:25:25,867 - DEBUG - TVA completed. Full inference state before exit: ['TVA']
+2025-11-24 16:25:25,867 - INFO - 
+--- States after TVA (Filtered by: TVA) ---
+2025-11-24 16:25:25,867 - INFO - Current Step: TVA
+2025-11-24 16:25:25,867 - INFO - Function:
+2025-11-24 16:25:25,867 - INFO -   (Empty or no matching records for filter)
+2025-11-24 16:25:25,867 - INFO - Values:
+2025-11-24 16:25:25,867 - INFO -   (Empty or no matching records for filter)
+2025-11-24 16:25:25,867 - INFO - Context:
+2025-11-24 16:25:25,867 - INFO -   (Empty or no matching records for filter)
+2025-11-24 16:25:25,867 - INFO - Inference:
+2025-11-24 16:25:25,867 - INFO -   Step Name: TVA
+2025-11-24 16:25:25,867 - INFO - -----------------------------------
+2025-11-24 16:25:25,867 - INFO - ---Step 6: Output Reference (OR)---
+2025-11-24 16:25:25,867 - DEBUG - Retrieved step function: OR
+2025-11-24 16:25:25,867 - DEBUG - OR started. Full inference state at entry: ['TVA']
+2025-11-24 16:25:25,867 - WARNING - OR: No result found from TVA step to output.
+2025-11-24 16:25:25,868 - DEBUG - OR completed. Final inference state: None
+2025-11-24 16:25:25,868 - INFO - 
+--- States after OR (Filtered by: OR) ---
+2025-11-24 16:25:25,868 - INFO - Current Step: OR
+2025-11-24 16:25:25,868 - INFO - Function:
+2025-11-24 16:25:25,868 - INFO -   (Empty or no matching records for filter)
+2025-11-24 16:25:25,868 - INFO - Values:
+2025-11-24 16:25:25,868 - INFO -   (Empty or no matching records for filter)
+2025-11-24 16:25:25,868 - INFO - Context:
+2025-11-24 16:25:25,868 - INFO -   (Empty or no matching records for filter)
+2025-11-24 16:25:25,868 - INFO - Inference:
+2025-11-24 16:25:25,868 - INFO -   (Empty or no matching records for filter)
+2025-11-24 16:25:25,869 - INFO - -----------------------------------
+2025-11-24 16:25:25,869 - INFO - ---Step 7: Output Working Interpretation (OWI)---
+2025-11-24 16:25:25,869 - DEBUG - Retrieved step function: OWI
+2025-11-24 16:25:25,869 - DEBUG - OWI completed.
+2025-11-24 16:25:25,869 - INFO - 
+--- States after OWI (Filtered by: OWI) ---
+2025-11-24 16:25:25,869 - INFO - Current Step: OWI
+2025-11-24 16:25:25,869 - INFO - Function:
+2025-11-24 16:25:25,869 - INFO -   (Empty or no matching records for filter)
+2025-11-24 16:25:25,869 - INFO - Values:
+2025-11-24 16:25:25,869 - INFO -   (Empty or no matching records for filter)
+2025-11-24 16:25:25,869 - INFO - Context:
+2025-11-24 16:25:25,869 - INFO -   (Empty or no matching records for filter)
+2025-11-24 16:25:25,869 - INFO - Inference:
+2025-11-24 16:25:25,869 - INFO -   (Empty or no matching records for filter)
+2025-11-24 16:25:25,869 - INFO - -----------------------------------
+2025-11-24 16:25:25,870 - INFO - =====IMPERATIVE IN COMPOSITION SEQUENCE COMPLETED=====
+2025-11-24 16:25:25,870 - INFO - Sequence 'imperative_in_composition' executed successfully
+2025-11-24 16:25:25,870 - INFO -   -> Inference executed successfully for item 1
+2025-11-24 16:25:25,870 - INFO - Item 1 COMPLETED.
+2025-11-24 16:25:25,870 - INFO - Cycle 1: 1 executions, 1 completions
+2025-11-24 16:25:25,870 - INFO - --- Orchestration Finished for Waitlist f2f3cb84-d3f2-4522-9988-a4ebced439dd ---
+2025-11-24 16:25:25,870 - INFO - === Orchestration Summary (ID: f2f3cb84-d3f2-4522-9988-a4ebced439dd) ===
+2025-11-24 16:25:25,870 - INFO - --- Item Status ---
+2025-11-24 16:25:25,870 - INFO -   - Item 1          (imperative_in_composition): completed
+2025-11-24 16:25:25,870 - INFO - --- Process Statistics ---
+2025-11-24 16:25:25,870 - INFO -   - Total cycles: 1
+2025-11-24 16:25:25,870 - INFO -   - Total executions: 1
+2025-11-24 16:25:25,871 - INFO -   - Successful completions: 1
+2025-11-24 16:25:25,871 - INFO -   - Skipped completions: 0
+2025-11-24 16:25:25,871 - INFO -   - Failed executions: 0
+2025-11-24 16:25:25,871 - INFO -   - Benign retries (pending): 0
+2025-11-24 16:25:25,871 - INFO -   - Success rate (successful/(successful+failed)): 100.0%
+2025-11-24 16:25:25,871 - INFO - --- Completion Order ---
+2025-11-24 16:25:25,871 - INFO -    1. 1
+2025-11-24 16:25:25,871 - INFO - --- Execution Flow ---
+2025-11-24 16:25:25,871 - INFO -   Cycle 1: [OK] 1 (imperative_in_composition) -> {saved_file_location}
+2025-11-24 16:25:25,872 - INFO - --- Final Concepts ---
+2025-11-24 16:25:25,872 - INFO -   - [Data Tensor] {saved_file_location}: N/A
+2025-11-24 16:25:25,872 - INFO -   - [Axis Names] {saved_file_location}: N/A
+2025-11-24 16:25:25,872 - INFO -   - [Shape] {saved_file_location}: N/A
+2025-11-24 16:25:25,872 - INFO - --- Execution finished. Final concepts: ---
+2025-11-24 16:25:25,872 - INFO - No reference found for final concept '{saved_file_location}'.
+2025-11-24 16:25:25,873 - INFO - === Simplified Execution Complete - Log saved to c:\Users\ProgU\PycharmProjects\normCode\infra\_agent\_models\_paradigms\experiments\logs\orchestrator_log_20251124_162525.txt ===

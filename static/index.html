@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NormCode Server</title>
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect fill='%230d1117' width='100' height='100' rx='20'/><rect fill='%2358a6ff' x='15' y='55' width='15' height='30' rx='3'/><rect fill='%233fb950' x='42' y='35' width='15' height='50' rx='3'/><rect fill='%23a371f7' x='69' y='20' width='15' height='65' rx='3'/></svg>">
+    <link rel="stylesheet" href="/static/css/server.css">
+</head>
+<body>
+    <div class="app">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="app-header">
+                <h1><span class="logo">📊</span> NormCode Server</h1>
+            </div>
+            
+            <!-- Stats -->
+            <div class="sidebar-section">
+                <div class="section-header">
+                    Statistics
+                    <span class="status-indicator">
+                        <span class="status-dot" id="statusDot"></span>
+                        <span id="statusText">Connecting</span>
+                    </span>
+                </div>
+                <div class="stats-grid">
+                    <div class="stat-item">
+                        <div class="stat-value" id="statRuns">0</div>
+                        <div class="stat-label">Runs</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-value" id="statCompleted">0</div>
+                        <div class="stat-label">Completed</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-value" id="statInferences">0</div>
+                        <div class="stat-label">Inferences</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-value" id="statPlans">0</div>
+                        <div class="stat-label">Plans</div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Plans -->
+            <div class="sidebar-section" style="flex: 1; display: flex; flex-direction: column; overflow: hidden;">
+                <div class="section-header">
+                    Plans
+                    <button class="action-btn" onclick="fetchPlans()">↻</button>
+                </div>
+                <div class="section-content" id="plansList" style="flex: 1;">
+                    <div class="empty-state">Loading...</div>
+                </div>
+            </div>
+            
+            <!-- Run controls -->
+            <div class="run-controls">
+                <div class="form-group">
+                    <label>LLM Model</label>
+                    <select id="llmSelect">
+                        <option value="demo">demo (mock)</option>
+                        <option value="qwen-plus" selected>qwen-plus</option>
+                        <option value="qwen-turbo-latest">qwen-turbo</option>
+                        <option value="deepseek-r1-distill-qwen-1.5b">deepseek-r1</option>
+                    </select>
+                </div>
+                <button class="btn btn-primary btn-block" id="runBtn" disabled onclick="startRun()">▶ Run Selected</button>
+                <div class="btn-group">
+                    <button class="btn btn-secondary" onclick="showDeployModal()">+ Deploy</button>
+                    <button class="btn btn-danger" id="removeBtn" disabled onclick="removePlan()">Remove</button>
+                </div>
+            </div>
+        </aside>
+        
+        <!-- Main content -->
+        <main class="main">
+            <div class="tabs">
+                <div class="tab active" data-tab="runs">Runs</div>
+                <div class="tab" data-tab="inspect">Inspect</div>
+                <div class="tab" data-tab="events">Events</div>
+            </div>
+            
+            <!-- Runs Tab -->
+            <div class="tab-panel active" id="runsPanel">
+                <div class="content-header">
+                    <h2>Run History</h2>
+                    <div>
+                        <button class="action-btn" onclick="fetchRuns()">↻ Refresh</button>
+                        <button class="action-btn danger" onclick="clearAllRuns()">Clear All</button>
+                    </div>
+                </div>
+                <div class="content-body">
+                    <table class="data-table">
+                        <thead>
+                            <tr>
+                                <th>Run ID</th>
+                                <th>Plan</th>
+                                <th>Status</th>
+                                <th>Progress</th>
+                                <th>Started</th>
+                                <th>Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody id="runsTable">
+                            <tr><td colspan="6" class="empty-state">No runs</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+            
+            <!-- Inspect Tab (DB Inspector) -->
+            <div class="tab-panel" id="inspectPanel">
+                <div class="content-header">
+                    <h2>
+                        <span id="inspectTitle">Run Inspector</span>
+                        <span id="inspectRunId" class="text-dim" style="font-size: 0.8rem; margin-left: 10px;"></span>
+                    </h2>
+                    <div id="inspectBreadcrumb" class="breadcrumb"></div>
+                </div>
+                <div class="content-body" style="display: flex; gap: 0;">
+                    <!-- Inspector sidebar -->
+                    <div class="inspector-sidebar" id="inspectorSidebar">
+                        <div class="inspector-nav">
+                            <button class="inspector-nav-item active" data-view="overview" onclick="showInspectorView('overview')">
+                                <span class="nav-icon">📊</span> Overview
+                            </button>
+                            <button class="inspector-nav-item" data-view="executions" onclick="showInspectorView('executions')">
+                                <span class="nav-icon">⚡</span> Executions
+                            </button>
+                            <button class="inspector-nav-item" data-view="checkpoints" onclick="showInspectorView('checkpoints')">
+                                <span class="nav-icon">💾</span> Checkpoints
+                            </button>
+                            <button class="inspector-nav-item" data-view="blackboard" onclick="showInspectorView('blackboard')">
+                                <span class="nav-icon">📋</span> Blackboard
+                            </button>
+                            <button class="inspector-nav-item" data-view="concepts" onclick="showInspectorView('concepts')">
+                                <span class="nav-icon">🔮</span> Concepts
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <!-- Inspector content -->
+                    <div class="inspector-content" id="inspectorContent">
+                        <div class="inspector-placeholder" id="inspectorPlaceholder">
+                            <div class="empty-state">
+                                <div style="font-size: 3rem; margin-bottom: 16px;">🔍</div>
+                                <div style="font-size: 1.1rem; margin-bottom: 8px;">No Run Selected</div>
+                                <div style="color: var(--text-dim);">Click "Inspect" on a run from the Runs tab to view its database details.</div>
+                            </div>
+                        </div>
+                        
+                        <!-- Overview view -->
+                        <div class="inspector-view hidden" id="overviewView">
+                            <div class="overview-grid">
+                                <div class="overview-card">
+                                    <h4>Database Info</h4>
+                                    <div id="dbInfo">Loading...</div>
+                                </div>
+                                <div class="overview-card">
+                                    <h4>Statistics</h4>
+                                    <div id="dbStats">Loading...</div>
+                                </div>
+                                <div class="overview-card full-width">
+                                    <h4>Tables</h4>
+                                    <div id="dbTables">Loading...</div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Executions view -->
+                        <div class="inspector-view hidden" id="executionsView">
+                            <div class="view-header">
+                                <span id="execCount">0 executions</span>
+                                <div class="view-actions">
+                                    <label><input type="checkbox" id="showLogsCheckbox" onchange="loadExecutions()"> Include logs</label>
+                                    <button class="btn btn-sm" onclick="exportSelectedLogs()" id="exportLogsBtn" disabled>
+                                        <span>📥</span> Export Selected
+                                    </button>
+                                    <button class="btn btn-sm" onclick="exportAllLogs()">
+                                        <span>📄</span> Export All
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="exec-table-wrap">
+                                <table class="data-table">
+                                    <thead>
+                                        <tr>
+                                            <th class="select-col"><input type="checkbox" id="selectAllExec" onchange="toggleSelectAllExec()" title="Select all"></th>
+                                            <th>ID</th>
+                                            <th>Cycle</th>
+                                            <th>Flow</th>
+                                            <th>Type</th>
+                                            <th>Concept</th>
+                                            <th>Status</th>
+                                            <th>Time</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody id="execTable"></tbody>
+                                </table>
+                            </div>
+                        </div>
+                        
+                        <!-- Checkpoints view -->
+                        <div class="inspector-view hidden" id="checkpointsView">
+                            <div class="checkpoint-list" id="checkpointList"></div>
+                            <div class="checkpoint-detail hidden" id="checkpointDetail">
+                                <div class="checkpoint-state" id="checkpointState"></div>
+                            </div>
+                        </div>
+                        
+                        <!-- Blackboard view -->
+                        <div class="inspector-view hidden" id="blackboardView">
+                            <div class="blackboard-grid">
+                                <div class="blackboard-section">
+                                    <h4>Concept Statuses <span id="conceptStatusCount" class="badge">0</span></h4>
+                                    <div id="conceptStatuses" class="status-list"></div>
+                                </div>
+                                <div class="blackboard-section">
+                                    <h4>Item Statuses <span id="itemStatusCount" class="badge">0</span></h4>
+                                    <div id="itemStatuses" class="status-list"></div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Concepts view -->
+                        <div class="inspector-view hidden" id="conceptsView">
+                            <div id="conceptsList" class="concepts-grid"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Events Tab -->
+            <div class="tab-panel" id="eventsPanel">
+                <div class="content-header">
+                    <h2>Event Stream</h2>
+                    <div>
+                        <span id="eventCount" class="text-dim">0 events</span>
+                        <button class="action-btn" onclick="clearEvents()">Clear</button>
+                    </div>
+                </div>
+                <div class="content-body" style="padding: 0;">
+                    <div class="events-list" id="eventsList"></div>
+                </div>
+            </div>
+        </main>
+    </div>
+    
+    <!-- Deploy Modal -->
+    <div class="modal-overlay hidden" id="deployModal" style="display: none;">
+        <div class="modal" style="width: 550px;">
+            <div class="modal-header">
+                <h3>Deploy Plan</h3>
+                <button class="action-btn" onclick="hideDeployModal()">✕</button>
+            </div>
+            <div class="modal-body" style="padding: 0;">
+                <!-- Deploy Tabs -->
+                <div class="deploy-tabs">
+                    <div class="deploy-tab active" data-deploy-tab="upload" onclick="switchDeployTab('upload')">📦 Upload Zip</div>
+                    <div class="deploy-tab" data-deploy-tab="path" onclick="switchDeployTab('path')">📁 Local Path</div>
+                </div>
+                
+                <!-- Upload Tab -->
+                <div class="deploy-panel active" id="uploadPanel">
+                    <div class="upload-zone" id="uploadZone" onclick="document.getElementById('fileInput').click()">
+                        <div class="upload-icon">📤</div>
+                        <div class="upload-text">Drop plan zip file here</div>
+                        <div class="upload-hint">or click to browse</div>
+                        <input type="file" id="fileInput" accept=".zip" style="display: none;" onchange="handleFileSelect(event)">
+                    </div>
+                    <div class="upload-status hidden" id="uploadStatus">
+                        <div class="upload-file-name" id="uploadFileName"></div>
+                        <div class="upload-progress">
+                            <div class="upload-progress-bar" id="uploadProgressBar"></div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Local Path Tab -->
+                <div class="deploy-panel" id="pathPanel">
+                    <div class="form-group" style="padding: 20px;">
+                        <label>Server-side Directory Path</label>
+                        <input type="text" id="deployPath" placeholder="C:\\path\\to\\plan or /path/to/plan">
+                        <p class="text-dim" style="font-size: 0.75rem; margin-top: 8px;">
+                            Enter the full path to a NormCode plan directory on the server.
+                            The directory should contain concept_repo.json, inference_repo.json, 
+                            or a manifest.json file.
+                        </p>
+                    </div>
+                    <div class="form-group" style="padding: 0 20px 20px;">
+                        <label>Plan ID (optional)</label>
+                        <input type="text" id="deployPlanId" placeholder="custom-plan-id (defaults to directory name)">
+                    </div>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button class="btn btn-secondary" onclick="hideDeployModal()">Cancel</button>
+                <button class="btn btn-primary" id="deployBtn" onclick="deployPlan()">Deploy</button>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Result Viewer Modal -->
+    <div class="modal-overlay" id="resultModal" style="display: none;">
+        <div class="modal result-modal">
+            <div class="modal-header">
+                <h3>📊 Run Result</h3>
+                <button class="close-btn" onclick="hideResultModal()">×</button>
+            </div>
+            <div class="modal-body">
+                <div class="result-meta" id="resultMeta">
+                    <!-- Run metadata -->
+                </div>
+                <div class="result-concepts" id="resultConcepts">
+                    <!-- Final concepts -->
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button class="btn btn-secondary" onclick="exportResult()">📥 Export JSON</button>
+                <button class="btn btn-secondary" onclick="copyResult()">📋 Copy</button>
+                <button class="btn btn-primary" onclick="hideResultModal()">Close</button>
+            </div>
+        </div>
+    </div>
+    
+    <script src="/static/js/server.js"></script>
+</body>
+</html>
+

@@ -1,0 +1,31 @@
+# NormCode LLM Settings
+# Configure your LLM providers here
+
+# Default base URL (for Alibaba DashScope)
+BASE_URL: https://dashscope.aliyuncs.com/compatible-mode/v1
+
+# Alibaba Qwen
+qwen-plus:
+  model: qwen-plus
+  api_key: your-dashscope-api-key-here
+
+qwen-turbo-latest:
+  model: qwen-turbo-latest
+  api_key: your-dashscope-api-key-here
+
+# OpenAI GPT
+gpt-4o:
+  model: gpt-4o
+  api_key: your-openai-key-here
+  base_url: https://api.openai.com/v1
+
+# Anthropic Claude
+claude-3-sonnet:
+  model: claude-3-sonnet-20240229
+  api_key: your-anthropic-key-here
+  base_url: https://api.anthropic.com/v1
+
+# Demo mode (mock responses, no API needed)
+demo:
+  model: demo
+  is_mock: true
